@@ -1,0 +1,46 @@
+{
+ "date": "2026-11-27",
+ "open": 3566.2,
+ "close": 3652.32,
+ "high": 3685.39,
+ "low": 3557.68,
+ "change": 86.12,
+ "change_pct": 2.41,
+ "biggest_hour": {
+  "start_vn": "2026-11-27 08:00",
+  "move": 33.11
+ },
+ "candles": 83,
+ "tag": "risk-on",
+ "headline": {
+  "en": "Gold jumps 2.41% as easing AI jitters lift risk appetite and the dollar rally stalls",
+  "ar": "الذهب يقفز 2.41% مع تراجع مخاوف الذكاء الاصطناعي وتحسن شهية المخاطرة وتوقف صعود الدولار",
+  "vi": "Vàng tăng 2,41% khi lo ngại về AI dịu bớt, khẩu vị rủi ro cải thiện và đà tăng USD chững lại",
+  "zh": "AI疑慮降溫帶動風險偏好回升、美元漲勢停滯，金價大漲2.41%"
+ },
+ "reasons": [
+  {
+   "en": "Gold opened at 3566.20 and the biggest hourly gain, $33.11 from 01:00 UTC, came as Moneycontrol said a rebound in tech stocks was offsetting rate-hike concerns.",
+   "ar": "افتتح الذهب عند 3566.20، وجاء أكبر صعود في ساعة واحدة، بمقدار 33.11 دولار بدءًا من 01:00 بتوقيت UTC، بينما ذكر موقع Moneycontrol أن تعافي أسهم التكنولوجيا عوّض مخاوف رفع الفائدة.",
+   "vi": "Vàng mở cửa 3566,20; giờ tăng mạnh nhất, 33,11 USD từ 01:00 UTC, diễn ra khi Moneycontrol cho biết cổ phiếu công nghệ hồi phục bù lại lo ngại tăng lãi suất.",
+   "zh": "金價開盤於3566.20，單小時最大漲幅出現在UTC 01:00起，上漲33.11美元；Moneycontrol指出科技股反彈抵銷了升息疑慮。"
+  },
+  {
+   "en": "Reuters said gold rebounded from a one-year low as AI jitters eased and later gained more than 3% as the dollar rally stalled and equities stabilised; spot peaked at 3685.39.",
+   "ar": "ذكرت رويترز أن الذهب ارتد من أدنى مستوى في عام مع تراجع مخاوف الذكاء الاصطناعي، ثم ارتفع بأكثر من 3% مع توقف صعود الدولار واستقرار الأسهم؛ وبلغ السعر الفوري ذروته عند 3685.39.",
+   "vi": "Reuters cho biết vàng bật khỏi đáy 1 năm khi lo ngại về AI dịu bớt, rồi tăng hơn 3% khi đà tăng USD chững lại và chứng khoán ổn định; giá giao ngay đạt đỉnh 3685,39.",
+   "zh": "路透稱，隨著AI疑慮降溫，金價自一年低點反彈，其後在美元漲勢停滯、股市趨穩下漲逾3%；現貨最高觸及3685.39。"
+  },
+  {
+   "en": "Later Reuters said gold pared gains as Fed hike risks lingered, and spot closed at 3652.32, up $86.12 on the day.",
+   "ar": "لاحقًا ذكرت رويترز أن الذهب قلّص مكاسبه مع استمرار مخاطر رفع الفائدة من الفيدرالي، وأغلق السعر الفوري عند 3652.32 مرتفعًا 86.12 دولار في اليوم.",
+   "vi": "Sau đó Reuters cho biết vàng thu hẹp đà tăng vì rủi ro Fed tăng lãi suất vẫn còn; giá giao ngay đóng cửa 3652,32, tăng 86,12 USD trong ngày.",
+   "zh": "其後路透稱，由於聯準會升息風險猶存，金價漲幅收窄；現貨收在3652.32，單日上漲86.12美元。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)",
+  "TradingView news (Moneycontrol)"
+ ]
+}

@@ -19,8 +19,8 @@
    "bias": "TWO_WAY",
    "lean": "BUY",
    "main_zone": "3731–3746",
-   "result": null,
-   "r": null,
+   "result": "hit",
+   "r": 1.16,
    "url": "https://nexuscore.trade/en/plan/2026-11-30-asia/"
   },
   {
@@ -30,8 +30,8 @@
    "bias": "TWO_WAY",
    "lean": "BUY",
    "main_zone": "3661–3667",
-   "result": null,
-   "r": null,
+   "result": "void",
+   "r": -1.0,
    "url": "https://nexuscore.trade/en/plan/2026-11-27-newyork/"
   },
   {
