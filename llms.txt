@@ -4,35 +4,38 @@
 
 NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three times each trading day: before the Asia session (07:00 GMT+7), before London (13:45 GMT+7) and before New York (19:30 GMT+7). Each plan gives the bias, the main zone, targets, the level that invalidates the view, scenarios with rough probabilities, and the economic calendar. Every plan is graded in public on 15-minute candles after it expires: wins, losses and misses all stay on the record. Analysis only, not financial advice.
 
-## Latest plan (2026-11-27, Pre-New York plan, updated 2026-11-27 19:50 GMT+7)
+## Latest plan (2026-11-30, Asia plan, updated 2026-11-30 06:24 GMT+7)
 
-- Permanent page: https://nexuscore.trade/en/plan/2026-11-27-newyork/
+- Permanent page: https://nexuscore.trade/en/plan/2026-11-30-asia/
 - Bias: TWO-WAY, leaning BUY
-- Summary: Two-way, leaning long: hold 3661⁠–⁠3667, resistance 3677⁠–⁠3692; The view is wrong if price goes below 3652
-- Main zone: BUY 3661–3667
+- Summary: Two-way, leaning long: holds above 3666.5, resistance 3684⁠–⁠3695; main sell zone 3731⁠–⁠3746
+- Main zone: SELL 3731–3746
 - Target T1: 3685.4
-- Target T2: 3692.4
-- Target T3: 3703
-- Target T4: 3719.1
-- Target T5: 3731.2
-- Target T6: 3654
-- Target T7: 3643
-- Target T8: 3624
-- Target T9: 3607
-- Target T10: 3600
-- Expected range: 3624–3746
-- View is wrong if: Buy side: an M15 close below 3652 that holds on the next candle → buying 3661⁠–⁠3667 is off; the sell side moves to the 3654⁠–⁠3661 pullback area, targeting 3643 / 3624. Sell side: an M15 close above 3696 → selling 3677⁠–⁠3692 is off; the buy side moves to the 3690⁠–⁠3696 pullback area, targeting 3717⁠–⁠3728. The far 3734⁠–⁠3746 sell zone is void on an M15 close above 3750.
-- Main scenario (~50%, BUY): Main: 3661⁠–⁠3667 holds, price ranges, then retests 3677⁠–⁠3692 (the 3685.4 high) and is capped there.
-- Alternate scenario (~30%, SELL): Alternate: an M15 close below 3652 → a deeper pullback to 3639⁠–⁠3647 / 3624.
-- Alternate scenario (~20%, BUY): Remaining: an M15 close above 3696 → up to 3717⁠–⁠3746 (daily / H4 moving averages), then rejected.
+- Target T2: 3689.9
+- Target T3: 3700
+- Target T4: 3709.6
+- Target T5: 3739.7
+- Target T6: 3671.3
+- Target T7: 3656.4
+- Target T8: 3652.3
+- Target T9: 3643.7
+- Target T10: 3631.6
+- Target T11: 3607.3
+- Target T12: 3557.7
+- Expected range: 3632–3746
+- View is wrong if: Bounce (buy) side: an M15 close below 3666.5 with no recovery on the next candle → the bounce is over, price back to 3645⁠–⁠3656 / 3632⁠–⁠3644. Upper (sell) side: an M15 close above 3698 that holds → selling 3684⁠–⁠3695 is off, sells only from 3703⁠–⁠3712 and higher. The 3731⁠–⁠3746 main zone is void on an M15 close above 3750.
+- Main scenario (~50%, BUY): Main: the bounce extends, price holds above 3666.5, tests 3684⁠–⁠3695 (the 3685.4 daily high) and may reach 3703⁠–⁠3712 in the Asia–London sessions before being capped.
+- Alternate scenario (~30%, SELL): Alternate: capped right at 3684⁠–⁠3695, then an M15 close below 3666.5 → a pullback to fill the gap at 3652⁠–⁠3656 / 3632⁠–⁠3644, then sideways.
+- Alternate scenario (~20%, BUY): Remaining: a break above 3712 and a run into the 3731⁠–⁠3746 main zone in the New York session (the main sell area).
 
 ## Track record (November 2026)
 
-- Plans published: 37; graded: 36; zone reached: 38; Target 1 reached: 15; invalidated: 13; total: +14.3R
+- Plans published: 38; graded: 36; zone reached: 38; Target 1 reached: 15; invalidated: 13; total: +14.3R
 - Full list and grading rules: https://nexuscore.trade/en/track-record/2026-11/
 
 ## Recent plans
 
+- [2026-11-30 Asia plan](https://nexuscore.trade/en/plan/2026-11-30-asia/): TWO-WAY, leaning BUY, main zone 3731–3746: Pending
 - [2026-11-27 Pre-New York plan](https://nexuscore.trade/en/plan/2026-11-27-newyork/): TWO-WAY, leaning BUY, main zone 3661–3667: Pending
 - [2026-11-27 Pre-London update](https://nexuscore.trade/en/plan/2026-11-27-london/): TWO-WAY, leaning SELL, main zone 3663–3678.5: Target 1 reached +0.21R
 - [2026-11-27 Asia plan](https://nexuscore.trade/en/plan/2026-11-27-asia/): TWO-WAY, leaning SELL, main zone 3583.5–3591: Mixed -1.52R
@@ -44,7 +47,6 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [2026-11-25 Asia plan](https://nexuscore.trade/en/plan/2026-11-25-asia/): TWO-WAY, leaning SELL, main zone 3570.4–3579.4: Mixed +0.93R
 - [2026-11-24 Pre-New York plan](https://nexuscore.trade/en/plan/2026-11-24-newyork/): TWO-WAY, leaning SELL, main zone 3628.2–3641: Target 1 reached +0.99R
 - [2026-11-24 Pre-London update](https://nexuscore.trade/en/plan/2026-11-24-london/): TWO-WAY, leaning SELL, main zone 3634–3641: Closed at session end +0.4R
-- [2026-11-24 Asia plan](https://nexuscore.trade/en/plan/2026-11-24-asia/): TWO-WAY, main zone 3643–3650: Invalidated -2R
 
 ## Gold trading Q&A
 
@@ -91,6 +93,8 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [How do you trade gold on news days?](https://nexuscore.trade/en/learn/how-to-trade-gold-on-news-days/): On news days, plan before the release and act after it. Mark the zones on both sides, cut position size, avoid entering in the minute of the release when spread
 - [How does gold trade in the Asian session?](https://nexuscore.trade/en/learn/asian-session-gold/): The Asian session (roughly 07:00 to 15:00 GMT+7) is usually the quietest part of the day for gold, with smaller ranges than London or New York. It often builds 
 - [How do you use an economic calendar for gold trading?](https://nexuscore.trade/en/learn/how-to-use-economic-calendar-gold/): Filter the calendar to US dollar events with high and medium impact, convert the times to your own time zone, and note the forecast and the previous value for e
+- [Why is gold a safe haven during geopolitical crises?](https://nexuscore.trade/en/learn/gold-safe-haven-geopolitics/): Gold is seen as a safe haven because it carries no credit risk, cannot be printed, and has held value across centuries of crises. When wars, sanctions, financia
+- [Why are central banks buying gold?](https://nexuscore.trade/en/learn/central-bank-gold-buying/): Central banks buy gold to diversify reserves away from the US dollar, to hold an asset with no counterparty that cannot be frozen, and as a long-term store of v
 
 ## Why gold moved (recent days)
 
