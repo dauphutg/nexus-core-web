@@ -3,6 +3,17 @@
  "days": [
   {
    "date": "2026-11-30",
+   "edition": "1345",
+   "session": "london",
+   "bias": "TWO_WAY",
+   "lean": "SELL",
+   "main_zone": "3731–3746",
+   "result": null,
+   "r": null,
+   "url": "https://nexuscore.trade/en/plan/2026-11-30-london/"
+  },
+  {
+   "date": "2026-11-30",
    "edition": "0700",
    "session": "asia",
    "bias": "TWO_WAY",
