@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-01",
+ "edition": "1930",
+ "updated_vn": "2026-12-01 19:38",
+ "symbol": "XAUUSD",
+ "bias": "BUY",
+ "day_type": {
+  "vi": "Ngày xu hướng – nhịp hồi tăng trong ngày ngược nền ngày giảm; giữ trên 3645 thì hướng lên 3689.7–3707.4; độ tin vừa",
+  "en": "Trend day – an intraday bullish bounce against a bearish daily backdrop; holding above 3645 points to 3689.7–3707.4; medium conviction",
+  "ar": "يوم اتجاهي – ارتداد صاعد خلال اليوم عكس الخلفية اليومية الهابطة؛ الثبات فوق 3645 يفتح الطريق نحو 3689.7–3707.4؛ ثقة متوسطة",
+  "zh": "趨勢日——日內反彈偏多，逆日線偏空背景；守住 3645 之上則上看 3689.7–3707.4；信心中等"
+ },
+ "headline": {
+  "vi": "Mua nhịp hồi, độ tin vừa: vùng chính 3645–3653; sai khi M15 đóng dưới 3620",
+  "en": "Bullish bounce, medium conviction: main zone 3645–3653; invalid on an M15 close below 3620",
+  "ar": "ارتداد صاعد بثقة متوسطة: المنطقة الرئيسية 3645–3653؛ يُلغى بإغلاق M15 دون 3620",
+  "zh": "偏多反彈，信心中等：主要區域 3645–3653；M15 收在 3620 之下觀點失效"
+ },
+ "alert": {
+  "vi": "Độ tin vừa: khung nhỏ đang tăng mạnh nhưng nền ngày vẫn giảm – vùng 3689.7–3707.4 là chỗ chốt của nhịp mua, 3717.7–3727.4 là vùng phản ứng giảm theo hướng ngày. Không mua đuổi giữa 3653–3689.7, không bán đuổi khi giá còn tăng; tránh khoảng 3707.4–3717.7. Hôm nay không có tin đỏ USD (ISM sản xuất + JOLTS ảnh hưởng vừa, đầu phiên New York); tin đỏ kế tiếp là NFP thứ Sáu 04/12.",
+  "en": "Medium conviction: lower timeframes are rising strongly but the daily backdrop is still bearish – 3689.7–3707.4 is where the long bounce takes profit, and 3717.7–3727.4 is the with-trend reaction-lower zone. No chasing longs between 3653–3689.7, no chasing shorts while price is still rising; avoid 3707.4–3717.7. No high-impact USD data today (ISM Manufacturing + JOLTS are medium impact, early New York); the next one is Friday's NFP (04/12).",
+  "ar": "ثقة متوسطة: الأطر الصغرى صاعدة بقوة لكن الخلفية اليومية لا تزال هابطة – المنطقة 3689.7–3707.4 لجني أرباح الارتداد الصاعد، و3717.7–3727.4 منطقة رد فعل هابط مع الاتجاه اليومي. لا مطاردة للشراء بين 3653–3689.7 ولا مطاردة للبيع والسعر لا يزال يصعد؛ تجنّب 3707.4–3717.7. لا بيانات أمريكية عالية التأثير اليوم (ISM الصناعي وJOLTS متوسطا التأثير مطلع جلسة نيويورك)؛ الحدث التالي تقرير الوظائف NFP يوم الجمعة 04/12.",
+  "zh": "信心中等：小週期強勢上漲，但日線背景仍偏空——3689.7–3707.4 為反彈多單的獲利區，3717.7–3727.4 為順日線方向的回落反應區。3653–3689.7 之間不追多，價格仍在上漲時不追空；避開 3707.4–3717.7。今日無美元高影響數據（ISM 製造業與 JOLTS 為中等影響，紐約盤初段）；下一個是週五 12/04 的非農（NFP）。"
+ },
+ "context": [
+  {
+   "k": {
+    "vi": "Xu hướng D1",
+    "en": "D1 trend",
+    "ar": "اتجاه D1",
+    "zh": "D1 趨勢"
+   },
+   "v": {
+    "vi": "Giảm – nến ngày 30/11 đóng 3626.8 dưới đường trung bình ngày; hôm nay giá quét đáy ngày trước 3608.6 rồi hồi về phía cản ngày",
+    "en": "Bearish – the 30/11 daily candle closed at 3626.8 below the daily moving average; today price swept the prior-day low at 3608.6 and is bouncing toward daily resistance",
+    "ar": "هابط – أغلقت شمعة 30/11 اليومية عند 3626.8 دون المتوسط اليومي؛ اليوم اجتاح السعر قاع اليوم السابق 3608.6 ثم ارتد نحو مقاومة الإطار اليومي",
+    "zh": "偏空——11/30 日線收於 3626.8，位於日線均線之下；今日價格掃破前日低點 3608.6 後反彈，朝日線阻力推進"
+   }
+  },
+  {
+   "k": {
+    "vi": "Cấu trúc H4",
+    "en": "H4 structure",
+    "ar": "هيكل H4",
+    "zh": "H4 結構"
+   },
+   "v": {
+    "vi": "Cấu trúc H4 vẫn giảm; giá đóng lại trên các đường trung bình H4 ngắn sau nhịp quá bán và đang đi vào vùng cung H4 phía trên",
+    "en": "H4 structure is still bearish; price has closed back above the short H4 averages after an oversold dip and is moving into H4 supply above",
+    "ar": "هيكل H4 لا يزال هابطًا؛ أغلق السعر مجددًا فوق متوسطات H4 القصيرة بعد هبوط في منطقة التشبع البيعي ويدخل الآن منطقة عرض H4 في الأعلى",
+    "zh": "H4 結構仍偏空；價格於超賣回落後收回 H4 短期均線之上，正進入上方 H4 供給區"
+   }
+  },
+  {
+   "k": {
+    "vi": "Cấu trúc H1",
+    "en": "H1 structure",
+    "ar": "هيكل H1",
+    "zh": "H1 結構"
+   },
+   "v": {
+    "vi": "Tăng – sau khi quét xuống 3587.4, nến H1 10:00 đóng trên đỉnh 3636.1 (phá cấu trúc); phiên London phá cản 3638–3646 và lên 3670.3, vượt đỉnh phiên Mỹ 30/11 3661.1",
+    "en": "Bullish – after the sweep to 3587.4, the 10:00 H1 candle closed above the 3636.1 high (structure break); London broke the 3638–3646 resistance and reached 3670.3, above the 30/11 US-session high of 3661.1",
+    "ar": "صاعد – بعد الاجتياح إلى 3587.4 أغلقت شمعة H1 الساعة 10:00 فوق القمة 3636.1 (كسر للهيكل)؛ وكسرت جلسة لندن مقاومة 3638–3646 وبلغت 3670.3 متجاوزة قمة الجلسة الأمريكية في 30/11 عند 3661.1",
+    "zh": "偏多——掃低至 3587.4 後，10:00 的 H1 收在高點 3636.1 之上（結構突破）；倫敦盤突破阻力 3638–3646 並升至 3670.3，越過 11/30 紐約盤高點 3661.1"
+   }
+  },
+  {
+   "k": {
+    "vi": "Động lượng H1",
+    "en": "H1 momentum",
+    "ar": "زخم H1",
+    "zh": "H1 動能"
+   },
+   "v": {
+    "vi": "Tăng – đã hồi ≈ 83 giá từ đáy quét; giá bám đường trung bình H1, khung M15 đang ở nhịp đẩy đầu tiên",
+    "en": "Bullish – an ≈ 83-point rebound from the sweep low; price is riding the H1 average and M15 is in its first impulse leg",
+    "ar": "صاعد – ارتداد ≈ 83 نقطة من قاع الاجتياح؛ السعر يسير فوق متوسط H1 وإطار M15 في موجة الدفع الأولى",
+    "zh": "偏多——自掃低點反彈約 83 點；價格沿 H1 均線上行，M15 處於第一段推升"
+   }
+  },
+  {
+   "k": {
+    "vi": "Mức trong ngày",
+    "en": "Intraday level",
+    "ar": "مستويات اليوم",
+    "zh": "日內價位"
+   },
+   "v": {
+    "vi": "Giá mở cửa ngày 3628.7; đáy hôm nay 3587.4, đỉnh 3670.3; đáy ngày trước 3608.6; đỉnh 30/11 3704.5; số tròn 3600",
+    "en": "Daily open 3628.7; today's low 3587.4 and high 3670.3; prior-day low 3608.6; 30/11 high 3704.5; round number 3600",
+    "ar": "افتتاح اليوم 3628.7؛ قاع اليوم 3587.4 وقمته 3670.3؛ قاع اليوم السابق 3608.6؛ قمة 30/11 عند 3704.5؛ الرقم الدائري 3600",
+    "zh": "日開盤價 3628.7；今日低點 3587.4、高點 3670.3；前日低點 3608.6；11/30 高點 3704.5；整數關口 3600"
+   }
+  }
+ ],
+ "main_zone": {
+  "side": "BUY",
+  "lo": 3645,
+  "hi": 3653,
+  "grade": "B"
+ },
+ "invalidation": {
+  "vi": "Sai khi M15 đóng dưới 3620 và nến kế giữ (hướng mua hỏng, nền ngày giảm quay lại). M15 đóng dưới 3645 → thôi mua 3645–3653, chỉ mua ở 3623.8–3636.1. M15 đóng trên 3730 → thôi bán 3717.7–3727.4, chỉ xét bán 3731.2–3744.6 khi có xác nhận.",
+  "en": "Invalid on an M15 close below 3620 that holds on the next candle (bullish view fails, the daily downtrend resumes). An M15 close below 3645 → drop the 3645–3653 buy, buy only at 3623.8–3636.1. An M15 close above 3730 → drop the 3717.7–3727.4 sell, consider 3731.2–3744.6 only with confirmation.",
+  "ar": "يُلغى بإغلاق M15 دون 3620 مع ثبات الشمعة التالية (فشل الاتجاه الصاعد وعودة الهبوط اليومي). إغلاق M15 دون 3645 ← إلغاء الشراء في 3645–3653 والشراء فقط في 3623.8–3636.1. إغلاق M15 فوق 3730 ← إلغاء البيع في 3717.7–3727.4 والنظر في 3731.2–3744.6 فقط بعد التأكيد.",
+  "zh": "M15 收在 3620 之下且下一根守住，偏多觀點失效（日線跌勢恢復）。M15 收在 3645 之下 → 放棄 3645–3653 偏多，僅於 3623.8–3636.1 偏多。M15 收在 3730 之上 → 放棄 3717.7–3727.4 偏空，僅在確認後考慮 3731.2–3744.6。"
+ },
+ "void": 3620,
+ "targets": [
+  {
+   "label": "T1",
+   "lo": 3670.3,
+   "hi": 3670.3
+  },
+  {
+   "label": "T2",
+   "lo": 3680.9,
+   "hi": 3680.9
+  },
+  {
+   "label": "T3",
+   "lo": 3697.8,
+   "hi": 3697.8
+  },
+  {
+   "label": "T4",
+   "lo": 3704.5,
+   "hi": 3704.5
+  },
+  {
+   "label": "T5",
+   "lo": 3721.2,
+   "hi": 3721.2
+  },
+  {
+   "label": "T6",
+   "lo": 3628.7,
+   "hi": 3628.7
+  },
+  {
+   "label": "T7",
+   "lo": 3608.6,
+   "hi": 3608.6
+  },
+  {
+   "label": "T8",
+   "lo": 3600,
+   "hi": 3600
+  },
+  {
+   "label": "T9",
+   "lo": 3587.4,
+   "hi": 3587.4
+  }
+ ],
+ "watch": [
+  {
+   "lo": 3670.3,
+   "hi": 3680.9,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: cản hồi – đỉnh hôm nay 3670.3 cùng vùng cung M15 ngay trên. PHÁ (M15 đóng trên 3681) → mở đường lên 3689.7–3707.4; bị chặn và M15 đóng dưới 3645 → về 3623.8–3636.1.",
+    "en": "Watch level, not a trade zone, not graded: bounce resistance – today's 3670.3 high with M15 supply just above. BREAKS (M15 close above 3681) → opens the way to 3689.7–3707.4; REJECTED with an M15 close below 3645 → back to 3623.8–3636.1.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: مقاومة ارتداد – قمة اليوم 3670.3 مع عرض M15 فوقها مباشرة. إذا كُسرت (إغلاق M15 فوق 3681) ← ينفتح الطريق نحو 3689.7–3707.4؛ إذا صدّت السعر مع إغلاق M15 دون 3645 ← عودة إلى 3623.8–3636.1.",
+    "zh": "觀察價位，並非交易區域，不納入評分：反彈阻力——今日高點 3670.3 及其上方 M15 供給區。突破（M15 收在 3681 之上）→ 打開上看 3689.7–3707.4 的空間；受壓且 M15 收在 3645 之下 → 回落至 3623.8–3636.1。"
+   }
+  }
+ ],
+ "zones": [
+  {
+   "side": "BUY",
+   "lo": 3645,
+   "hi": 3653,
+   "grade": "B",
+   "status": {
+    "vi": "Vùng chính bản tối (tầng 1): đáy cấu trúc M15 3645.3, vùng cầu M15 và các đường trung bình M15/H1; đã chạm sớm lúc chiều – yếu hơn; còn hiệu lực chừng nào M15 chưa đóng thủng vùng; phiên New York; huỷ nếu M15 đóng dưới 3643",
+    "en": "Evening main zone (tier 1): the 3645.3 M15 structure low, M15 demand and the M15/H1 averages; touched early this afternoon – weaker; valid as long as M15 has not closed through the zone; New York session; void on an M15 close below 3643",
+    "ar": "المنطقة الرئيسية لخطة المساء (المستوى 1): قاع هيكل M15 عند 3645.3 وطلب M15 ومتوسطات M15/H1؛ لُمست مبكرًا بعد الظهر – أضعف؛ سارية ما دام M15 لم يُغلق عبر المنطقة؛ جلسة نيويورك؛ تُلغى بإغلاق M15 دون 3643",
+    "zh": "晚間主要區域（第一層）：M15 結構低點 3645.3、M15 需求區與 M15／H1 均線；午後已提前觸及——較弱；只要 M15 未收破此區域即有效；紐約盤；M15 收在 3643 之下則失效"
+   },
+   "void": 3643
+  },
+  {
+   "side": "BUY",
+   "lo": 3623.8,
+   "hi": 3636.1,
+   "grade": "B",
+   "status": {
+    "vi": "Tầng 2: đỉnh H1 3636.1 bị phá sáng nay, đáy hồi 3623.8, giá mở cửa ngày 3628.7, các đường trung bình H1/H4; đã thử 2 lần trong 5 ngày, chạm sớm rạng sáng; chỉ có hiệu lực khi giá mất vùng 3645–3653; phiên New York; huỷ nếu M15 đóng dưới 3620 và nến kế giữ",
+    "en": "Tier 2: the 3636.1 H1 high broken this morning, the 3623.8 pullback low, the 3628.7 daily open and the H1/H4 averages; tested twice in 5 days, touched early before dawn; active only once price loses 3645–3653; New York session; void on an M15 close below 3620 that holds",
+    "ar": "المستوى 2: قمة H1 عند 3636.1 المكسورة صباح اليوم وقاع التصحيح 3623.8 وافتتاح اليوم 3628.7 ومتوسطات H1/H4؛ اختُبرت مرتين خلال 5 أيام ولُمست مبكرًا قبل الفجر؛ تُفعَّل فقط إذا خسر السعر 3645–3653؛ جلسة نيويورك؛ تُلغى بإغلاق M15 دون 3620 مع الثبات",
+    "zh": "第二層：今晨被突破的 H1 高點 3636.1、回踩低點 3623.8、日開盤價 3628.7 與 H1／H4 均線；5 日內測試 2 次，凌晨已提前觸及；僅在價格失守 3645–3653 後啟用；紐約盤；M15 收在 3620 之下且守住則失效"
+   },
+   "void": 3620
+  },
+  {
+   "side": "SELL",
+   "lo": 3689.7,
+   "hi": 3707.4,
+   "grade": "B",
+   "status": {
+    "vi": "Vùng cung H4/M15, đường trung bình ngày và đỉnh 30/11 3704.5; đã thử 2 lần trong 5 ngày; chưa chạm; chủ yếu là chỗ chốt của nhịp mua, phía bán chỉ khi có xác nhận M15; phiên New York; huỷ nếu M15 đóng trên 3710.5",
+    "en": "H4/M15 supply, the daily average and the 3704.5 high of 30/11; tested twice in 5 days; not touched; mainly the profit-taking area for the long bounce, the sell side only with M15 confirmation; New York session; void on an M15 close above 3710.5",
+    "ar": "عرض H4/M15 والمتوسط اليومي وقمة 30/11 عند 3704.5؛ اختُبرت مرتين خلال 5 أيام؛ لم تُلمس؛ أساسًا منطقة جني أرباح الارتداد الصاعد، وجانب البيع بتأكيد M15 فقط؛ جلسة نيويورك؛ تُلغى بإغلاق M15 فوق 3710.5",
+    "zh": "H4／M15 供給區、日線均線與 11/30 高點 3704.5；5 日內測試 2 次；尚未觸及；主要為反彈多單的獲利區，偏空僅在 M15 確認後適用；紐約盤；M15 收在 3710.5 之上則失效"
+   },
+   "void": 3710.5
+  },
+  {
+   "side": "SELL",
+   "lo": 3717.7,
+   "hi": 3727.4,
+   "grade": "A",
+   "status": {
+    "vi": "Vùng hạng A theo hướng ngày (vùng bán 3720–3733 của bản sáng/chiều): vùng cung M15, khoảng trống giá H4 và đường trung bình H4 lớn; chưa chạm; phiên New York sang Á; huỷ nếu M15 đóng trên 3730",
+    "en": "A-grade zone with the daily trend (the 3720–3733 sell zone of the morning/afternoon plans): M15 supply, an H4 price gap and the larger H4 average; not touched; New York into Asia; void on an M15 close above 3730",
+    "ar": "منطقة من الفئة A مع الاتجاه اليومي (منطقة البيع 3720–3733 في خطتي الصباح والظهيرة): عرض M15 وفجوة سعرية على H4 ومتوسط H4 الأكبر؛ لم تُلمس؛ من جلسة نيويورك حتى آسيا؛ تُلغى بإغلاق M15 فوق 3730",
+    "zh": "順日線方向的 A 級區域（即早盤／午盤計畫的偏空區域 3720–3733）：M15 供給區、H4 價格缺口與較大的 H4 均線；尚未觸及；紐約盤至亞洲盤；M15 收在 3730 之上則失效"
+   },
+   "void": 3730
+  },
+  {
+   "side": "SELL",
+   "lo": 3731.2,
+   "hi": 3744.6,
+   "grade": "A",
+   "status": {
+    "vi": "Mức giá ngày 3731.2 và vùng cung H1; chưa chạm; chỉ có hiệu lực khi vùng 3717.7–3727.4 bị xuyên (M15 đóng trên 3730), cần xác nhận M15; phiên New York sang Á; huỷ nếu M15 đóng trên 3747",
+    "en": "The 3731.2 daily level and H1 supply; not touched; active only if 3717.7–3727.4 is broken (M15 close above 3730), M15 confirmation required; New York into Asia; void on an M15 close above 3747",
+    "ar": "المستوى اليومي 3731.2 وعرض H1؛ لم تُلمس؛ تُفعَّل فقط إذا اختُرقت 3717.7–3727.4 (إغلاق M15 فوق 3730) وتتطلب تأكيد M15؛ من جلسة نيويورك حتى آسيا؛ تُلغى بإغلاق M15 فوق 3747",
+    "zh": "日線價位 3731.2 與 H1 供給區；尚未觸及；僅在 3717.7–3727.4 被突破（M15 收在 3730 之上）後啟用，需 M15 確認；紐約盤至亞洲盤；M15 收在 3747 之上則失效"
+   },
+   "void": 3747
+  },
+  {
+   "side": "BUY",
+   "lo": 3584,
+   "hi": 3592,
+   "grade": "B",
+   "status": {
+    "vi": "Đáy quét hôm nay 3587.4, vùng cầu M15 và khoảng trống giá H1/H4; đã chạm sáng nay; chỉ có hiệu lực khi giá rơi qua 3620; phiên New York sang Á; huỷ nếu M15 đóng dưới 3581",
+    "en": "Today's 3587.4 sweep low, M15 demand and an H1/H4 price gap; touched this morning; active only if price falls through 3620; New York into Asia; void on an M15 close below 3581",
+    "ar": "قاع الاجتياح اليوم 3587.4 وطلب M15 وفجوة سعرية على H1/H4؛ لُمست صباح اليوم؛ تُفعَّل فقط إذا هبط السعر عبر 3620؛ من جلسة نيويورك حتى آسيا؛ تُلغى بإغلاق M15 دون 3581",
+    "zh": "今日掃低點 3587.4、M15 需求區與 H1／H4 價格缺口；今晨已觸及；僅在價格跌破 3620 後啟用；紐約盤至亞洲盤；M15 收在 3581 之下則失效"
+   },
+   "void": 3581
+  }
+ ],
+ "scenarios": [
+  {
+   "side": "BUY",
+   "prob": 55,
+   "path": [
+    3681,
+    3698.6,
+    3717.7
+   ],
+   "route": [
+    3653,
+    3681,
+    3698.6,
+    3717.7
+   ],
+   "text": {
+    "vi": "Chính: giữ trên 3645 (hồi về 3645–3653 rồi bật), vượt 3681 lên 3689.7–3707.4, có thể chạm 3717.7–3727.4 rồi phản ứng giảm.",
+    "en": "Main: holds above 3645 (dips into 3645–3653 and bounces), clears 3681 toward 3689.7–3707.4, and may tag 3717.7–3727.4 before reacting lower.",
+    "ar": "الرئيسي: الثبات فوق 3645 (تراجع إلى 3645–3653 ثم ارتداد)، ثم تجاوز 3681 نحو 3689.7–3707.4، وقد يلمس 3717.7–3727.4 قبل رد فعل هابط.",
+    "zh": "主要：守住 3645 之上（回踩 3645–3653 後反彈），突破 3681 上看 3689.7–3707.4，並可能觸及 3717.7–3727.4 後回落。"
+   }
+  },
+  {
+   "side": "SELL",
+   "prob": 30,
+   "path": [
+    3645,
+    3636.1
+   ],
+   "route": [
+    3645,
+    3636.1,
+    3653
+   ],
+   "text": {
+    "vi": "Phụ: quanh tin ISM/JOLTS, M15 đóng dưới 3645 → hồi sâu về 3623.8–3636.1 (giá mở cửa ngày) rồi bật lên lại.",
+    "en": "Alternative: around the ISM/JOLTS release an M15 close below 3645 → a deeper pullback into 3623.8–3636.1 (daily open), then a bounce back up.",
+    "ar": "البديل: حول صدور ISM/JOLTS، إغلاق M15 دون 3645 ← تصحيح أعمق إلى 3623.8–3636.1 (افتتاح اليوم) ثم ارتداد صاعد مجددًا.",
+    "zh": "次要：ISM／JOLTS 公布前後 M15 收在 3645 之下 → 較深回踩至 3623.8–3636.1（日開盤價），隨後再度反彈。"
+   }
+  },
+  {
+   "side": "SELL",
+   "prob": 15,
+   "path": [
+    3620,
+    3608.6,
+    3600,
+    3587.4
+   ],
+   "route": [
+    3620,
+    3608.6,
+    3600,
+    3587.4
+   ],
+   "text": {
+    "vi": "Còn lại: M15 đóng dưới 3620 và giữ → nền ngày giảm quay lại, về 3608.6 / 3600 / 3587.4.",
+    "en": "Remaining: an M15 close below 3620 that holds → the daily downtrend resumes, toward 3608.6 / 3600 / 3587.4.",
+    "ar": "المتبقي: إغلاق M15 دون 3620 مع الثبات ← عودة الاتجاه اليومي الهابط نحو 3608.6 / 3600 / 3587.4.",
+    "zh": "其餘：M15 收在 3620 之下且守住 → 日線跌勢恢復，下看 3608.6／3600／3587.4。"
+   }
+  }
+ ],
+ "range": {
+  "lo": 3587.4,
+  "hi": 3727.4
+ },
+ "news": [
+  {
+   "time": "01/12 22:00",
+   "impact": "medium",
+   "text": {
+    "vi": "ISM sản xuất + JOLTS (Mỹ)",
+    "en": "US ISM Manufacturing PMI + JOLTS Job Openings",
+    "ar": "مؤشر ISM الصناعي + فرص العمل JOLTS (أمريكا)",
+    "zh": "美國 ISM 製造業 PMI＋JOLTS 職位空缺"
+   }
+  },
+  {
+   "time": "01/12 22:00",
+   "impact": "low",
+   "text": {
+    "vi": "Chi tiêu xây dựng (Mỹ)",
+    "en": "US Construction Spending",
+    "ar": "الإنفاق على البناء (أمريكا)",
+    "zh": "美國營建支出"
+   }
+  },
+  {
+   "time": "01/12",
+   "impact": "low",
+   "text": {
+    "vi": "Thống đốc Fed Bowman phát biểu",
+    "en": "Fed Governor Bowman speaks",
+    "ar": "كلمة عضو مجلس الاحتياطي الفيدرالي بومان",
+    "zh": "聯準會理事鮑曼講話"
+   }
+  },
+  {
+   "time": "02/12 07:30",
+   "impact": "medium",
+   "text": {
+    "vi": "GDP quý (Úc)",
+    "en": "Australia GDP q/q",
+    "ar": "الناتج المحلي الفصلي (أستراليا)",
+    "zh": "澳洲季度 GDP"
+   }
+  },
+  {
+   "time": "02/12 15:40",
+   "impact": "medium",
+   "text": {
+    "vi": "Chủ tịch ECB Lagarde phát biểu",
+    "en": "ECB President Lagarde speaks",
+    "ar": "كلمة رئيسة البنك المركزي الأوروبي لاغارد",
+    "zh": "歐洲央行總裁拉加德講話"
+   }
+  },
+  {
+   "time": "02/12 20:15",
+   "impact": "low",
+   "text": {
+    "vi": "Việc làm ADP (Mỹ)",
+    "en": "US ADP employment",
+    "ar": "توظيف ADP (أمريكا)",
+    "zh": "美國 ADP 就業"
+   }
+  },
+  {
+   "time": "04/12 20:30",
+   "impact": "high",
+   "text": {
+    "vi": "Bảng lương phi nông nghiệp (NFP) + tỷ lệ thất nghiệp (Mỹ)",
+    "en": "US Non-Farm Payrolls + Unemployment Rate",
+    "ar": "الوظائف غير الزراعية NFP + معدل البطالة (أمريكا)",
+    "zh": "美國非農就業（NFP）＋失業率"
+   }
+  }
+ ],
+ "next_update": {
+  "vi": "Plan sáng 07:00 VN thứ Tư 02/12",
+  "en": "Morning plan at 07:00 VN on Wednesday 02/12",
+  "ar": "خطة الصباح الساعة 07:00 بتوقيت فيتنام يوم الأربعاء 02/12",
+  "zh": "越南時間週三 12/02 07:00 早盤計畫"
+ },
+ "chart": {
+  "vi": "data/charts/2026-12-01-1930-vi.png",
+  "en": "data/charts/2026-12-01-1930-en.png"
+ }
+}
