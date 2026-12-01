@@ -884,3 +884,16 @@ html[data-theme="light"] .ea p.ea-pnote{color:#3A4A5E}
 .sg-buy .btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:10px 16px;line-height:1.2}
 .sg-buy .btn.solid{color:#0B1A2C}
 html:lang(zh-Hant) .mchip.buy{color:#7A4500;background:#FBEBD3}html:lang(zh-Hant) .mchip.sell{color:#2F4A63;background:#E3ECF5}
+/* weekly track record table (01/12/2026) */
+.wk-wrap{padding:0;overflow-x:auto}
+.wk-table{width:100%;border-collapse:collapse;font-size:15px}
+.wk-table th,.wk-table td{padding:12px 16px;text-align:start;border-bottom:1px solid var(--line);white-space:nowrap}
+.wk-table th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);font-weight:700}
+.wk-table tr:last-child td{border-bottom:0}
+.wk-table td a{color:var(--ink);font-weight:600}
+.wk-table .wr{font-weight:700;color:var(--gold-ink)}
+.wk-table .r-up{color:var(--buy);font-weight:700}.wk-table .r-down{color:var(--sell);font-weight:700}
+@media (max-width:480px){.wk-table th,.wk-table td{padding:10px 10px;font-size:14px}}
+.wk-table .wk-d{display:block;margin-top:2px;font-size:12px;color:var(--ink3);font-weight:400}
+.wk-table td:first-child{white-space:normal}
+@media (max-width:480px){.wk-table th:nth-child(3),.wk-table td:nth-child(3){display:none}.wk-table th,.wk-table td{padding:10px 8px}.wk-table th{font-size:11px;letter-spacing:.02em}}

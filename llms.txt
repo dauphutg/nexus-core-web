@@ -27,7 +27,7 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 ## Track record (December 2026)
 
 - Plans published: 2; graded: 1; zone reached: 3; Target 1 reached: 0; invalidated: 2; total: -2.3R
-- Full list and grading rules: https://nexuscore.trade/en/track-record/2026-12/
+- Full list and grading rules: https://nexuscore.trade/en/track-record/
 
 ## Recent plans
 
@@ -115,7 +115,7 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [Plan vàng hôm nay (Tiếng Việt)](https://nexuscore.trade/vi/today/): the same plan in Vietnamese
 - [今日黃金計畫（繁體中文）](https://nexuscore.trade/zh-hant/today/): the same plan in Traditional Chinese
 - [Terms of Use](https://nexuscore.trade/en/terms/), [Privacy Policy](https://nexuscore.trade/en/privacy/), [Risk Disclosure](https://nexuscore.trade/en/risk-disclosure/)
-- [Track record](https://nexuscore.trade/en/track-record/2026-12/): every plan this month and how it played out
+- [Track record](https://nexuscore.trade/en/track-record/): every plan this month and how it played out
 - [VIP Plan](https://nexuscore.trade/en/signals/): members-only daily analysis, 1–2 focused zones with real-time updates
 - [NEXUS CORE Gold EA](https://nexuscore.trade/en/ea/): MetaTrader 5 Expert Advisor that trades the published daily plan (licence via Telegram)
 - [Plan data (JSON)](https://nexuscore.trade/data/latest.json): machine-readable latest plan
