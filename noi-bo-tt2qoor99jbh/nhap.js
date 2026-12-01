@@ -77,7 +77,9 @@
     }
     $('#bias-val').textContent = SIDE(n.phia);
     chip.textContent = n.tinh_huong ? 'Tình huống ' + n.tinh_huong : '';
-    var zs = nhapZones(n), same = zs.filter(function (z) { return z.side === n.phia; });
+    var zs = nhapZones(n), same = zs.filter(function (z) { return z.side === n.phia && z.vai === 'gần'; });
+    if (!same.length) same = zs.filter(function (z) { return z.side === n.phia && z.vai !== 'mức phá'; });
+    if (!same.length) same = zs.filter(function (z) { return z.side === n.phia; });
     var near = (same.length ? same : zs).slice().sort(function (a, b) {
       var g = n.gia == null ? 0 : n.gia;
       return Math.min(Math.abs(a.lo - g), Math.abs(a.hi - g)) - Math.min(Math.abs(b.lo - g), Math.abs(b.hi - g));
@@ -95,6 +97,36 @@
     if (near) key('Vùng gần (' + SIDE(near.side) + ')', rng(near));
     key('Đích 1', n.dich.length ? f(n.dich[0].muc) : '—');
     key('So với plan', !p ? 'chưa có plan' : p.bias === n.phia ? 'cùng phía' : 'khác phía');
+  }
+
+  // ---------- tab: kịch bản (chữ chỉ có sau khi giải mã) ----------
+  function renderScen(n, why) {
+    var box = clear($('#scen'));
+    function card(title, wide) { var c = el('div', 'card nb-card' + (wide ? ' wide' : '')); c.appendChild(el('h3', null, title)); box.appendChild(c); return c; }
+    if (!n) { card('Kịch bản', true).appendChild(el('p', 'none', why === 'khoá' ? 'Đang khoá – nhập mật khẩu để xem.' : (why || 'chưa có'))); return; }
+    var chu = n.chu || {}, kbs = chu.kich_ban || [];
+    var c1 = card('Kịch bản', true);
+    if (kbs.length) { var ul = el('ul', 'ideas'); kbs.forEach(function (t_) { ul.appendChild(el('li', null, t_)); }); c1.appendChild(ul); }
+    else c1.appendChild(el('p', 'none', 'Bản này chưa có khối kịch bản (thẻ lập trước 02/12/2026).'));
+    var c2 = card('Kịch bản chính (mũi tên liền)', true), pts = [];
+    var nz = nhapZones(n).filter(function (z) { return z.side === n.phia && (z.vai === 'gần' || z.vai === 'xa'); })[0];
+    if (nz) pts.push('về ' + sideVi(nz.side) + ' ' + rng(nz) + ' (' + nz.vai + ')');
+    n.dich.slice(0, 2).forEach(function (d) { pts.push('đích ' + f(d.muc)); });
+    c2.appendChild(el('p', null, SIDE(n.phia) + (pts.length ? ': ' + pts.join(' → ') : '')));
+    var kb = n.kb || [], thi = chu.moc_thi || [];
+    var c3 = card('Khi giá đóng qua mốc đổi (mũi tên đứt)', true);
+    if (!kb.length) { c3.appendChild(el('p', 'none', 'Bản này không có mốc đổi dạng số.')); return; }
+    var ul2 = el('ul', 'ideas');
+    kb.forEach(function (k_, i) {
+      var li = el('li');
+      li.appendChild(el('span', 'tag ' + (k_.sau === 'BUY' ? 'same' : k_.sau === 'SELL' ? 'diff' : 'mut'), k_.sau === 'BUY' ? 'sang MUA' : k_.sau === 'SELL' ? 'sang BÁN' : 'đổi nhịp'));
+      li.appendChild(document.createTextNode((k_.khung || '') + ' đóng ' + (k_.dong === 'tren' ? 'trên ' : 'dưới ')));
+      li.appendChild(pxs(f(k_.gia)));
+      if (k_.dich && k_.dich.length) li.appendChild(document.createTextNode(' → ' + k_.dich.map(function (d) { return d[0] === d[1] ? f(d[0]) : f(d[0]) + '–' + f(d[1]); }).join(' rồi ')));
+      if (thi[i]) li.appendChild(el('p', 'nb-note', thi[i]));
+      ul2.appendChild(li);
+    });
+    c3.appendChild(ul2);
   }
 
   // ---------- tab: các vùng / mốc giá / plan ----------
@@ -198,9 +230,29 @@
     var span = hi - lo, near = zs.filter(function (z) { return z.hi >= lo - span * 0.35 && z.lo <= hi + span * 0.35; }), far = zs.length - near.length;
     near.forEach(function (z) { lo = Math.min(lo, z.lo); hi = Math.max(hi, z.hi); });
     var gia = ov === 'nhap' ? n.gia : null;
+    var g0 = gia != null ? gia : nen.c[Math.max(a, Math.min(b, i0) - 1)];
+    // kịch bản (mũi tên): chính = về vùng gần cùng phía rồi tới các đích; phụ = giá đóng qua từng mốc đổi rồi tới đích sau mốc
+    var paths = [];
+    if (ov === 'nhap') {
+      var side = n.phia, mainPts = [g0];
+      var nz = nhapZones(n).filter(function (z) { return z.side === side && (z.vai === 'gần' || z.vai === 'xa'); })
+        .filter(function (z) { return side === 'BUY' ? z.hi <= g0 + 0.5 : z.lo >= g0 - 0.5; })
+        .sort(function (p1, p2) { return Math.abs((p1.lo + p1.hi) / 2 - g0) - Math.abs((p2.lo + p2.hi) / 2 - g0); })[0];
+      if (nz) mainPts.push((nz.lo + nz.hi) / 2);
+      n.dich.slice(0, 2).forEach(function (d) { mainPts.push(d.muc); });
+      if (mainPts.length > 1 && (side === 'BUY' || side === 'SELL')) paths.push({ pts: mainPts, cls: side === 'BUY' ? 'buy' : 'sell', main: true, lab: 'Kịch bản chính' });
+      (n.kb || []).slice(0, 3).forEach(function (k_) {
+        var pts = [g0, k_.gia];
+        if (k_.dich && k_.dich[0]) pts.push((k_.dich[0][0] + k_.dich[0][1]) / 2);
+        if (k_.dich && k_.dich[1]) pts.push((k_.dich[1][0] + k_.dich[1][1]) / 2);
+        var c_ = k_.sau === 'BUY' ? 'buy' : k_.sau === 'SELL' ? 'sell' : 'mut';
+        paths.push({ pts: pts, cls: c_, main: false, lab: (k_.khung || '') + ' đóng ' + (k_.dong === 'tren' ? 'trên ' : 'dưới ') + f(k_.gia) });
+      });
+      paths.forEach(function (p_) { p_.pts.forEach(function (v) { if (v >= lo - span * 0.9 && v <= hi + span * 0.9) { lo = Math.min(lo, v); hi = Math.max(hi, v); } }); });
+    }
     if (gia != null) { lo = Math.min(lo, gia); hi = Math.max(hi, gia); }
     var pad = (hi - lo) * 0.06; lo -= pad; hi += pad;
-    var W = nar ? 520 : 900, H = nar ? 600 : 520, L = 8, RX = nar ? 300 : 640, top = 14, bot = 26, nb = b - a, cw = (RX - L) / (nb + 14);
+    var W = nar ? 520 : 900, H = nar ? 600 : 520, L = 8, RX = nar ? 300 : 640, top = 14, bot = 26, nb = b - a, cw = (RX - L) / (nb + (paths.length ? 20 : 14));
     var x = function (i) { return L + (i - a + .5) * cw; }, y = function (v) { return top + (hi - v) / (hi - lo) * (H - top - bot); };
     var svg = sv('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'Nến H1 XAUUSD và các vùng' });
     var step = [5, 10, 20, 25, 50, 100].filter(function (s) { return (hi - lo) / s <= 9; })[0] || 100;
@@ -228,9 +280,31 @@
       svg.appendChild(sv('text', { x: xl - 4, y: y(gia) - 5, 'text-anchor': 'end', class: 'pxt' }, 'giá lúc lập ' + f(gia)));
     }
     var lc = nen.c[b - 1]; svg.appendChild(sv('line', { x1: x(b - 1), x2: RX + 8, y1: y(lc), y2: y(lc), class: 'lastl' }));
+    if (paths.length) {
+      var defs = sv('defs', {});
+      ['buy', 'sell', 'mut'].forEach(function (c_) {
+        var mk = sv('marker', { id: 'ah-' + c_, viewBox: '0 0 10 10', refX: 8, refY: 5, markerWidth: 7, markerHeight: 7, orient: 'auto-start-reverse' });
+        mk.appendChild(sv('path', { d: 'M0,0 L10,5 L0,10 z', class: 'ah ' + c_ })); defs.appendChild(mk);
+      });
+      svg.appendChild(defs);
+      var x0 = Math.max(xl, x(b - 1)), span_ = (RX + 4 - x0);
+      paths.forEach(function (p_, j) {
+        var m = p_.pts.length - 1, d = '';
+        p_.pts.forEach(function (v, q) {
+          var xx = x0 + span_ * q / m, yy = y(Math.max(lo, Math.min(hi, v)));
+          d += (q ? ' L' : 'M') + xx.toFixed(1) + ',' + yy.toFixed(1);
+        });
+        svg.appendChild(sv('path', { d: d, class: 'kb ' + p_.cls + (p_.main ? ' main' : ''), 'marker-end': 'url(#ah-' + p_.cls + ')' }));
+        if (!p_.main) {
+          var yk = y(Math.max(lo, Math.min(hi, p_.pts[1])));
+          svg.appendChild(sv('circle', { cx: x0 + span_ / m, cy: yk, r: 3.5, class: 'kbd ' + p_.cls }));
+          svg.appendChild(sv('text', { x: x0 + span_ / m + 6, y: yk + (p_.pts[1] > g0 ? -6 : 14), class: 'kbl ' + p_.cls }, p_.lab));
+        }
+      });
+    }
     box.appendChild(svg);
     var t1 = new Date((nen.t[nen.t.length - 1] + 7 * 3600) * 1000);
-    $('#candle-hint').textContent = 'Nến H1 giờ VN, nến mới nhất ' + ('0' + t1.getUTCHours()).slice(-2) + ':00 ' + ('0' + t1.getUTCDate()).slice(-2) + '/' + ('0' + (t1.getUTCMonth() + 1)).slice(-2) + ' · vạch đứng: giờ lập' + (gia != null ? ' · vạch vàng: giá lúc lập' : '') + (far ? ' · ' + far + ' vùng ở xa ngoài khung' : '') + (!n && ov === 'plan' ? ' · vùng nháp hiện sau khi mở khoá' : '');
+    $('#candle-hint').textContent = 'Nến H1 giờ VN, nến mới nhất ' + ('0' + t1.getUTCHours()).slice(-2) + ':00 ' + ('0' + t1.getUTCDate()).slice(-2) + '/' + ('0' + (t1.getUTCMonth() + 1)).slice(-2) + ' · vạch đứng: giờ lập' + (gia != null ? ' · vạch vàng: giá lúc lập' : '') + (paths.length ? ' · mũi tên đậm: kịch bản chính · nét đứt: kịch bản khi giá đóng qua mốc đổi' : '') + (far ? ' · ' + far + ' vùng ở xa ngoài khung' : '') + (!n && ov === 'plan' ? ' · vùng nháp hiện sau khi mở khoá' : '');
   }
 
   // ---------- lệch ở đâu ----------
@@ -298,7 +372,7 @@
     var p = it && it.plan;
     $('#nb-lap').textContent = selEd ? { '0700': 'Bản phiên Á', '1345': 'Bản phiên Âu', '1930': 'Bản phiên Mỹ' }[selEd] || selEd : '—';
     renderPlan(p);
-    function done(n, why) { if (cur !== token) return; renderCandles(p, n); renderHero(p, n, why); renderZones(n, why); renderLevels(n, why); renderLadder(p, n); renderDiff(p, n, why); }
+    function done(n, why) { if (cur !== token) return; renderCandles(p, n); renderScen(n, why); renderHero(p, n, why); renderZones(n, why); renderLevels(n, why); renderLadder(p, n); renderDiff(p, n, why); }
     $('#state').textContent = keyblock ? '' : 'Chưa cài khoá: bản nháp chưa được đồng bộ.';
     if (!it) return done(null);
     if (!it.nhap) return done(null, 'Chưa có bản nháp cho bản này.');

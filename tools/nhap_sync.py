@@ -58,9 +58,10 @@ def extract(card):
     phia = str(card.get('phia', '')).strip().lower()
     phia = {'bán': 'SELL', 'ban': 'SELL', 'sell': 'SELL', 'mua': 'BUY', 'buy': 'BUY'}.get(phia, 'KHAC')
     th = re.sub(r'[^0-9A-Za-z.]', '', str(card.get('tinh_huong', '')))[:6]
-    gia = None
-    m = re.search(r'giá\s*([0-9]{3,5}(?:[.,][0-9]{1,2})?)', str(card.get('dau_luc_lap', '')))
-    if m: gia = num(float(m.group(1).replace(',', '.')))
+    gia = num(card.get('gia_luc_lap'))
+    if gia is None:
+        m = re.search(r'giá(?:\s*lúc\s*lập)?\s*([0-9]{3,5}(?:[.,][0-9]{1,2})?)', str(card.get('dau_luc_lap', '')), re.I)
+        if m: gia = num(float(m.group(1).replace(',', '.')))
     dich = []
     for d in card.get('dich') or []:
         v = num(d.get('muc') if isinstance(d, dict) else d)
@@ -75,9 +76,46 @@ def extract(card):
         chieu = str(z.get('chieu', '')).strip().upper()
         chieu = {'BÁN': 'SELL', 'BAN': 'SELL', 'SELL': 'SELL', 'MUA': 'BUY', 'BUY': 'BUY'}.get(chieu, 'KHAC')
         vung.append({'vai': clean_word(z.get('vai')), 'chieu': chieu, 'lo': min(lo, hi), 'hi': max(lo, hi)})
-    out = {'v': 1, 'ngay': ngay, 'lap': lap[:5], 'ban': ban, 'phia': phia, 'tinh_huong': th, 'gia': gia, 'dich': dich, 'moc': moc, 'vung': vung}
+    # kịch bản đổi (01/12/2026, cho mũi tên trên nến): chỉ giữ SỐ – giá mốc, khung, đóng trên/dưới, phía sau khi đổi, các đích sau mốc
+    kb = []
+    for m_, g, dong in moc_items(card):
+        thi = str(m_.get('thi', ''))
+        up = thi.upper()
+        sau = 'SELL' if 'PHÍA BÁN' in up else 'BUY' if 'PHÍA MUA' in up else ('BUY' if dong == 'tren' else 'SELL') if 'TIẾP DIỄN' in up else None
+        dichs = []
+        mm = re.search(r'(?:đích|chờ vùng)\s*(.+)', thi, re.I)
+        if mm:
+            for a, b in re.findall(r'([0-9]{4}(?:[.,][0-9])?)(?:\s*[–-]\s*([0-9]{4}(?:[.,][0-9])?))?', mm.group(1))[:3]:
+                lo_ = float(a.replace(',', '.')); hi_ = float(b.replace(',', '.')) if b else lo_
+                dichs.append([num(min(lo_, hi_)), num(max(lo_, hi_))])
+        kb.append({'gia': g, 'khung': re.sub(r'[^A-Z0-9]', '', str(m_.get('khung', '')).upper())[:3], 'dong': dong, 'sau': sau, 'dich': dichs})
+    out = {'v': 1, 'ngay': ngay, 'lap': lap[:5], 'ban': ban, 'phia': phia, 'tinh_huong': th, 'gia': gia, 'dich': dich, 'moc': moc, 'vung': vung, 'kb': kb}
     if CAM.search(json.dumps(out, ensure_ascii=False)): raise ValueError('bản trích còn chữ cấm – không ghi')
     return out
+
+
+def moc_items(card):
+    """các mốc đổi hợp lệ của thẻ (dùng chung cho phần số công khai-sau-mã-hoá và phần chữ)"""
+    for m_ in card.get('moc_doi') or []:
+        if not isinstance(m_, dict): continue
+        g = num(m_.get('gia'))
+        if g is None: continue
+        d_ = str(m_.get('dong', '')).strip().lower()
+        dong = 'tren' if d_.startswith('tr') else 'duoi' if d_.startswith('d') else None
+        if dong: yield m_, g, dong
+
+
+def lines(v, limit=6, width=600):
+    if isinstance(v, str): v = [x for x in v.splitlines()]
+    if not isinstance(v, list): return []
+    out = [re.sub(r'\s+', ' ', str(x)).strip()[:width] for x in v if isinstance(x, (str, int, float))]
+    return [x for x in out if x][:limit]
+
+
+def secret_text(card):
+    """Chữ của thẻ (kịch bản, mô tả từng mốc đổi) – CHỈ đi vào phần MÃ HOÁ, không bao giờ ghi rõ lên repo (anh duyệt 02/12/2026)."""
+    return {'kich_ban': lines(card.get('kich_ban')),
+            'moc_thi': [lines(m_.get('thi'), 1)[0] if lines(m_.get('thi'), 1) else '' for m_, _, _ in moc_items(card)]}
 
 
 def load_key():
@@ -181,11 +219,12 @@ def main(argv):
         os.makedirs(NHAP, exist_ok=True)
         for path in argv[2:]:
             card = json.load(open(path, encoding='utf-8'))
-            ex = extract(card)
+            ex = extract(card)                          # phần số – đã qua kiểm chữ cấm
+            payload = dict(ex, chu=secret_text(card))   # phần chữ – chỉ nằm trong bản mã hoá
             name = f"{ex['ngay']}-{ex['ban']}.json"
             with open(os.path.join(NHAP, name), 'w', encoding='utf-8') as f:
-                f.write(json.dumps(encrypt(ex, kb), separators=(',', ':')) + '\n')
-            print(f'đã mã hoá → data/nhap/{name} ({len(ex["vung"])} vùng)')
+                f.write(json.dumps(encrypt(payload, kb), separators=(',', ':')) + '\n')
+            print(f'đã mã hoá → data/nhap/{name} ({len(ex["vung"])} vùng, {len(ex["kb"])} mốc đổi, kịch bản {len(payload["chu"]["kich_ban"])} dòng)')
         build_index()
     elif cmd == 'setkey':
         k = json.load(open(argv[2], encoding='utf-8'))

@@ -11,9 +11,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link id="gf" rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/style.css?v=20261201a">
-<link rel="stylesheet" href="nhap.css?v=3">
+<link rel="stylesheet" href="nhap.css?v=4">
 <script src="/theme.js?v=20261201a"></script>
-<script src="nhap.js?v=3" defer></script>
+<script src="nhap.js?v=4" defer></script>
 </head>
 <body data-page="nhap">
 <header class="top">
@@ -81,6 +81,7 @@
     <div class="ptabs-bar">
       <div class="ptabs on" id="ptabs" role="tablist" aria-label="Chi tiết">
         <button type="button" role="tab" id="t-diff" aria-controls="p-diff" data-p="diff">Lệch ở đâu</button>
+        <button type="button" role="tab" id="t-scen" aria-controls="p-scen" data-p="scen">Kịch bản</button>
         <button type="button" role="tab" id="t-zones" aria-controls="p-zones" data-p="zones">Các vùng</button>
         <button type="button" role="tab" id="t-levels" aria-controls="p-levels" data-p="levels">Mốc giá</button>
         <button type="button" role="tab" id="t-plan" aria-controls="p-plan" data-p="plan">Plan đang chạy</button>
@@ -96,6 +97,10 @@
         </figure>
         <div id="diff" class="pgrid"></div>
         <p class="nb-note">Máy tự tính. "Trùng" = cùng chiều và chồng nhau. "Kề" = cùng chiều, hai mép cách nhau không quá 3 giá — ngưỡng 3 giá là máy đặt, anh chưa duyệt. Mức theo dõi của plan đang chạy không có chiều nên chỉ so theo giá. Chưa chấm vùng nào chạm hay đạt 2R.</p>
+      </div>
+      <div class="panel" id="p-scen" role="tabpanel" aria-labelledby="t-scen" tabindex="0">
+        <h2>Kịch bản của bản nháp</h2>
+        <div id="scen" class="pgrid"></div>
       </div>
       <div class="panel" id="p-zones" role="tabpanel" aria-labelledby="t-zones" tabindex="0">
         <h2>Các vùng của bản nháp</h2>

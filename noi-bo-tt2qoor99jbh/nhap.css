@@ -67,3 +67,10 @@ html[data-theme="dark"] .nb-ov button[aria-pressed="true"]{background:var(--gold
 .nb-ladder .zl.sell{fill:var(--sell)} .nb-ladder .zl.buy{fill:var(--buy)} .nb-ladder .zl.watch{fill:var(--ink3)}
 .nb-ladder .lastl{stroke:var(--ink2);stroke-width:1;stroke-dasharray:2 3}
 .nb-ladder-card{margin-bottom:14px;padding:10px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.nb-ladder .kb{fill:none;stroke-width:2;stroke-dasharray:6 5;stroke-linejoin:round;stroke-linecap:round;opacity:.9}
+.nb-ladder .kb.main{stroke-width:3;stroke-dasharray:none;opacity:1}
+.nb-ladder .kb.buy{stroke:var(--buy)} .nb-ladder .kb.sell{stroke:var(--sell)} .nb-ladder .kb.mut{stroke:var(--ink3)}
+.nb-ladder .ah.buy{fill:var(--buy)} .nb-ladder .ah.sell{fill:var(--sell)} .nb-ladder .ah.mut{fill:var(--ink3)}
+.nb-ladder .kbd.buy{fill:var(--buy)} .nb-ladder .kbd.sell{fill:var(--sell)} .nb-ladder .kbd.mut{fill:var(--ink3)}
+.nb-ladder .kbl{font-size:12px;font-weight:600} .nb-ladder .kbl.buy{fill:var(--buy)} .nb-ladder .kbl.sell{fill:var(--sell)} .nb-ladder .kbl.mut{fill:var(--ink3)}
+.tag.mut{background:var(--soft);color:var(--ink3)}
