@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-01",
+ "open": 3628.68,
+ "close": 3606.14,
+ "high": 3677.56,
+ "low": 3587.39,
+ "change": -22.54,
+ "change_pct": -0.62,
+ "biggest_hour": {
+  "start_vn": "2026-12-01 22:00",
+  "move": -46.47
+ },
+ "candles": 92,
+ "tag": "dollar",
+ "headline": {
+  "en": "Gold falls 0.62% as a stronger dollar, higher yields and Fed hike bets cap a rally",
+  "ar": "الذهب يتراجع 0.62% مع قوة الدولار وارتفاع العوائد ورهانات رفع الفائدة من الفيدرالي",
+  "vi": "Vàng giảm 0,62% khi USD mạnh, lợi suất tăng và kỳ vọng Fed tăng lãi suất chặn đà hồi",
+  "zh": "美元走強、殖利率上升及聯準會升息押注壓制反彈，金價下跌0.62%"
+ },
+ "reasons": [
+  {
+   "en": "Gold opened at 3628.68, dipped to 3587.39 in the 02:00 UTC hour, then rebounded to a high of 3677.56 by 12:30 UTC as Reuters said the dollar rally paused ahead of US jobs data.",
+   "ar": "افتتح الذهب عند 3628.68 وهبط إلى 3587.39 في ساعة 02:00 بتوقيت UTC، ثم ارتد إلى أعلى مستوى عند 3677.56 بحلول 12:30 بتوقيت UTC، فيما قالت رويترز إن صعود الدولار توقف مؤقتًا قبل بيانات الوظائف الأمريكية.",
+   "vi": "Vàng mở cửa 3628,68, xuống 3587,39 trong giờ 02:00 UTC rồi hồi lên đỉnh 3677,56 lúc 12:30 UTC khi Reuters cho biết đà tăng của USD tạm dừng trước số liệu việc làm Mỹ.",
+   "zh": "金價開盤於3628.68，UTC 02:00時段跌至3587.39，隨後反彈至12:30 UTC的3677.56高點；路透稱美元漲勢在美國就業數據前暫歇。"
+  },
+  {
+   "en": "The biggest hour was 15:00 UTC, when gold dropped $46.47; Dow Jones then reported gold down on a stronger dollar and rate-hike bets, settling lower as yields and the dollar rose.",
+   "ar": "كانت أكبر ساعة حركة عند 15:00 بتوقيت UTC حين هبط الذهب 46.47 دولار؛ ثم أفادت داو جونز بتراجع الذهب بفعل قوة الدولار ورهانات رفع الفائدة، ليغلق التداول منخفضًا مع ارتفاع العوائد والدولار.",
+   "vi": "Giờ biến động mạnh nhất là 15:00 UTC, vàng giảm 46,47 USD; sau đó Dow Jones đưa tin vàng giảm do USD mạnh và kỳ vọng tăng lãi suất, chốt phiên thấp hơn khi lợi suất và USD tăng.",
+   "zh": "波動最大的時段為UTC 15:00，金價重挫46.47美元；道瓊斯隨後報導，美元走強與升息押注令金價下跌，並因殖利率與美元上升而收低。"
+  },
+  {
+   "en": "dpa-AFX cited rising Fed rate-hike bets and Iran's hard stance against the US, and gold closed at 3606.14, down $22.54 on the day.",
+   "ar": "أشارت dpa-AFX إلى تزايد رهانات رفع الفائدة من الفيدرالي وموقف إيران المتشدد تجاه الولايات المتحدة، وأغلق الذهب عند 3606.14 منخفضًا 22.54 دولار خلال اليوم.",
+   "vi": "dpa-AFX nêu kỳ vọng Fed tăng lãi suất gia tăng và lập trường cứng rắn của Iran với Mỹ; vàng đóng cửa 3606,14, giảm 22,54 USD trong ngày.",
+   "zh": "dpa-AFX指出聯準會升息押注升溫及伊朗對美強硬立場；金價收在3606.14，單日下跌22.54美元。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)",
+  "TradingView news (dpa-AFX)"
+ ]
+}
