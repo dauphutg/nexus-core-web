@@ -24,12 +24,12 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 
 ## Track record (December 2026)
 
-- Plans published: 6; graded: 5; zone reached: 9; Target 1 reached: 0; invalidated: 6; total: -7.9R
+- Plans published: 6; graded: 6; zone reached: 10; Target 1 reached: 0; invalidated: 7; total: -8.9R
 - Full list and grading rules: https://nexuscore.trade/en/track-record/
 
 ## Recent plans
 
-- [2026-12-02 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-02-newyork/): SELL, main zone 3700–3712: Pending
+- [2026-12-02 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-02-newyork/): SELL, main zone 3700–3712: Invalidated -1R
 - [2026-12-02 Pre-London update](https://nexuscore.trade/en/plan/2026-12-02-london/): SELL, main zone 3627–3636: Closed at session end -0.91R
 - [2026-12-02 Asia plan](https://nexuscore.trade/en/plan/2026-12-02-asia/): SELL, main zone 3627–3636: Invalidated -1R
 - [2026-12-01 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-01-newyork/): BUY, main zone 3645–3653: Invalidated -2R
@@ -93,9 +93,12 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [What is the difference between XAUUSD and gold futures?](https://nexuscore.trade/en/learn/xauusd-vs-gold-futures/): XAUUSD is the spot price of one ounce of gold in dollars, traded over the counter or through CFDs almost 24 hours a day with no expiry. Gold futures such as COM
 - [What are the costs of trading gold (spread, commission, swap)?](https://nexuscore.trade/en/learn/gold-spread-and-trading-costs/): Trading XAUUSD costs you the spread (the gap between buy and sell price), sometimes a commission per lot, and an overnight swap if you hold past the daily rollo
 - [What is the Monday gap in gold?](https://nexuscore.trade/en/learn/gold-monday-gap/): Spot gold closes on Friday at 17:00 New York time and reopens on Sunday at 18:00 New York time. If important news breaks over the weekend, the first price on Su
+- [What risk-reward ratio should I use for gold?](https://nexuscore.trade/en/learn/risk-reward-ratio-gold/): Risk-reward compares the distance to your stop with the distance to your target. With a 1:2 ratio, risking 10 dollars of price to make 20, you only need to win 
+- [What are the most common gold trading mistakes for beginners?](https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/): The most common beginner mistakes on XAUUSD are using too much size for how fast gold moves, trading without a level that proves the idea wrong, chasing candles
 
 ## Why gold moved (recent days)
 
+- [2026-12-02: Gold rises 1.55% as soft US jobs data eases higher-for-longer rate bets](https://nexuscore.trade/en/why-gold-moved/2026-12-02-jobs/) (+1.55%)
 - [2026-12-01: Gold falls 0.62% as a stronger dollar, higher yields and Fed hike bets cap a rally](https://nexuscore.trade/en/why-gold-moved/2026-12-01-dollar/) (-0.62%)
 - [2026-11-30: Gold falls 0.81% as a firmer dollar and Fed rate-hike bets erase an early jump](https://nexuscore.trade/en/why-gold-moved/2026-11-30-fed/) (-0.81%)
 - [2026-11-27: Gold jumps 2.41% as easing AI jitters lift risk appetite and the dollar rally stalls](https://nexuscore.trade/en/why-gold-moved/2026-11-27-risk-on/) (+2.41%)
@@ -105,7 +108,6 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [2026-11-23: Gold rose 1.64% in a rebound from a 14-month low as the dollar rally paused](https://nexuscore.trade/en/why-gold-moved/2026-11-23-dollar/) (+1.64%)
 - [2026-11-20: Gold fell 2.6% to a near 15-month low as Fed rate-hike bets and a market rout weighed](https://nexuscore.trade/en/why-gold-moved/2026-11-20-fed/) (-2.6%)
 - [2026-11-19: Gold fell 2.86% to a new 14-month low as Fed rate-hike bets and a firm dollar weighed](https://nexuscore.trade/en/why-gold-moved/2026-11-19-fed/) (-2.86%)
-- [2026-11-18: Gold fell 3.36% to a 14-month low as hawkish Fed signals lifted the dollar and yields](https://nexuscore.trade/en/why-gold-moved/2026-11-18-fed/) (-3.36%)
 
 ## Pages
 
