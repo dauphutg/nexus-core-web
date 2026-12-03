@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-03",
+ "open": 3659.53,
+ "close": 3733.43,
+ "high": 3778.11,
+ "low": 3637.82,
+ "change": 73.9,
+ "change_pct": 2.02,
+ "biggest_hour": {
+  "start_vn": "2026-12-03 16:00",
+  "move": 46.24
+ },
+ "candles": 92,
+ "tag": "risk-off",
+ "headline": {
+  "en": "Gold jumps 2.02% to a 2-week high as a crypto sell-off and softer Fed bets lift demand",
+  "ar": "الذهب يقفز 2.02% إلى أعلى مستوى في أسبوعين مع موجة بيع العملات المشفرة وتوقعات فيدرالي أقل تشدداً",
+  "vi": "Vàng tăng 2,02% lên đỉnh 2 tuần khi tiền số bị bán tháo và kỳ vọng Fed bớt cứng rắn",
+  "zh": "加密貨幣遭拋售、聯準會利率預期轉軟，金價大漲2.02%至兩週高位"
+ },
+ "reasons": [
+  {
+   "en": "The biggest hour began at 09:00 UTC, when gold climbed $46.24 from about 3652.79 to 3699.02; Reuters said gold extended gains as markets braced for the key US jobs report.",
+   "ar": "بدأت أكبر ساعة حركة عند 09:00 بتوقيت UTC، إذ صعد الذهب 46.24 دولار من نحو 3652.79 إلى 3699.02؛ وقالت رويترز إن الذهب واصل مكاسبه مع استعداد الأسواق لتقرير الوظائف الأمريكي المهم.",
+   "vi": "Giờ biến động mạnh nhất bắt đầu 09:00 UTC, vàng tăng 46,24 USD từ khoảng 3652,79 lên 3699,02; Reuters cho biết vàng nối dài đà tăng khi thị trường chờ báo cáo việc làm quan trọng của Mỹ.",
+   "zh": "波動最大的時段始於UTC 09:00，金價由約3652.79升至3699.02，漲46.24美元；路透指市場等待關鍵美國就業報告，金價延續漲勢。"
+  },
+  {
+   "en": "Dow Jones and Reuters headlines described crypto investors fleeing Bitcoin for gold, and gold peaked at 3778.11 around 13:00 UTC.",
+   "ar": "وصفت عناوين داو جونز ورويترز تحول مستثمري العملات المشفرة من البيتكوين إلى الذهب، وبلغ الذهب ذروته عند 3778.11 قرابة 13:00 بتوقيت UTC.",
+   "vi": "Tin Dow Jones và Reuters nói nhà đầu tư tiền số rời Bitcoin sang vàng; vàng đạt đỉnh 3778,11 khoảng 13:00 UTC.",
+   "zh": "道瓊與路透報導指加密貨幣投資人撤出比特幣轉向黃金，金價約於UTC 13:00觸及高點3778.11。"
+  },
+  {
+   "en": "Reuters later said gold rallied to an over 2-week high on a softer Fed rate outlook; it closed the day at 3733.43, up $73.90.",
+   "ar": "وقالت رويترز لاحقاً إن الذهب ارتفع إلى أعلى مستوى في أكثر من أسبوعين بفضل توقعات أقل تشدداً لأسعار الفائدة الفيدرالية؛ وأغلق اليوم عند 3733.43 مرتفعاً 73.90 دولار.",
+   "vi": "Sau đó Reuters cho biết vàng lên đỉnh hơn 2 tuần nhờ triển vọng lãi suất Fed mềm hơn; đóng ngày ở 3733,43, tăng 73,90 USD.",
+   "zh": "路透稍後指出，聯準會利率前景轉軟推動金價升至逾兩週高位；全日收於3733.43，上漲73.90美元。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)"
+ ]
+}

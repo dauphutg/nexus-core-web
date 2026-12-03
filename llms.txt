@@ -25,12 +25,12 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 
 ## Track record (December 2026)
 
-- Plans published: 9; graded: 8; zone reached: 13; Target 1 reached: 1; invalidated: 8; total: -8.7R
+- Plans published: 9; graded: 9; zone reached: 15; Target 1 reached: 2; invalidated: 9; total: -8.2R
 - Full list and grading rules: https://nexuscore.trade/en/track-record/
 
 ## Recent plans
 
-- [2026-12-03 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-03-newyork/): TWO-WAY, leaning BUY, main zone 3743–3748: Pending
+- [2026-12-03 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-03-newyork/): TWO-WAY, leaning BUY, main zone 3743–3748: Mixed +0.45R
 - [2026-12-03 Pre-London update](https://nexuscore.trade/en/plan/2026-12-03-london/): TWO-WAY, leaning SELL, main zone 3680–3690: Mixed +0.38R
 - [2026-12-03 Asia plan](https://nexuscore.trade/en/plan/2026-12-03-asia/): TWO-WAY, leaning BUY, main zone 3680–3690: Closed at session end -0.14R
 - [2026-12-02 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-02-newyork/): SELL, main zone 3700–3712: Invalidated -1R
@@ -96,9 +96,11 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [What is the Monday gap in gold?](https://nexuscore.trade/en/learn/gold-monday-gap/): Spot gold closes on Friday at 17:00 New York time and reopens on Sunday at 18:00 New York time. If important news breaks over the weekend, the first price on Su
 - [What risk-reward ratio should I use for gold?](https://nexuscore.trade/en/learn/risk-reward-ratio-gold/): Risk-reward compares the distance to your stop with the distance to your target. With a 1:2 ratio, risking 10 dollars of price to make 20, you only need to win 
 - [What are the most common gold trading mistakes for beginners?](https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/): The most common beginner mistakes on XAUUSD are using too much size for how fast gold moves, trading without a level that proves the idea wrong, chasing candles
+- [How do you do multi-timeframe analysis on gold?](https://nexuscore.trade/en/learn/multi-timeframe-analysis-gold/): Multi-timeframe analysis means reading gold from the top down: the daily chart for the main trend and key levels, H4 for the current swing, H1 for the structure
 
 ## Why gold moved (recent days)
 
+- [2026-12-03: Gold jumps 2.02% to a 2-week high as a crypto sell-off and softer Fed bets lift demand](https://nexuscore.trade/en/why-gold-moved/2026-12-03-risk-off/) (+2.02%)
 - [2026-12-02: Gold rises 1.55% as soft US jobs data eases higher-for-longer rate bets](https://nexuscore.trade/en/why-gold-moved/2026-12-02-jobs/) (+1.55%)
 - [2026-12-01: Gold falls 0.62% as a stronger dollar, higher yields and Fed hike bets cap a rally](https://nexuscore.trade/en/why-gold-moved/2026-12-01-dollar/) (-0.62%)
 - [2026-11-30: Gold falls 0.81% as a firmer dollar and Fed rate-hike bets erase an early jump](https://nexuscore.trade/en/why-gold-moved/2026-11-30-fed/) (-0.81%)
@@ -108,7 +110,6 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [2026-11-24: Gold drops 2.2% as hawkish Fed bets and rising real yields weigh](https://nexuscore.trade/en/why-gold-moved/2026-11-24-fed/) (-2.24%)
 - [2026-11-23: Gold rose 1.64% in a rebound from a 14-month low as the dollar rally paused](https://nexuscore.trade/en/why-gold-moved/2026-11-23-dollar/) (+1.64%)
 - [2026-11-20: Gold fell 2.6% to a near 15-month low as Fed rate-hike bets and a market rout weighed](https://nexuscore.trade/en/why-gold-moved/2026-11-20-fed/) (-2.6%)
-- [2026-11-19: Gold fell 2.86% to a new 14-month low as Fed rate-hike bets and a firm dollar weighed](https://nexuscore.trade/en/why-gold-moved/2026-11-19-fed/) (-2.86%)
 
 ## Pages
 
