@@ -2,8 +2,8 @@
  "v": 1,
  "rules": 5,
  "date": "2026-12-03",
- "edition": "0700",
- "updated_vn": "2026-12-03 06:14",
+ "edition": "1345",
+ "updated_vn": "2026-12-03 13:48",
  "daily_close_vn": "2026-12-04 05:00",
  "bias": "TWO_WAY",
  "zones": [
@@ -13,7 +13,7 @@
    "hi": 3690.0,
    "edge": 3680.0,
    "void": 3693.0,
-   "t1": 3679.9,
+   "t1": 3662,
    "main": true,
    "grade": "B"
   },
