@@ -4,37 +4,34 @@
 
 NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three times each trading day: before the Asia session (07:00 GMT+7), before London (13:45 GMT+7) and before New York (19:30 GMT+7). Each plan gives the bias, the main zone, targets, the level that invalidates the view, scenarios with rough probabilities, and the economic calendar. Every plan is graded in public on 15-minute candles after it expires: wins, losses and misses all stay on the record. Analysis only, not financial advice.
 
-## Latest plan (2026-12-04, Asia plan, updated 2026-12-04 06:34 GMT+7)
+## Latest plan (2026-12-04, Pre-London update, updated 2026-12-04 13:48 GMT+7)
 
-- Permanent page: https://nexuscore.trade/en/plan/2026-12-04-asia/
-- Bias: TWO-WAY, leaning BUY
-- Summary: Two-way, leaning long at 3687⁠–⁠3696; 3742⁠–⁠3754 upper edge watch-only, NFP sets direction
-- Main zone: BUY 3687–3696
-- Target T1: 3742
-- Target T2: 3754
-- Target T3: 3772.1
-- Target T4: 3778.1
-- Target T5: 3807.5
-- Target T6: 3839.2
-- Target T7: 3854.7
-- Target T8: 3720.5
-- Target T9: 3704.6
-- Target T10: 3689.9
-- Target T11: 3662.1
-- Target T12: 3637.8
-- Expected range: 3637.8–3807.5
-- View is wrong if: Buy side: an M15 close below 3684 with the next candle holding → longs at 3687⁠–⁠3722 off, only 3655.8⁠–⁠3666 remains after confirmation. Near sell side: an M15 close above 3757 → drop the 3742⁠–⁠3754 upper edge; an M15 close above 3773.1 → the 3754.4⁠–⁠3772.1 breakout buy zone activates.
-- Main scenario (~50%, BUY): Before the release: range trade inside 3687⁠–⁠3754, a dip to 3716 / 3704.6 then a bounce; zones in play before NFP: 3714⁠–⁠3722 and 3687⁠–⁠3696 (after confirmation); 3742⁠–⁠3754 above is watch-only.
-- Alternate scenario (~25%, BUY): Soft or in-line NFP / holding above 3714: a push to test 3742⁠–⁠3754, then 3772.1; an M15 close above 3773.1 → the 3754.4⁠–⁠3772.1 breakout buy zone, objective 3790.6⁠–⁠3807.5.
-- Alternate scenario (~25%, SELL): Hot NFP (jobs above 92K / wages above 0.3%) / an M15 close below 3684: H4 support lost → a flush to 3655.8⁠–⁠3666, deeper 3637.8; longs reconsidered only at 3655.8⁠–⁠3666 after the post-release H4 candle closes and M15 confirms.
+- Permanent page: https://nexuscore.trade/en/plan/2026-12-04-london/
+- Bias: TWO-WAY
+- Summary: Two-way, no trade zone: watch 3662⁠–⁠3670 / 3684⁠–⁠3692 resistance, NFP sets direction
+- Target T1: 3642
+- Target T2: 3637.8
+- Target T3: 3632–3640
+- Target T4: 3630.5
+- Target T5: 3600–3610
+- Target T6: 3667.7
+- Target T7: 3689.9
+- Target T8: 3703.9
+- Target T9: 3742–3754
+- Expected range: 3600–3754
+- View is wrong if: Sell-the-bounce side: an M15 close above 3695 → shorts off, longs reconsidered. Buy side: only after M15 prints a low and closes back above 3662.
+- Main scenario (~50%, SELL): Before the release: after a flush of nearly a full day's range, price is prone to drift or a technical bounce inside 3642⁠–⁠3670; no chasing; the 3662⁠–⁠3670 sell side is watch-only.
+- Alternate scenario (~25%, SELL): Hot NFP: an M15 close below 3631 → further downside, objective 3600⁠–⁠3610 (round-number area); 3632⁠–⁠3640 turns into resistance after the release, wait for the post-release H4 close.
+- Alternate scenario (~25%, BUY): Soft NFP: a bounce to 3667.7, then 3684⁠–⁠3692 (resistance: the H4 level just lost); an M15 close above 3695 → the sell idea is dropped, new longs only considered on a confirmed pullback into 3662⁠–⁠3670.
 
 ## Track record (December 2026)
 
-- Plans published: 10; graded: 9; zone reached: 15; Target 1 reached: 2; invalidated: 9; total: -8.2R
+- Plans published: 11; graded: 9; zone reached: 15; Target 1 reached: 2; invalidated: 9; total: -8.2R
 - Full list and grading rules: https://nexuscore.trade/en/track-record/
 
 ## Recent plans
 
+- [2026-12-04 Pre-London update](https://nexuscore.trade/en/plan/2026-12-04-london/): TWO-WAY: Pending
 - [2026-12-04 Asia plan](https://nexuscore.trade/en/plan/2026-12-04-asia/): TWO-WAY, leaning BUY, main zone 3687–3696: Pending
 - [2026-12-03 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-03-newyork/): TWO-WAY, leaning BUY, main zone 3743–3748: Mixed +0.45R
 - [2026-12-03 Pre-London update](https://nexuscore.trade/en/plan/2026-12-03-london/): TWO-WAY, leaning SELL, main zone 3680–3690: Mixed +0.38R
@@ -46,7 +43,6 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [2026-12-01 Pre-London update](https://nexuscore.trade/en/plan/2026-12-01-london/): SELL, main zone 3720–3733: Invalidated -1.75R
 - [2026-12-01 Asia plan](https://nexuscore.trade/en/plan/2026-12-01-asia/): SELL, main zone 3720–3733: Invalidated -2.28R
 - [2026-11-30 Pre-New York plan](https://nexuscore.trade/en/plan/2026-11-30-newyork/): TWO-WAY, leaning SELL, main zone 3663–3678: Zone not reached 0R
-- [2026-11-30 Pre-London update](https://nexuscore.trade/en/plan/2026-11-30-london/): TWO-WAY, leaning SELL, main zone 3731–3746: Target 1 reached -0.12R
 
 ## Gold trading Q&A
 
