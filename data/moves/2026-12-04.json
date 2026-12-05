@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-04",
+ "open": 3732.2,
+ "close": 3794.59,
+ "high": 3796.83,
+ "low": 3630.72,
+ "change": 62.39,
+ "change_pct": 1.67,
+ "biggest_hour": {
+  "start_vn": "2026-12-04 20:00",
+  "move": 58.88
+ },
+ "candles": 92,
+ "tag": "nfp",
+ "headline": {
+  "en": "Gold rises 1.67% as a surprise US payrolls drop hits the dollar and yields",
+  "ar": "الذهب يرتفع 1.67% بعد تراجع مفاجئ في الوظائف الأمريكية ضغط على الدولار والعوائد",
+  "vi": "Vàng tăng 1,67% khi bảng lương Mỹ bất ngờ giảm, kéo USD và lợi suất đi xuống",
+  "zh": "美國非農意外減少打壓美元與殖利率，金價上漲1.67%"
+ },
+ "reasons": [
+  {
+   "en": "Before the data gold slid to a day low of 3630.72 around 08:00 UTC; Reuters said a sturdy dollar kept pressure on prices ahead of the US jobs report.",
+   "ar": "قبل البيانات تراجع الذهب إلى أدنى مستوى في اليوم عند 3630.72 قرابة 08:00 بتوقيت UTC؛ وقالت رويترز إن قوة الدولار أبقت الضغط على الأسعار قبل تقرير الوظائف الأمريكي.",
+   "vi": "Trước tin, vàng giảm về đáy ngày 3630,72 khoảng 08:00 UTC; Reuters cho biết USD vững tiếp tục gây áp lực trước báo cáo việc làm Mỹ.",
+   "zh": "數據公布前，金價約於UTC 08:00跌至日低3630.72；路透指美元走強，在美國就業報告前持續施壓金價。"
+  },
+  {
+   "en": "US payrolls fell by 6,000 versus a forecast gain of 90,000, while unemployment eased to 4%; in the hour from 13:00 UTC gold jumped $58.88 to 3708.21 as the dollar and yields fell.",
+   "ar": "تراجعت الوظائف الأمريكية بمقدار 6,000 مقابل توقعات بزيادة 90,000، فيما انخفضت البطالة إلى 4%؛ وفي الساعة التي بدأت عند 13:00 بتوقيت UTC قفز الذهب 58.88 دولار إلى 3708.21 مع تراجع الدولار والعوائد.",
+   "vi": "Bảng lương phi nông nghiệp Mỹ giảm 6.000 so với dự báo tăng 90.000, thất nghiệp lùi về 4%; trong giờ từ 13:00 UTC vàng tăng 58,88 USD lên 3708,21 khi USD và lợi suất giảm.",
+   "zh": "美國非農就業減少6,000人，預期為增加90,000人，失業率則降至4%；UTC 13:00起的一小時內，隨美元與殖利率走低，金價大漲58.88美元至3708.21。"
+  },
+  {
+   "en": "Reuters said weak jobs data eased worries about higher rates, putting gold on track for a second weekly gain; it closed at 3794.59, near the day high of 3796.83.",
+   "ar": "قالت رويترز إن ضعف بيانات الوظائف خفف المخاوف من رفع الفائدة، ليتجه الذهب نحو مكسب أسبوعي ثانٍ؛ وأغلق عند 3794.59 قرب أعلى مستوى في اليوم عند 3796.83.",
+   "vi": "Reuters cho biết số liệu việc làm yếu làm dịu lo ngại lãi suất cao hơn, đưa vàng tới tuần tăng thứ hai; vàng đóng cửa 3794,59, sát đỉnh ngày 3796,83.",
+   "zh": "路透指疲弱的就業數據緩解了升息疑慮，金價可望連續第二週上漲；收盤於3794.59，接近日高3796.83。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (Benzinga)",
+  "TradingView news (newswires)"
+ ]
+}
