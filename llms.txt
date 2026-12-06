@@ -121,7 +121,13 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [Plan vàng hôm nay (Tiếng Việt)](https://nexuscore.trade/vi/today/): the same plan in Vietnamese
 - [今日黃金計畫（繁體中文）](https://nexuscore.trade/zh-hant/today/): the same plan in Traditional Chinese
 - [Terms of Use](https://nexuscore.trade/en/terms/), [Privacy Policy](https://nexuscore.trade/en/privacy/), [Risk Disclosure](https://nexuscore.trade/en/risk-disclosure/)
-- [Track record](https://nexuscore.trade/en/track-record/): every plan this month and how it played out
+- [Track record](https://nexuscore.trade/en/track-record/): every plan, graded week by week
+- [سعر غرام الذهب اليوم](https://nexuscore.trade/ar/gold-gram-price/): gold price per gram today (24/22/21/18K) in USD, SAR, AED and QAR, from the latest closed hourly candle
+- [سعر الذهب اليوم في السعودية](https://nexuscore.trade/ar/gold-price-saudi-arabia/): gold price today in SAR (fixed US-dollar peg 3.75)
+- [سعر الذهب اليوم في الإمارات](https://nexuscore.trade/ar/gold-price-uae/): gold price today in AED (fixed US-dollar peg 3.6725)
+- [سعر الذهب اليوم في قطر](https://nexuscore.trade/ar/gold-price-qatar/): gold price today in QAR (fixed US-dollar peg 3.64)
+- [سعر الذهب اليوم في البحرين](https://nexuscore.trade/ar/gold-price-bahrain/): gold price today in BHD (fixed US-dollar peg 0.376)
+- [سعر الذهب اليوم في عُمان](https://nexuscore.trade/ar/gold-price-oman/): gold price today in OMR (fixed US-dollar peg 0.3845)
 - [VIP Plan](https://nexuscore.trade/en/signals/): members-only daily analysis, 1–2 focused zones with real-time updates
 - [NEXUS CORE Gold EA](https://nexuscore.trade/en/ea/): MetaTrader 5 Expert Advisor that trades the published daily plan (licence via Telegram)
 - [Plan data (JSON)](https://nexuscore.trade/data/latest.json): machine-readable latest plan
