@@ -3689,6 +3689,9 @@
     <loc>https://nexuscore.trade/en/learn/how-pce-affects-gold/</loc>
     <lastmod>2026-11-24T08:00:00+07:00</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-pce-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-pce-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-pce-affects-gold/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/en/learn/gold-trading-plan-london-session/</loc>
@@ -3910,6 +3913,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/free-daily-xauusd-analysis/"/>
   </url>
   <url>
+    <loc>https://nexuscore.trade/ar/learn/how-pce-affects-gold/</loc>
+    <lastmod>2026-12-07T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-pce-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-pce-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-pce-affects-gold/"/>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/zh-hant/learn/</loc>
     <lastmod>2026-12-04T19:38:00+07:00</lastmod>
     <priority>0.7</priority>
@@ -4052,5 +4063,10 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-weekly-outlook/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-weekly-outlook/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-weekly-outlook/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/ar/gold-gram-price/</loc>
+    <lastmod>2026-12-04T12:00:00+00:00</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>

@@ -16,7 +16,7 @@ Reads template.html + data/latest.json + data/plans/*.json + data/grades.json an
   en/index.html (points to /), sitemap.xml, llms.txt.
 app.js still runs on top for visitors (local time, alerts, email). Run after every data change.
 """
-import glob, html, json, os, re, subprocess, sys, datetime as dt
+import glob, html, json, os, re, subprocess, sys, time, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from site_copy import COPY, UPDATED
 import ea_terms as _EAT
@@ -1644,6 +1644,78 @@ def move_page(lang, m):
     return finish(doc, head_tags(lang, title, desc, paths, img_for(P, 'en'), pub, og='article'), ld(art, bc))
 
 
+# ---------- Arabic gold price per gram (approved 07/12/2026: Gulf push, Google query "سعر جرام الذهب اليوم") ----------
+GRAM_PATH = '/ar/gold-gram-price/'
+OZ_G = 31.1035
+GULF_FX = [('ريال سعودي', 'SAR', 3.75), ('درهم إماراتي', 'AED', 3.6725), ('ريال قطري', 'QAR', 3.64)]   # pegged to the US dollar
+KARATS = [('عيار 24', 1.0), ('عيار 22', 22 / 24), ('عيار 21', 0.875), ('عيار 18', 0.75)]
+
+
+def gram_price():
+    """latest closed H1 XAUUSD candle kept by the hidden-tab sync (public market data); None if missing or older than 4 days"""
+    try:
+        n = json.loads(read('data/nhap/nen-h1.json'))
+        t_, c_ = n['t'][-1], n['c'][-1]
+    except Exception:
+        return None
+    if time.time() - t_ > 4 * 86400: return None
+    return float(c_), dt.datetime.fromtimestamp(t_ + 3600, dt.timezone.utc)
+
+
+def gram_page():
+    lang = 'ar'
+    gp = gram_price()
+    if not gp: return None
+    px, at = gp
+    paths = {l: (GRAM_PATH if l == 'ar' else PATH[l]) for l in LANGS}
+    doc = shell(lang, 'learn', paths)
+    g24 = px / OZ_G
+    mecca = at.astimezone(dt.timezone(dt.timedelta(hours=3)))
+    when = f"{mecca.day:02d}/{mecca.month:02d}/{mecca.year} الساعة {mecca.hour:02d}:{mecca.minute:02d} بتوقيت مكة"
+    f2 = lambda v: f"{v:,.2f}"
+    head = ''.join(f'<th>{esc(n_)}</th>' for n_, _, _ in GULF_FX)
+    rows = ''.join(f'<tr><td>{esc(k_)}</td><td class="num" dir="ltr">{f2(g24 * pur)}</td>'
+                   + ''.join(f'<td class="num" dir="ltr">{f2(g24 * pur * fx)}</td>' for _, _, fx in GULF_FX) + '</tr>' for k_, pur in KARATS)
+    table = (f'<div class="card wk-wrap"><table class="wk-table"><thead><tr><th>العيار</th><th>دولار أمريكي</th>{head}</tr></thead>'
+             f'<tbody>{rows}</tbody></table></div>')
+    answer = (f"على أساس سعر الذهب العالمي XAUUSD عند {px:,.2f} دولار للأونصة ({when})، يبلغ سعر غرام الذهب عيار 24 نحو "
+              f"{f2(g24 * 3.75)} ريال سعودي أو {f2(g24 * 3.6725)} درهم إماراتي، وعيار 21 نحو {f2(g24 * 0.875 * 3.75)} ريال سعودي. "
+              "هذا سعر السوق العالمي دون المصنعية أو الضريبة.")
+    secs = [
+        ('كيف نحسب سعر الغرام', ['الأونصة الواحدة تساوي 31.1035 غرامًا، لذلك سعر غرام عيار 24 = سعر الأونصة بالدولار ÷ 31.1035. العيارات الأقل تُحسب بنسبة نقائها: عيار 22 = 22 من 24، وعيار 21 = 87.5%، وعيار 18 = 75%.',
+                                  'نحوّل إلى العملات الخليجية بسعر الربط الثابت مع الدولار: 3.75 ريال سعودي، و3.6725 درهم إماراتي، و3.64 ريال قطري لكل دولار.']),
+        ('لماذا يختلف سعر محل الذهب', ['محلات الذهب تضيف المصنعية (أجرة الصنع) وهامش ربح، وقد تُضاف ضريبة القيمة المضافة على المشغولات بحسب البلد. لذلك يكون سعر القطعة في المحل أعلى من سعر الغرام العالمي المعروض هنا.',
+                                       'سبائك الاستثمار عالية النقاء تكون عادة أقرب إلى السعر العالمي من المشغولات.']),
+        ('متى يتحدّث هذا السعر', ['نحدّث هذه الصفحة عدة مرات في كل يوم تداول مع خطط الذهب لجلسات آسيا ولندن ونيويورك، اعتمادًا على آخر شمعة ساعة مكتملة. السوق مغلق في عطلة نهاية الأسبوع، فيبقى آخر سعر يوم الجمعة.']),
+    ]
+    sec_html = ''.join(f'<h2 class="ah">{esc(h_)}</h2>' + ''.join(f'<p>{esc(p_)}</p>' for p_ in ps) for h_, ps in secs)
+    faq = [('هل هذا سعر البيع في المحلات؟', 'لا. هذا سعر السوق العالمي للغرام دون مصنعية أو ضريبة أو هامش ربح، ويُستخدم مرجعًا لمعرفة إن كان سعر المحل معقولًا.'),
+           ('لماذا يتغير السعر خلال اليوم؟', 'لأنه مرتبط بسعر الأونصة XAUUSD الذي يتحرك مع الدولار وعوائد السندات والبيانات الأمريكية مثل التضخم والوظائف وقرارات الفيدرالي.'),
+           ('أين أرى خطة الذهب لليوم؟', 'تنشر NEXUS CORE خطة مجانية ثلاث مرات يوميًا بالمناطق والأهداف ومستوى الإلغاء، وتُقيَّم كل خطة علنًا بعد الجلسة.')]
+    faq_html = ''.join(f'<details class="card qa"><summary>{esc(q_)}</summary><p>{esc(a_)}</p></details>' for q_, a_ in faq)
+    rel = [r for r in ('why-is-gold-falling', 'why-is-gold-rising', 'gold-and-the-us-dollar', 'what-is-xauusd') if r in LEARN['ar']]
+    rel_html = ''.join(f'<a class="card rel" href="{learn_path(lang, r)}">{esc(LEARN[lang][r]["q"])}</a>' for r in rel)
+    body = (f'  <section id="view-learn">\n    <div class="plan-head"><div><p class="eyebrow"><a href="{learn_index_path(lang)}">{esc(t(lang, "ln_eyebrow"))}</a></p>'
+            f'<h1>سعر غرام الذهب اليوم بالريال السعودي والدرهم الإماراتي</h1><p class="lede">{esc(when)} · سعر الأونصة <span dir="ltr">{px:,.2f}</span> دولار</p></div></div>\n'
+            f'    <div class="card answer"><p class="eyebrow">{esc(t(lang, "ln_short"))}</p><p>{esc(answer)}</p></div>\n'
+            f'    {table}\n'
+            f'    <p><a class="btn" href="{today_path(lang)}">خطة الذهب لليوم{ARROW}</a></p>\n'
+            f'    <div class="layout">\n      <article class="stack prose">{sec_html}</article>\n'
+            f'      <div class="stack">{example_box("plan", lang)}<h2>{esc(t(lang, "ln_related"))}</h2><div class="stack-sm">{rel_html}</div></div>\n    </div>\n'
+            f'    <h2>{esc(t(lang, "ln_faq"))}</h2><div class="stack-sm">{faq_html}</div>\n'
+            f'    <p class="muted small">سعر مرجعي من السوق العالمي، ليس عرض بيع أو شراء. تحليل فني فقط، وليس نصيحة استثمارية.</p>\n  </section>')
+    doc = set_view(doc, body)
+    title = 'سعر جرام الذهب اليوم عيار 24 و21 بالريال والدرهم'
+    desc = answer[:300]
+    url = SITE + GRAM_PATH
+    page_ld = {'@type': 'WebPage', '@id': url, 'name': title, 'description': desc, 'inLanguage': HL[lang], 'dateModified': at.isoformat(),
+               'isPartOf': {'@id': SITE + '/#website'}}
+    fq = {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': HL[lang], 'mainEntity': [
+        {'@type': 'Question', 'name': q_, 'acceptedAnswer': {'@type': 'Answer', 'text': a_}} for q_, a_ in faq]}
+    bc = crumbs(lang, [('NEXUS CORE', PATH[lang]), (t(lang, 'ln_eyebrow'), learn_index_path(lang)), ('سعر غرام الذهب', GRAM_PATH)])
+    return finish(doc, head_tags(lang, title, desc, paths, SITE + '/assets/logo-banner.png', og='website', langs=['ar']), ld(page_ld, fq, bc))
+
+
 def learn_index(lang):
     paths = {l: (learn_index_path(l) if l in LEARN_LANGS else PATH[l]) for l in LANGS}
     doc = shell(lang, 'learn', paths)
@@ -1652,6 +1724,7 @@ def learn_index(lang):
     mv = ''.join(f'<a class="card rel" href="{move_path(lang, m)}">{esc(day_label(dt.date.fromisoformat(m["date"]), lang))}: {esc(L(m["headline"], lang))}</a>' for m in list(reversed(MOVES))[:10])
     body = (f'  <section id="view-learn">\n    <div class="plan-head"><div><p class="eyebrow">{esc(t(lang, "ln_eyebrow"))}</p><h1>{esc(t(lang, "ln_index_h1"))}</h1>'
             f'<p class="lede">{esc(t(lang, "ln_index_lede"))}</p></div></div>\n'
+            + (f'    <a class="vip-strip" href="{GRAM_PATH}"><span class="vip-tag">ذهب</span><span class="t">سعر غرام الذهب اليوم بالريال السعودي والدرهم الإماراتي</span><span class="go">{ARROW}</span></a>\n' if lang == 'ar' and gram_price() else '') +
             f'    {("<h2>" + esc(t(lang, "mv_recent")) + "</h2><div class=\"stack-sm\">" + mv + "</div>") if mv else ""}\n'
             f'    <h2>{esc(t(lang, "ln_all"))}</h2>\n    <div class="qgrid">{ql}</div>\n  </section>')
     doc = set_view(doc, body)
@@ -1731,6 +1804,8 @@ def sitemap():
         one(lang, learn_index_path(lang), updated_dt(P).isoformat(), '0.7', {l: learn_index_path(l) for l in LEARN_LANGS})
         for slug, x in LEARN[lang].items():
             one(lang, learn_path(lang, slug), x['publish'] + 'T08:00:00+07:00', '0.6', learn_pair(lang, slug))
+    gp = gram_price()
+    if gp: one('ar', GRAM_PATH, gp[1].isoformat(), '0.7', {'ar': GRAM_PATH})
     out.append('</urlset>')
     return '\n'.join(out) + '\n'
 
@@ -1857,6 +1932,9 @@ if __name__ == '__main__':
         write(learn_index_path(lang).strip('/') + '/index.html', learn_index(lang))
         for slug in LEARN[lang]:
             write(learn_path(lang, slug).strip('/') + '/index.html', learn_page(lang, slug))
+        if lang == 'ar':
+            gp_html = gram_page()
+            if gp_html: write(GRAM_PATH.strip('/') + '/index.html', gp_html)
             for old in LEARN[lang][slug].get('old_slugs') or []:   # renamed page: the old address forwards to the new one
                 new = SITE + learn_path(lang, slug)
                 write(learn_path(lang, old).strip('/') + '/index.html',
