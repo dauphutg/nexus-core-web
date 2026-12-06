@@ -1703,6 +1703,7 @@ def gram_page():
             f'<h1>سعر غرام الذهب اليوم بالريال السعودي والدرهم الإماراتي</h1><p class="lede">{esc(when)} · سعر الأونصة <span dir="ltr">{px:,.2f}</span> دولار</p></div></div>\n'
             f'    <div class="card answer"><p class="eyebrow">{esc(t(lang, "ln_short"))}</p><p>{esc(answer)}</p></div>\n'
             f'    {table}\n'
+            f'    <h2>سعر الذهب حسب الدولة</h2><div class="qgrid">{country_links()}</div>\n'
             f'    <p><a class="btn" href="{today_path(lang)}">خطة الذهب لليوم{ARROW}</a></p>\n'
             f'    <div class="layout">\n      <article class="stack prose">{sec_html}</article>\n'
             f'      <div class="stack">{example_box("plan", lang)}<h2>{esc(t(lang, "ln_related"))}</h2><div class="stack-sm">{rel_html}</div></div>\n    </div>\n'
@@ -1719,6 +1720,99 @@ def gram_page():
     bc = crumbs(lang, [('NEXUS CORE', PATH[lang]), (t(lang, 'ln_eyebrow'), learn_index_path(lang)), ('سعر غرام الذهب', GRAM_PATH)])
     return finish(doc, head_tags(lang, title, desc, paths, SITE + '/assets/logo-banner.png', og='website', langs=['ar']), ld(page_ld, fq, bc))
 
+
+# ---------- Arabic gold price per Gulf country (approved 07/12/2026: "price today + country" pattern, one page per country) ----------
+# only currencies with a fixed US-dollar peg, so the price needs no live exchange rate (Kuwait's dinar floats against a basket: left out)
+COUNTRIES = [
+    {'path': '/ar/gold-price-saudi-arabia/', 'name': 'السعودية', 'in': 'في السعودية', 'cur': 'ريال سعودي', 'cur_short': 'ريال', 'code': 'SAR', 'def': 'الريال السعودي', 'fx': 3.75,
+     'peg': 'الريال السعودي مربوط بالدولار عند 3.75 ريال منذ عام 1986، لذلك يتحرك سعر الذهب بالريال مع سعره بالدولار تمامًا.',
+     'tz': 3, 'tz_name': 'بتوقيت الرياض', 'main': ('عيار 21', 0.875),
+     'local': [],
+     'note': 'عيار 21 هو الأكثر انتشارًا في مشغولات الذهب في السعودية، ويُستخدم عيار 24 غالبًا للسبائك. لذلك نعرض عيار 21 في الإجابة المختصرة.'},
+    {'path': '/ar/gold-price-uae/', 'name': 'الإمارات', 'in': 'في الإمارات', 'cur': 'درهم إماراتي', 'cur_short': 'درهم', 'code': 'AED', 'def': 'الدرهم الإماراتي', 'fx': 3.6725,
+     'peg': 'الدرهم الإماراتي مربوط بالدولار عند 3.6725 درهم منذ عام 1997، فيتبع سعر الذهب بالدرهم سعره العالمي بالدولار مباشرة.',
+     'tz': 4, 'tz_name': 'بتوقيت الإمارات', 'main': ('عيار 22', 22 / 24),
+     'local': [('سبيكة 10 تولة عيار 24 (116.64 غرامًا)', 116.64)],
+     'note': 'تُعرض أسعار الذهب في دبي وأبوظبي عادة لعيارات 24 و22 و21 و18، ومن أشهر السبائك سبيكة العشر تولات (التولة نحو 11.664 غرامًا).'},
+    {'path': '/ar/gold-price-qatar/', 'name': 'قطر', 'in': 'في قطر', 'cur': 'ريال قطري', 'cur_short': 'ريال قطري', 'code': 'QAR', 'def': 'الريال القطري', 'fx': 3.64,
+     'peg': 'الريال القطري مربوط بالدولار عند 3.64 ريال منذ عام 2001، فيتغير سعر الذهب بالريال القطري بنفس نسبة تغير سعره بالدولار.',
+     'tz': 3, 'tz_name': 'بتوقيت الدوحة', 'main': ('عيار 22', 22 / 24), 'local': [],
+     'note': 'في سوق الذهب في الدوحة تنتشر مشغولات عيار 22 و21 و18، بينما تُسعَّر السبائك عيار 24 أقرب إلى السعر العالمي.'},
+    {'path': '/ar/gold-price-bahrain/', 'name': 'البحرين', 'in': 'في البحرين', 'cur': 'دينار بحريني', 'cur_short': 'دينار', 'code': 'BHD', 'def': 'الدينار البحريني', 'fx': 0.376,
+     'peg': 'الدينار البحريني مربوط بالدولار عند 0.376 دينار للدولار، أي أن الدينار الواحد يساوي نحو 2.66 دولار، لذلك يبدو سعر الغرام بالدينار رقمًا صغيرًا.',
+     'tz': 3, 'tz_name': 'بتوقيت المنامة', 'main': ('عيار 21', 0.875), 'local': [],
+     'note': 'لأن الدينار البحريني من أعلى العملات قيمة، يُكتب سعر الغرام بثلاث خانات عشرية عادة؛ نعرضه هنا بخانتين للتبسيط.'},
+    {'path': '/ar/gold-price-oman/', 'name': 'عُمان', 'in': 'في عُمان', 'cur': 'ريال عماني', 'cur_short': 'ريال عماني', 'code': 'OMR', 'def': 'الريال العماني', 'fx': 0.3845,
+     'peg': 'الريال العماني مربوط بالدولار عند 0.3845 ريال للدولار منذ عام 1986، أي أن الريال العماني يساوي نحو 2.60 دولار.',
+     'tz': 4, 'tz_name': 'بتوقيت مسقط', 'main': ('عيار 21', 0.875), 'local': [],
+     'note': 'يُسعَّر الذهب في مسقط بالريال العماني وبالبيسة (الريال = 1000 بيسة)، وتنتشر مشغولات عيار 21 و22.'},
+]
+
+
+def country_links(skip=None):
+    return ''.join(f'<a class="card rel" href="{c_["path"]}"><strong>سعر الذهب اليوم {esc(c_["in"])}</strong><span class="muted">ب{esc(c_["def"])}</span></a>'
+                   for c_ in COUNTRIES if c_['path'] != skip)
+
+
+def country_page(c_):
+    lang = 'ar'
+    gp = gram_price()
+    if not gp: return None
+    px, at = gp
+    paths = {l: (c_['path'] if l == 'ar' else PATH[l]) for l in LANGS}
+    doc = shell(lang, 'learn', paths)
+    g24 = px / OZ_G
+    fx = c_['fx']
+    loc = at.astimezone(dt.timezone(dt.timedelta(hours=c_['tz'])))
+    when = f"{loc.day:02d}/{loc.month:02d}/{loc.year} الساعة {loc.hour:02d}:{loc.minute:02d} {c_['tz_name']}"
+    f2 = lambda v: f"{v:,.2f}"
+    rows = ''.join(f'<tr><td>{esc(k_)}</td><td class="num" dir="ltr">{f2(g24 * pur * fx)}</td><td class="num" dir="ltr">{f2(g24 * pur * fx * 10)}</td>'
+                   f'<td class="num" dir="ltr">{f2(g24 * pur)}</td></tr>' for k_, pur in KARATS)
+    table = (f'<div class="card wk-wrap"><table class="wk-table"><thead><tr><th>العيار</th><th>الغرام ({esc(c_["code"])})</th><th>10 غرامات ({esc(c_["code"])})</th>'
+             f'<th>الغرام (دولار)</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    extra = [('أونصة ذهب عيار 24 (31.1035 غرامًا)', OZ_G)] + c_['local']
+    extra_rows = ''.join(f'<tr><td>{esc(n_)}</td><td class="num" dir="ltr">{f2(g24 * grams * fx)}</td></tr>' for n_, grams in extra)
+    table2 = f'<div class="card wk-wrap"><table class="wk-table"><thead><tr><th>الوزن</th><th>السعر ({esc(c_["code"])})</th></tr></thead><tbody>{extra_rows}</tbody></table></div>'
+    mk, mp = c_['main']
+    answer = (f"سعر غرام الذهب عيار 24 {c_['in']} اليوم نحو {f2(g24 * fx)} {c_['cur']}، و{mk} نحو {f2(g24 * mp * fx)} {c_['cur_short']}، "
+              f"على أساس سعر الأونصة العالمي {px:,.2f} دولار ({when}). هذا سعر السوق العالمي دون المصنعية أو الضريبة.")
+    secs = [
+        (f"كيف نحسب سعر الذهب ب{c_['def']}", [f"سعر غرام عيار 24 = سعر الأونصة بالدولار ÷ 31.1035، ثم نضربه في {fx} للتحويل إلى {c_['def']}. العيارات الأقل تُحسب بنسبة نقائها: 22 من 24، وعيار 21 = 87.5%، وعيار 18 = 75%.",
+                                                c_['peg']]),
+        (f"الذهب {c_['in']}", [c_['note']]),
+        ('لماذا يختلف سعر المحل', ['محلات الذهب تضيف المصنعية (أجرة الصنع) وهامش ربح، وقد تُضاف ضريبة القيمة المضافة على المشغولات. لذلك يكون سعر القطعة أعلى من سعر الغرام العالمي، بينما تكون السبائك عالية النقاء أقرب إليه.']),
+        ('متى يتحدّث السعر', ['نحدّث الصفحة عدة مرات في كل يوم تداول مع خطط الذهب لجلسات آسيا ولندن ونيويورك، من آخر شمعة ساعة مكتملة. في عطلة نهاية الأسبوع يبقى آخر سعر يوم الجمعة.']),
+    ]
+    sec_html = ''.join(f'<h2 class="ah">{esc(h_)}</h2>' + ''.join(f'<p>{esc(p_)}</p>' for p_ in ps) for h_, ps in secs)
+    faq = [(f"كم سعر غرام الذهب عيار 21 {c_['in']} اليوم؟", f"نحو {f2(g24 * 0.875 * fx)} {c_['cur']} حسب آخر تحديث ({when})، دون مصنعية أو ضريبة."),
+           (f"هل يتأثر سعر الذهب {c_['in']} بسعر الصرف؟", f"بالكاد، لأن {c_['def']} مربوط بالدولار بسعر ثابت. ما يحرّك السعر هو سعر الأونصة العالمي XAUUSD."),
+           ('هل هذا سعر البيع في المحلات؟', 'لا. هذا سعر مرجعي من السوق العالمي، يساعدك على معرفة إن كان سعر المحل معقولًا بعد إضافة المصنعية.'),
+           ('أين أرى خطة الذهب لليوم؟', 'تنشر NEXUS CORE خطة مجانية ثلاث مرات يوميًا بالمناطق والأهداف ومستوى الإلغاء، وتُقيَّم كل خطة علنًا بعد الجلسة.')]
+    faq_html = ''.join(f'<details class="card qa"><summary>{esc(q_)}</summary><p>{esc(a_)}</p></details>' for q_, a_ in faq)
+    rel = [r for r in ('why-is-gold-rising', 'why-is-gold-falling', 'gold-and-the-us-dollar', 'what-is-xauusd') if r in LEARN['ar']]
+    rel_html = (f'<a class="card rel" href="{GRAM_PATH}">سعر غرام الذهب اليوم بالريال والدرهم</a>'
+                + ''.join(f'<a class="card rel" href="{learn_path(lang, r)}">{esc(LEARN[lang][r]["q"])}</a>' for r in rel))
+    h1 = f"سعر الذهب اليوم {c_['in']} ب{c_['def']}"
+    body = (f'  <section id="view-learn">\n    <div class="plan-head"><div><p class="eyebrow"><a href="{GRAM_PATH}">سعر غرام الذهب</a></p>'
+            f'<h1>{esc(h1)}</h1><p class="lede">{esc(when)} · سعر الأونصة <span dir="ltr">{px:,.2f}</span> دولار</p></div></div>\n'
+            f'    <div class="card answer"><p class="eyebrow">{esc(t(lang, "ln_short"))}</p><p>{esc(answer)}</p></div>\n'
+            f'    {table}\n    {table2}\n'
+            f'    <p><a class="btn" href="{today_path(lang)}">خطة الذهب لليوم{ARROW}</a></p>\n'
+            f'    <div class="layout">\n      <article class="stack prose">{sec_html}</article>\n'
+            f'      <div class="stack">{example_box("plan", lang)}<h2>{esc(t(lang, "ln_related"))}</h2><div class="stack-sm">{rel_html}</div></div>\n    </div>\n'
+            f'    <h2>{esc(t(lang, "ln_faq"))}</h2><div class="stack-sm">{faq_html}</div>\n'
+            f'    <h2>سعر الذهب في دول الخليج الأخرى</h2><div class="qgrid">{country_links(c_["path"])}</div>\n'
+            f'    <p class="muted small">سعر مرجعي من السوق العالمي، ليس عرض بيع أو شراء. تحليل فني فقط، وليس نصيحة استثمارية.</p>\n  </section>')
+    doc = set_view(doc, body)
+    title = f"سعر الذهب اليوم {c_['in']}: عيار 24 و{mk.split()[-1]} ب{c_['def']}"
+    desc = answer[:300]
+    url = SITE + c_['path']
+    page_ld = {'@type': 'WebPage', '@id': url, 'name': title, 'description': desc, 'inLanguage': HL[lang], 'dateModified': at.isoformat(),
+               'isPartOf': {'@id': SITE + '/#website'}}
+    fq = {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': HL[lang], 'mainEntity': [
+        {'@type': 'Question', 'name': q_, 'acceptedAnswer': {'@type': 'Answer', 'text': a_}} for q_, a_ in faq]}
+    bc = crumbs(lang, [('NEXUS CORE', PATH[lang]), ('سعر غرام الذهب', GRAM_PATH), (f"الذهب {c_['in']}", c_['path'])])
+    return finish(doc, head_tags(lang, title, desc, paths, SITE + '/assets/logo-banner.png', og='website', langs=['ar']), ld(page_ld, fq, bc))
 
 def learn_index(lang):
     paths = {l: (learn_index_path(l) if l in LEARN_LANGS else PATH[l]) for l in LANGS}
@@ -1810,6 +1904,8 @@ def sitemap():
             one(lang, learn_path(lang, slug), x['publish'] + 'T08:00:00+07:00', '0.6', learn_pair(lang, slug))
     gp = gram_price()
     if gp: one('ar', GRAM_PATH, gp[1].isoformat(), '0.7', {'ar': GRAM_PATH})
+    if gp:
+        for c_ in COUNTRIES: one('ar', c_['path'], gp[1].isoformat(), '0.7', {'ar': c_['path']})
     out.append('</urlset>')
     return '\n'.join(out) + '\n'
 
@@ -1936,15 +2032,18 @@ if __name__ == '__main__':
         write(learn_index_path(lang).strip('/') + '/index.html', learn_index(lang))
         for slug in LEARN[lang]:
             write(learn_path(lang, slug).strip('/') + '/index.html', learn_page(lang, slug))
-        if lang == 'ar':
-            gp_html = gram_page()
-            if gp_html: write(GRAM_PATH.strip('/') + '/index.html', gp_html)
             for old in LEARN[lang][slug].get('old_slugs') or []:   # renamed page: the old address forwards to the new one
                 new = SITE + learn_path(lang, slug)
                 write(learn_path(lang, old).strip('/') + '/index.html',
                       f'<!doctype html><html lang="{HL.get(lang, lang)}"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
                       f'<meta http-equiv="refresh" content="0; url={esc(new)}"><link rel="canonical" href="{esc(new)}"><title>{esc(LEARN[lang][slug]["title"])}</title></head>'
                       f'<body><p><a href="{esc(new)}">{esc(LEARN[lang][slug]["title"])}</a></p></body></html>')
+        if lang == 'ar':
+            gp_html = gram_page()
+            if gp_html: write(GRAM_PATH.strip('/') + '/index.html', gp_html)
+            for c_ in COUNTRIES:
+                c_html = country_page(c_)
+                if c_html: write(c_['path'].strip('/') + '/index.html', c_html)
     write('en/index.html', EN_ROOT)
     # guessable addresses that used to 404 (audit 24/11/2026): forward to the real page
     def _stub(path, target, lang='en'):
