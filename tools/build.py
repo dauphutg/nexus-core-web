@@ -576,7 +576,11 @@ def move_path(lang, m): return f"{PFX[lang]}/why-gold-moved/{m['date']}-{m['tag'
 
 # ---------- learn (Q&A) pages: data/learn/<en|ar>.json, each page goes live on its "publish" date (GMT+7) ----------
 TODAY_VN = os.environ.get('NC_TODAY') or dt.datetime.now(TZ_VN).date().isoformat()   # NC_TODAY: preview future pages locally
-LEARN_LANGS = ['en', 'ar', 'zh-hant']
+# Vietnamese Q&A switches on by itself once data/learn/vi.json has a live article (daily schedule, approved 07/12/2026)
+def _vi_live():
+    try: return any(str(x.get('publish', '9999')) <= TODAY_VN for x in json.loads(read('data/learn/vi.json')))
+    except (FileNotFoundError, ValueError): return False
+LEARN_LANGS = ['en', 'ar'] + (['vi'] if _vi_live() else []) + ['zh-hant']
 def learn_home(lang): return learn_index_path(lang if lang in LEARN_LANGS else 'en')
 SLUG_RE = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+){0,8}')
 
