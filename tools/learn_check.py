@@ -29,7 +29,7 @@ def texts(o, key=''):
         for k, v in o.items(): yield from texts(v, k)
     elif isinstance(o, list):
         for v in o: yield from texts(v, key)
-    elif isinstance(o, str) and key not in ('slug', 'publish', 'related', 'example', 'old_slugs'):
+    elif isinstance(o, str) and key not in ('slug', 'publish', 'related', 'example', 'old_slugs', 'cta'):
         yield o
 
 

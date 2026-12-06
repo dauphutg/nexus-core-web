@@ -99,6 +99,8 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [What risk-reward ratio should I use for gold?](https://nexuscore.trade/en/learn/risk-reward-ratio-gold/): Risk-reward compares the distance to your stop with the distance to your target. With a 1:2 ratio, risking 10 dollars of price to make 20, you only need to win 
 - [What are the most common gold trading mistakes for beginners?](https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/): The most common beginner mistakes on XAUUSD are using too much size for how fast gold moves, trading without a level that proves the idea wrong, chasing candles
 - [How do you do multi-timeframe analysis on gold?](https://nexuscore.trade/en/learn/multi-timeframe-analysis-gold/): Multi-timeframe analysis means reading gold from the top down: the daily chart for the main trend and key levels, H4 for the current swing, H1 for the structure
+- [XAUUSD signals on Telegram: free vs paid, and what to check before you join](https://nexuscore.trade/en/learn/xauusd-signals-telegram/): A gold (XAUUSD) group on Telegram is only worth joining if you can check its record before you pay: every call time-stamped before the move, losses shown next t
+- [Gold EA vs signals vs copy trading: which one fits you?](https://nexuscore.trade/en/learn/gold-ea-vs-signals-vs-copy-trading/): An Expert Advisor (EA) trades gold for you on MetaTrader 5 by fixed rules, a signals group sends ideas that you place yourself, and copy trading mirrors another
 
 ## Why gold moved (recent days)
 

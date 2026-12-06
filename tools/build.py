@@ -598,7 +598,7 @@ def tidy_tree(o, lang, key=''):
     """tidy() every reader-facing text in a learn page (not slugs, dates or links)."""
     if isinstance(o, dict): return {k: tidy_tree(v, lang, k) for k, v in o.items()}
     if isinstance(o, list): return [tidy_tree(v, lang, key) for v in o]
-    if isinstance(o, str) and key not in ('slug', 'publish', 'related', 'example', 'url', 'href'): return tidy(o, lang)
+    if isinstance(o, str) and key not in ('slug', 'publish', 'related', 'example', 'url', 'href', 'cta'): return tidy(o, lang)
     return o
 
 
@@ -1567,6 +1567,10 @@ def example_box(kind, lang):
             f'<div class="list">{"".join(rows)}</div><p class="small">{links}</p></aside>')
 
 
+CTA_TXT = {'signals': {'en': 'See the VIP Plan', 'ar': 'تعرّف على خطة VIP', 'vi': 'Xem gói VIP Plan', 'zh-hant': '查看 VIP 計畫'},
+           'ea': {'en': 'See the NEXUS CORE Gold EA', 'ar': 'تعرّف على NEXUS CORE Gold EA', 'vi': 'Xem NEXUS CORE Gold EA', 'zh-hant': '查看 NEXUS CORE Gold EA'}}
+
+
 def learn_page(lang, slug):
     x = LEARN[lang][slug]
     pair = learn_pair(lang, slug)
@@ -1582,11 +1586,19 @@ def learn_page(lang, slug):
         secs.append(h + ps + ul + ol)
     faq = x.get('faq') or []
     faq_html = ''.join(f'<details class="card qa"><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in faq)
-    rel = [r for r in x.get('related') or [] if r in LEARN[lang] and r != slug][:6]
+    rel = [r for r in x.get('related') or [] if r in LEARN[lang] and r != slug]
+    # two-way internal links (07/12/2026): pages that point here are listed back, newest first, up to 6 links in all
+    back = sorted((s_ for s_, y in LEARN[lang].items() if s_ != slug and slug in (y.get('related') or []) and s_ not in rel),
+                  key=lambda s_: LEARN[lang][s_]['publish'], reverse=True)
+    rel = (rel + back)[:6]
     rel_html = ''.join(f'<a class="card rel" href="{learn_path(lang, r)}">{esc(LEARN[lang][r]["q"])}</a>' for r in rel)
+    cta = x.get('cta')
+    cta_html = (f'    <p><a class="btn" href="{signals_path(lang) if cta == "signals" else ea_path(lang)}">{esc(CTA_TXT[cta].get(lang, CTA_TXT[cta]["en"]))}{ARROW}</a></p>\n'
+                if cta in CTA_TXT else '')
     body = (f'  <section id="view-learn">\n    <div class="plan-head"><div><p class="eyebrow"><a href="{learn_index_path(lang)}">{esc(t(lang, "ln_eyebrow"))}</a></p>'
             f'<h1>{esc(x["q"])}</h1></div></div>\n'
             f'    <div class="card answer"><p class="eyebrow">{esc(t(lang, "ln_short"))}</p><p>{esc(x["answer"])}</p></div>\n'
+            + cta_html +
             f'    <div class="layout">\n      <article class="stack prose">{"".join(secs)}</article>\n'
             f'      <div class="stack">{example_box(x.get("example") or "plan", lang)}'
             f'{("<h2>" + esc(t(lang, "ln_related")) + "</h2><div class=\"stack-sm\">" + rel_html + "</div>") if rel_html else ""}</div>\n    </div>\n'
