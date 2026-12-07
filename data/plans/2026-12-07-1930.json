@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-07",
+ "edition": "1930",
+ "updated_vn": "2026-12-07 19:41",
+ "symbol": "XAUUSD",
+ "bias": "SELL",
+ "day_type": {
+  "vi": "Thứ Hai, phiên New York nghiêng bán: giá đã rơi từ đỉnh đầu tuần về sát hỗ trợ H4; chờ hồi lên 3772–3780 để theo phía bán, đích 3755.2 rồi 3745.9",
+  "en": "Monday, New York session with a bearish lean: price has dropped from the start-of-week high to just above H4 support; a bounce into 3772–3780 is awaited to follow the sell side, targets 3755.2 then 3745.9",
+  "ar": "الاثنين، جلسة نيويورك بميل للبيع: هبط السعر من قمة بداية الأسبوع إلى قرب دعم H4؛ يُنتظر ارتداد إلى 3772–3780 لمتابعة جانب البيع، والأهداف 3755.2 ثم 3745.9",
+  "zh": "週一，紐約盤偏空：價格已自週初高點回落至 H4 支撐附近；等待反彈至 3772–3780 後順勢偏空，目標 3755.2，其次 3745.9"
+ },
+ "headline": {
+  "vi": "Bán: chờ hồi lên 3772–3780, đích 3755.2 rồi 3745.9; sai khi H1 đóng trên 3798.8",
+  "en": "Sell: wait for a bounce into 3772–3780, targets 3755.2 then 3745.9; wrong above 3798.8 (H1)",
+  "ar": "بيع: انتظار ارتداد إلى 3772–3780، الأهداف 3755.2 ثم 3745.9؛ يُلغى بإغلاق H1 فوق 3798.8",
+  "zh": "偏空：等待反彈至 3772–3780，目標 3755.2 再 3745.9；H1 收在 3798.8 之上則觀點失效"
+ },
+ "alert": {
+  "vi": "Tuần có FOMC: quyết định lãi suất Fed rạng sáng 10/12 giờ VN (tin đỏ lớn nhất tuần). Tối nay có bài phát biểu của Chủ tịch ECB được đề cử; RBA 08/12, RBNZ và BOC 09/12. Giá đang sát hỗ trợ H4 nên dễ giật ngược trước khi đi tiếp.",
+  "en": "FOMC week: the Fed rate decision lands in the early hours of 10/12 (Vietnam time), the biggest high-impact event of the week. The ECB President-designate speaks tonight; RBA on 08/12, RBNZ and BOC on 09/12. Price is sitting just above H4 support, so a sharp bounce before the next leg is possible.",
+  "ar": "أسبوع اجتماع الفيدرالي: قرار الفائدة فجر 10/12 بتوقيت فيتنام، وهو الحدث الأعلى تأثيرًا هذا الأسبوع. كلمة الرئيس المعيّن للبنك المركزي الأوروبي الليلة؛ وقرار بنك الاحتياطي الأسترالي 08/12، والنيوزيلندي والكندي 09/12. السعر قريب من دعم H4، لذا قد يحدث ارتداد حاد قبل الموجة التالية.",
+  "zh": "本週有 FOMC：聯準會利率決議於越南時間 12/10 凌晨公布，為本週最重要的高影響數據。今晚歐洲央行候任總裁講話；12/08 澳洲央行、12/09 紐西蘭央行與加拿大央行決議。價格貼近 H4 支撐，續跌前容易出現急彈。"
+ },
+ "context": [
+  {
+   "k": {
+    "vi": "Xu hướng D1",
+    "en": "D1 trend",
+    "ar": "اتجاه D1",
+    "zh": "D1 趨勢"
+   },
+   "v": {
+    "vi": "Nền ngày lớn vẫn giảm; nến ngày 04/12 tăng mạnh sau NFP nhưng hôm nay giá đã bỏ đỉnh đầu tuần và quay xuống. Mức giá ngày 04/12 bên dưới là mốc lớn: H1 đóng dưới đó thì phía bán mở rộng",
+    "en": "The bigger daily backdrop is still bearish; the 04/12 candle rallied hard after NFP, but today price has left the start-of-week high and turned lower. The 04/12 daily level below is the key marker: an H1 close beneath it extends the sell side",
+    "ar": "الخلفية اليومية الأكبر لا تزال هابطة؛ شمعة 04/12 صعدت بقوة بعد NFP، لكن السعر اليوم ترك قمة بداية الأسبوع واتجه هبوطًا. مستوى يوم 04/12 أدناه هو العلامة الرئيسية: إغلاق H1 دونه يوسّع جانب البيع",
+    "zh": "日線大格局仍偏空；12/04 日線在非農後大漲，但今日價格已離開週初高點轉而下行。下方 12/04 日線價位是關鍵：H1 收在其下則偏空延伸"
+   }
+  },
+  {
+   "k": {
+    "vi": "Cấu trúc H4",
+    "en": "H4 structure",
+    "ar": "هيكل H4",
+    "zh": "H4 結構"
+   },
+   "v": {
+    "vi": "Cấu trúc H4 vẫn tăng từ đáy NFP; giá đang chạm mép trên vùng cầu H4 quanh 3755.2 – đây là chỗ phía mua lớn có thể đỡ giá",
+    "en": "H4 structure is still bullish from the NFP low; price is testing the top of H4 demand around 3755.2 – where larger buyers may step in",
+    "ar": "هيكل H4 لا يزال صاعدًا من قاع NFP؛ السعر يختبر الحافة العليا لطلب H4 قرب 3755.2 – حيث قد يتدخل المشترون الكبار",
+    "zh": "H4 結構自非農低點以來仍偏多；價格正測試 H4 需求區上緣 3755.2 附近——較大買盤可能在此承接"
+   }
+  },
+  {
+   "k": {
+    "vi": "Cấu trúc H1",
+    "en": "H1 structure",
+    "ar": "هيكل H1",
+    "zh": "H1 結構"
+   },
+   "v": {
+    "vi": "H1 và M15 chuyển giảm trong phiên: các đáy M15 3766.5 và 3771.8 vừa bị phá và đổi vai thành kháng cự, tạo vùng cung M15 3772.7–3779.5",
+    "en": "H1 and M15 have turned lower in the session: the 3766.5 and 3771.8 M15 lows were just broken and flipped into resistance, forming M15 supply at 3772.7–3779.5",
+    "ar": "H1 وM15 تحولا إلى الهبوط خلال الجلسة: كُسر قاعا M15 عند 3766.5 و3771.8 وتحولا إلى مقاومة، مكوّنين عرض M15 عند 3772.7–3779.5",
+    "zh": "H1 與 M15 盤中轉弱：M15 低點 3766.5 與 3771.8 剛被跌破並轉為阻力，形成 M15 供給區 3772.7–3779.5"
+   }
+  },
+  {
+   "k": {
+    "vi": "Động lượng H1",
+    "en": "H1 momentum",
+    "ar": "زخم H1",
+    "zh": "H1 動能"
+   },
+   "v": {
+    "vi": "Động lượng H1 đang nghiêng bán, giá nằm dưới đường trung bình H1 ngắn; nếu H1 đóng lại trên 3769 thì nhịp bán trong khung giờ coi như dừng",
+    "en": "H1 momentum leans bearish, with price below the short H1 average; an H1 close back above 3769 would mean the hourly selling leg has paused",
+    "ar": "زخم H1 يميل إلى البيع والسعر دون متوسط H1 القصير؛ إغلاق H1 مجددًا فوق 3769 يعني توقف موجة البيع على الإطار الساعي",
+    "zh": "H1 動能偏空，價格位於 H1 短期均線之下；若 H1 重新收在 3769 之上，小時級別的下跌段視為暫停"
+   }
+  },
+  {
+   "k": {
+    "vi": "Mức trong ngày",
+    "en": "Intraday level",
+    "ar": "مستويات اليوم",
+    "zh": "日內價位"
+   },
+   "v": {
+    "vi": "Giá lúc lập 3757.1; đáy ngày 3753.2; giá mở cửa ngày 3785.7 ở phía trên; đỉnh đầu tuần 3808.5",
+    "en": "Price at writing 3757.1; day low 3753.2; the daily open at 3785.7 sits above; start-of-week high 3808.5",
+    "ar": "السعر وقت الإعداد 3757.1؛ قاع اليوم 3753.2؛ افتتاح اليوم 3785.7 في الأعلى؛ قمة بداية الأسبوع 3808.5",
+    "zh": "撰寫時價格 3757.1；日低 3753.2；上方為日開盤價 3785.7；週初高點 3808.5"
+   }
+  }
+ ],
+ "main_zone": {
+  "side": "SELL",
+  "lo": 3772,
+  "hi": 3780,
+  "grade": "A"
+ },
+ "invalidation": {
+  "vi": "Vùng chính 3772–3780: huỷ khi M15 đóng trên 3780.5 và nến kế không về. H1 đóng lại trên 3769 → thôi bán mới. H1 đóng trên 3798.8 và nến H1 kế không về → phía bán hỏng, chuyển sang mua theo H4. H1 đóng dưới 3731.2 và nến kế không về → bán tiếp.",
+  "en": "Main zone 3772–3780: void on an M15 close above 3780.5 that the next candle does not reverse. An H1 close back above 3769 → no new sells. An H1 close above 3798.8 that the next H1 candle does not reverse → the sell side fails and the view turns to buying with H4. An H1 close below 3731.2 that the next candle does not reverse → selling continues.",
+  "ar": "المنطقة الرئيسية 3772–3780: تُلغى بإغلاق M15 فوق 3780.5 لا تعكسه الشمعة التالية. إغلاق H1 مجددًا فوق 3769 ← لا بيع جديد. إغلاق H1 فوق 3798.8 لا تعكسه شمعة H1 التالية ← يفشل جانب البيع وتتحول الرؤية إلى الشراء مع H4. إغلاق H1 دون 3731.2 لا تعكسه الشمعة التالية ← يستمر البيع.",
+  "zh": "主要區域 3772–3780：M15 收在 3780.5 之上且下一根未收回則失效。H1 重新收在 3769 之上 → 不再新增偏空。H1 收在 3798.8 之上且下一根 H1 未收回 → 偏空觀點失效，轉為順 H4 偏多。H1 收在 3731.2 之下且下一根未收回 → 續偏空。"
+ },
+ "void": 3780.5,
+ "targets": [
+  {
+   "label": "T1",
+   "lo": 3755.2,
+   "hi": 3755.2
+  },
+  {
+   "label": "T2",
+   "lo": 3745.9,
+   "hi": 3745.9
+  },
+  {
+   "label": "T3",
+   "lo": 3823.3,
+   "hi": 3823.3
+  },
+  {
+   "label": "T4",
+   "lo": 3836.6,
+   "hi": 3854
+  },
+  {
+   "label": "T5",
+   "lo": 3715.2,
+   "hi": 3715.2
+  },
+  {
+   "label": "T6",
+   "lo": 3706.4,
+   "hi": 3706.4
+  }
+ ],
+ "watch": [
+  {
+   "lo": 3742,
+   "hi": 3756,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: hỗ trợ gần – mép trên vùng cầu H4 3755.2, khoảng trống giá H1 3741.7–3760.2 và đáy ngày 3753.2; đây cũng là vùng mục tiêu của phía bán, phía mua ở đây chưa được phép. GIỮ → giá hồi lên 3772–3780; PHÁ (H1 đóng dưới 3731.2) → bán tiếp về 3715.2 / 3706.4.",
+    "en": "Watch level, not a trade zone, not graded: near support – the top of H4 demand at 3755.2, the H1 price gap 3741.7–3760.2 and the 3753.2 day low; it is also the sell side's target area, and buying here is not allowed yet. HOLDS → a bounce to 3772–3780; BREAKS (H1 close below 3731.2) → selling continues to 3715.2 / 3706.4.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: دعم قريب – الحافة العليا لطلب H4 عند 3755.2 والفجوة السعرية على H1 بين 3741.7–3760.2 وقاع اليوم 3753.2؛ وهي أيضًا منطقة أهداف جانب البيع، والشراء هنا غير مسموح بعد. إذا صمد ← ارتداد إلى 3772–3780؛ إذا كُسر (إغلاق H1 دون 3731.2) ← يستمر البيع نحو 3715.2 / 3706.4.",
+    "zh": "觀察價位，並非交易區域，不納入評分：近端支撐——H4 需求區上緣 3755.2、H1 價格缺口 3741.7–3760.2 與日低 3753.2；同時是偏空方的目標區，此處尚不允許偏多。守住 → 反彈至 3772–3780；跌破（H1 收在 3731.2 之下）→ 續跌至 3715.2／3706.4。"
+   }
+  },
+  {
+   "lo": 3769,
+   "hi": 3769,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: mốc dừng bán trong khung giờ. GIỮ dưới (H1 chưa đóng lại trên 3769) → phía bán còn hiệu lực; PHÁ (H1 đóng lại trên 3769) → không bán mới.",
+    "en": "Watch level, not a trade zone, not graded: the hourly stop-selling marker. HOLDS below (no H1 close back above 3769) → the sell side stays valid; BREAKS (H1 close back above 3769) → no new sells.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: علامة وقف البيع على الإطار الساعي. إذا بقي السعر دونه (لا إغلاق H1 فوق 3769) ← يبقى جانب البيع ساريًا؛ إذا كُسر (إغلاق H1 فوق 3769) ← لا بيع جديد.",
+    "zh": "觀察價位，並非交易區域，不納入評分：小時級別停止偏空的標記。守在其下（H1 未重新收在 3769 之上）→ 偏空仍有效；突破（H1 重新收在 3769 之上）→ 不再新增偏空。"
+   }
+  },
+  {
+   "lo": 3783,
+   "hi": 3792,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: chỉ có vai sau khi H1 đóng trên 3798.8 và nến kế không về: khi đó là chỗ mua test lại thứ nhất (chỗ thứ hai 3772–3780), đích 3823.3 rồi 3836.6–3854. Chưa phá 3798.8 → chưa có vai.",
+    "en": "Watch level, not a trade zone, not graded: only in play after an H1 close above 3798.8 that the next candle does not reverse: it then becomes the first buy-retest area (the second is 3772–3780), targets 3823.3 then 3836.6–3854. No break of 3798.8 → not in play.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: لا دور له إلا بعد إغلاق H1 فوق 3798.8 لا تعكسه الشمعة التالية: عندها يصبح أول منطقة لإعادة اختبار الشراء (والثانية 3772–3780)، والأهداف 3823.3 ثم 3836.6–3854. دون كسر 3798.8 ← لا دور له.",
+    "zh": "觀察價位，並非交易區域，不納入評分：僅在 H1 收在 3798.8 之上且下一根未收回後才有作用：屆時為第一個回測偏多區（第二個為 3772–3780），目標 3823.3 再 3836.6–3854。未突破 3798.8 → 不適用。"
+   }
+  },
+  {
+   "lo": 3732,
+   "hi": 3742,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: chỉ có vai sau khi H1 đóng dưới 3731.2 và nến kế không về: khi đó là chỗ bán test lại thứ nhất (chỗ thứ hai 3755–3760), đích 3715.2 rồi 3706.4. Chưa phá 3731.2 → chưa có vai.",
+    "en": "Watch level, not a trade zone, not graded: only in play after an H1 close below 3731.2 that the next candle does not reverse: it then becomes the first sell-retest area (the second is 3755–3760), targets 3715.2 then 3706.4. No break of 3731.2 → not in play.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: لا دور له إلا بعد إغلاق H1 دون 3731.2 لا تعكسه الشمعة التالية: عندها يصبح أول منطقة لإعادة اختبار البيع (والثانية 3755–3760)، والأهداف 3715.2 ثم 3706.4. دون كسر 3731.2 ← لا دور له.",
+    "zh": "觀察價位，並非交易區域，不納入評分：僅在 H1 收在 3731.2 之下且下一根未收回後才有作用：屆時為第一個回測偏空區（第二個為 3755–3760），目標 3715.2 再 3706.4。未跌破 3731.2 → 不適用。"
+   }
+  },
+  {
+   "lo": 3755,
+   "hi": 3760,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: chỗ bán test lại thứ hai, chỉ có vai sau khi H1 đóng dưới 3731.2 và nến kế không về; đích 3715.2 rồi 3706.4.",
+    "en": "Watch level, not a trade zone, not graded: the second sell-retest area, only in play after an H1 close below 3731.2 that the next candle does not reverse; targets 3715.2 then 3706.4.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: المنطقة الثانية لإعادة اختبار البيع، لا دور لها إلا بعد إغلاق H1 دون 3731.2 لا تعكسه الشمعة التالية؛ الأهداف 3715.2 ثم 3706.4.",
+    "zh": "觀察價位，並非交易區域，不納入評分：第二個回測偏空區，僅在 H1 收在 3731.2 之下且下一根未收回後才有作用；目標 3715.2 再 3706.4。"
+   }
+  }
+ ],
+ "zones": [
+  {
+   "side": "SELL",
+   "lo": 3772,
+   "hi": 3780,
+   "grade": "A",
+   "void": 3780.5,
+   "status": {
+    "vi": "Vùng chính (hạng A): vùng cung M15 3772.7–3779.5 cùng các đáy M15 3766.5 / 3771.8 vừa bị phá (hỗ trợ thành kháng cự); mới, chưa chạm; hiệu lực phiên New York khi H1 chưa đóng lại trên 3769; huỷ nếu M15 đóng trên 3780.5; mục tiêu 3755.2 / 3745.9",
+    "en": "Main zone (A grade): M15 supply at 3772.7–3779.5 with the 3766.5 / 3771.8 M15 lows just broken (support turned resistance); new, not touched yet; valid in the New York session while H1 has not closed back above 3769; void on an M15 close above 3780.5; targets 3755.2 / 3745.9",
+    "ar": "المنطقة الرئيسية (فئة A): عرض M15 عند 3772.7–3779.5 مع قاعي M15 عند 3766.5 / 3771.8 اللذين كُسرا للتو (دعم تحول إلى مقاومة)؛ جديدة ولم تُلمس بعد؛ سارية في جلسة نيويورك ما دام H1 لم يغلق مجددًا فوق 3769؛ تُلغى بإغلاق M15 فوق 3780.5؛ الأهداف 3755.2 / 3745.9",
+    "zh": "主要區域（A 級）：M15 供給區 3772.7–3779.5，以及剛被跌破的 M15 低點 3766.5／3771.8（支撐轉阻力）；新區域，尚未觸及；紐約盤有效，前提是 H1 尚未重新收在 3769 之上；M15 收在 3780.5 之上則失效；目標 3755.2／3745.9"
+   }
+  }
+ ],
+ "scenarios": [
+  {
+   "side": "SELL",
+   "prob": null,
+   "path": [
+    3772,
+    3755.2,
+    3745.9
+   ],
+   "route": [
+    3772,
+    3755.2,
+    3745.9
+   ],
+   "text": {
+    "vi": "Chính: giá hồi lên 3772–3780 mà H1 chưa đóng lại trên 3769 → bán theo nhịp hồi tại 3772–3780 → đích 3755.2 rồi 3745.9.",
+    "en": "Main: price bounces into 3772–3780 without an H1 close back above 3769 → sell the bounce at 3772–3780 → targets 3755.2 then 3745.9.",
+    "ar": "الرئيسي: يرتد السعر إلى 3772–3780 دون إغلاق H1 مجددًا فوق 3769 ← بيع الارتداد عند 3772–3780 ← الأهداف 3755.2 ثم 3745.9.",
+    "zh": "主要：價格反彈至 3772–3780，且 H1 未重新收在 3769 之上 → 於 3772–3780 順反彈偏空 → 目標 3755.2，其次 3745.9。"
+   }
+  },
+  {
+   "side": "BUY",
+   "prob": null,
+   "path": [
+    3798.8,
+    3823.3,
+    3845.3
+   ],
+   "route": [
+    3798.8,
+    3792,
+    3823.3,
+    3845.3
+   ],
+   "branch": {
+    "at": 0,
+    "to": [
+     3780,
+     3823.3
+    ]
+   },
+   "text": {
+    "vi": "Phụ: H1 đóng trên 3798.8 và nến H1 kế không về → chuyển sang mua theo H4, vùng bán hỏng → chờ mua test lại 3783–3792 hoặc 3772–3780 → đích 3823.3 rồi 3836.6–3854.",
+    "en": "Alternate: an H1 close above 3798.8 that the next H1 candle does not reverse → the view turns to buying with H4 and the sell zone fails → wait for a buy retest of 3783–3792 or 3772–3780 → targets 3823.3 then 3836.6–3854.",
+    "ar": "البديل: إغلاق H1 فوق 3798.8 لا تعكسه شمعة H1 التالية ← تتحول الرؤية إلى الشراء مع H4 وتفشل منطقة البيع ← انتظار إعادة اختبار للشراء عند 3783–3792 أو 3772–3780 ← الأهداف 3823.3 ثم 3836.6–3854.",
+    "zh": "次要：H1 收在 3798.8 之上且下一根 H1 未收回 → 轉為順 H4 偏多，偏空區域失效 → 等待回測 3783–3792 或 3772–3780 偏多 → 目標 3823.3，其次 3836.6–3854。"
+   }
+  },
+  {
+   "side": "SELL",
+   "prob": null,
+   "path": [
+    3731.2,
+    3715.2,
+    3706.4
+   ],
+   "route": [
+    3731.2,
+    3732,
+    3715.2,
+    3706.4
+   ],
+   "branch": {
+    "at": 0,
+    "to": [
+     3755,
+     3715.2
+    ]
+   },
+   "text": {
+    "vi": "Phụ: H1 đóng dưới 3731.2 và nến H1 kế không về (phá hỗ trợ H4 / mức ngày 04/12) → bán tiếp → chờ bán test lại 3732–3742 hoặc 3755–3760 → đích 3715.2 rồi 3706.4.",
+    "en": "Alternate: an H1 close below 3731.2 that the next H1 candle does not reverse (a break of H4 support / the 04/12 daily level) → selling continues → wait for a sell retest of 3732–3742 or 3755–3760 → targets 3715.2 then 3706.4.",
+    "ar": "البديل: إغلاق H1 دون 3731.2 لا تعكسه شمعة H1 التالية (كسر دعم H4 / مستوى يوم 04/12) ← يستمر البيع ← انتظار إعادة اختبار للبيع عند 3732–3742 أو 3755–3760 ← الأهداف 3715.2 ثم 3706.4.",
+    "zh": "次要：H1 收在 3731.2 之下且下一根 H1 未收回（跌破 H4 支撐／12/04 日線價位）→ 續偏空 → 等待回測 3732–3742 或 3755–3760 偏空 → 目標 3715.2，其次 3706.4。"
+   }
+  }
+ ],
+ "range": {
+  "lo": 3745.9,
+  "hi": 3780.5
+ },
+ "news": [
+  {
+   "time": "07/12 20:30",
+   "impact": "high",
+   "text": {
+    "vi": "Chủ tịch ECB được đề cử Hernández de Cos phát biểu (EUR)",
+    "en": "ECB President-Designate Hernández de Cos speaks (EUR)",
+    "ar": "كلمة الرئيس المعيّن للبنك المركزي الأوروبي هيرنانديث دي كوس (EUR)",
+    "zh": "歐洲央行候任總裁 Hernández de Cos 講話（EUR）"
+   }
+  },
+  {
+   "time": "08/12 03:00",
+   "impact": "low",
+   "text": {
+    "vi": "Tín dụng tiêu dùng (Mỹ)",
+    "en": "US Consumer Credit",
+    "ar": "الائتمان الاستهلاكي (أمريكا)",
+    "zh": "美國消費信貸"
+   }
+  },
+  {
+   "time": "08/12",
+   "impact": "holiday",
+   "text": {
+    "vi": "Ngày nghỉ ngân hàng Ý – thanh khoản mỏng",
+    "en": "Italian bank holiday – thin liquidity",
+    "ar": "عطلة البنوك في إيطاليا – سيولة ضعيفة",
+    "zh": "義大利銀行假日——流動性偏低"
+   }
+  },
+  {
+   "time": "08/12 10:30",
+   "impact": "high",
+   "text": {
+    "vi": "RBA quyết định lãi suất (AUD)",
+    "en": "RBA rate decision (AUD)",
+    "ar": "قرار الفائدة من بنك الاحتياطي الأسترالي (AUD)",
+    "zh": "澳洲央行利率決議（AUD）"
+   }
+  },
+  {
+   "time": "08/12 20:30",
+   "impact": "low",
+   "text": {
+    "vi": "Cán cân thương mại, chi phí lao động và năng suất điều chỉnh (Mỹ)",
+    "en": "US Trade Balance, revised Unit Labor Costs and Productivity",
+    "ar": "الميزان التجاري وتكاليف العمالة والإنتاجية المعدّلة (أمريكا)",
+    "zh": "美國貿易收支、修正後單位勞動成本與生產力"
+   }
+  },
+  {
+   "time": "09/12 08:00",
+   "impact": "high",
+   "text": {
+    "vi": "RBNZ quyết định lãi suất (NZD)",
+    "en": "RBNZ rate decision (NZD)",
+    "ar": "قرار الفائدة من بنك الاحتياطي النيوزيلندي (NZD)",
+    "zh": "紐西蘭央行利率決議（NZD）"
+   }
+  },
+  {
+   "time": "09/12 21:45",
+   "impact": "high",
+   "text": {
+    "vi": "BOC quyết định lãi suất (CAD)",
+    "en": "BOC rate decision (CAD)",
+    "ar": "قرار الفائدة من بنك كندا (CAD)",
+    "zh": "加拿大央行利率決議（CAD）"
+   }
+  },
+  {
+   "time": "10/12 02:00",
+   "impact": "high",
+   "text": {
+    "vi": "FOMC: Fed quyết định lãi suất, dự báo kinh tế; họp báo 02:30",
+    "en": "FOMC: Fed rate decision and economic projections; press conference follows",
+    "ar": "اجتماع الفيدرالي: قرار الفائدة والتوقعات الاقتصادية؛ يليه مؤتمر صحفي",
+    "zh": "FOMC：聯準會利率決議與經濟預測；隨後記者會"
+   }
+  }
+ ],
+ "next_update": {
+  "vi": "Plan sáng 07:00 VN ngày 08/12",
+  "en": "Morning plan at 07:00 VN on 08/12",
+  "ar": "خطة الصباح الساعة 07:00 بتوقيت فيتنام يوم 08/12",
+  "zh": "越南時間 12/08 07:00 早盤計畫"
+ },
+ "chart": {
+  "vi": "data/charts/2026-12-07-1930-vi.png",
+  "en": "data/charts/2026-12-07-1930-en.png"
+ }
+}

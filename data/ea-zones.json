@@ -2,64 +2,20 @@
  "v": 1,
  "rules": 5,
  "date": "2026-12-07",
- "edition": "0700",
- "updated_vn": "2026-12-07 06:24",
+ "edition": "1930",
+ "updated_vn": "2026-12-07 19:41",
  "daily_close_vn": "2026-12-08 05:00",
- "bias": "TWO_WAY",
+ "bias": "SELL",
  "zones": [
   {
-   "side": "BUY",
-   "lo": 3795.0,
-   "hi": 3801.0,
-   "edge": 3801.0,
-   "void": 3792.0,
-   "t1": 3808.5,
+   "side": "SELL",
+   "lo": 3772.0,
+   "hi": 3780.0,
+   "edge": 3772.0,
+   "void": 3780.5,
+   "t1": 3755.2,
    "main": true,
-   "grade": "B"
-  },
-  {
-   "side": "BUY",
-   "lo": 3770.0,
-   "hi": 3781.0,
-   "edge": 3781.0,
-   "void": 3767.0,
-   "t1": 3789.5,
-   "main": false,
-   "grade": "B"
-  },
-  {
-   "side": "BUY",
-   "lo": 3748.0,
-   "hi": 3758.0,
-   "edge": 3758.0,
-   "void": 3745.0,
-   "t1": 3778.6,
-   "main": false,
-   "grade": "B"
-  },
-  {
-   "side": "BUY",
-   "lo": 3700.0,
-   "hi": 3710.0,
-   "edge": 3710.0,
-   "void": 3697.0,
-   "t1": 3732.2,
-   "main": false,
    "grade": "A"
-  },
-  {
-   "side": "BUY",
-   "lo": 3790.3,
-   "hi": 3808.5,
-   "edge": 3808.5,
-   "void": 3790.3,
-   "t1": 3844.9,
-   "main": false,
-   "grade": "B",
-   "trigger": {
-    "tf": "M15",
-    "close_above": 3808.5
-   }
   }
  ]
 }
