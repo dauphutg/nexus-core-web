@@ -118,7 +118,8 @@ def render(outf, mob):
         #    nearest zone between the current price and the first waypoint (none in the way → current price).
         sgn = -1 if s['side'] == 'SELL' else 1
         col = (DN if sgn < 0 else UP) if main else ORG
-        lab = f"{W['main'] if main else W['alt']} {s['prob']}%"
+        lab = W['main'] if main else W['alt']
+        if isinstance(s.get('prob'), (int, float)): lab += f" {s['prob']}%"
         pth = [float(v) for v in (s.get('path') or []) if isinstance(v, (int, float))]
         # 0) scenario "route" (from 17/11): the plan's own price path, in the order the scenario text reads,
         #    drawn from the CURRENT price; optional "branch" {"at": i, "to": [...]} forks off route[i] (dotted).
@@ -212,7 +213,8 @@ def render(outf, mob):
         lx, y_ = LX[j][0], LY[j]
         fig.add_artist(plt.Line2D([lx, lx + (0.07 if mob else 0.045)], [y_, y_], transform=fig.transFigure, color=q['col'],
                                   lw=2.6 if mn else 2.2, ls='-' if mn else (0, (3, 2))))
-        txt = f"{W['lg_main'] if mn else W['lg_alt']} {s_['prob']}%"
+        txt = W['lg_main'] if mn else W['lg_alt']
+        if isinstance(s_.get('prob'), (int, float)): txt += f" {s_['prob']}%"
         pth = s_.get('path') or []
         if mn and promoted:
             txt += ', ' + W['lg_now'].format(v=fmt(float(pth[0])))

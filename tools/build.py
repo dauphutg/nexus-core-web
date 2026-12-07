@@ -194,6 +194,10 @@ def t(lang, k):
     return v
 
 
+def pct(v, pre='', post=''):
+    """Scenario probability as text, or '' when the plan gives none (V1 card plans from 07/12/2026)."""
+    return f'{pre}{v:g}%{post}' if isinstance(v, (int, float)) else ''
+
 def side_cls(s): return 'sell' if s == 'SELL' else 'buy' if s == 'BUY' else 'neutral'
 
 
@@ -457,7 +461,7 @@ def plan_html(doc, p, lang):
     doc = fill(doc, 'day-type', esc(L(p.get('day_type'), lang)))
     doc = fill(doc, 'headline', headline_html(plan_headline(p, lang), lang))
     sc0 = (p.get('scenarios') or [None])[0]
-    doc = fill(doc, 'main-chip', esc(f"{t(lang, 'main')} {sc0['prob']}%") if sc0 else '')
+    doc = fill(doc, 'main-chip', esc(t(lang, 'main') + pct(sc0.get('prob'), ' ')) if sc0 else '')
     if sc0: doc = doc.replace('class="mchip" id="main-chip"', f'class="mchip {side_cls(sc0["side"])}" id="main-chip"', 1)
     keys, mz = [], p.get('main_zone')
     if mz: keys.append((t(lang, 'main_zone') + par(t(lang, mz['side']), lang), rng(mz['lo'], mz['hi'], lang)))
@@ -497,9 +501,11 @@ def plan_html(doc, p, lang):
     doc = fill(doc, 'context', ''.join(ctx_card(L(c['k'], lang), L(c['v'], lang), lang) for c in p.get('context') or []))
     sc = []
     for i, s in enumerate(p.get('scenarios') or []):
-        w = max(0, min(100, s['prob']))
+        pr = s.get('prob')
+        w = max(0, min(100, pr)) if isinstance(pr, (int, float)) else None
         sc.append(f'<div class="card scen {side_cls(s["side"])}"><div class="t"><span>{esc((t(lang, "main") if i == 0 else t(lang, "alt")) + par(t(lang, s["side"]), lang))}</span>'
-                  f'<span class="pct num">{esc(s["prob"])}%</span></div><div class="bar"><i class="w{int(round(w / 5.0) * 5)}"></i></div>{scen_steps(scen_text(L(s["text"], lang)), lang)}</div>')
+                  + (f'<span class="pct num">{esc(pr)}%</span></div><div class="bar"><i class="w{int(round(w / 5.0) * 5)}"></i></div>' if w is not None else '</div>')
+                  + f'{scen_steps(scen_text(L(s["text"], lang)), lang)}</div>')
     doc = fill(doc, 'scenarios', ''.join(sc))
     zs = []
     for z in p.get('zones') or []:
@@ -1547,7 +1553,7 @@ def example_box(kind, lang):
         x = p['targets'][0]; row(t(lang, 'target') + ' ' + x['label'], rng(x['lo'], x['hi'], lang))
     if kind == 'scenarios':
         for i, sc in enumerate(p.get('scenarios') or []):
-            row(f"{t(lang, 'main') if i == 0 else t(lang, 'alt')} ({t(lang, sc['side'])}, {sc['prob']}%)", scen_text(L(sc['text'], lang)), False)
+            row(f"{t(lang, 'main') if i == 0 else t(lang, 'alt')} ({t(lang, sc['side'])}{pct(sc.get('prob'), ', ')})", scen_text(L(sc['text'], lang)), False)
     if kind == 'context':
         for c in p.get('context') or []: row(L(c['k'], lang), L(c['v'], lang), False)
     if kind == 'news':
@@ -1942,7 +1948,7 @@ def llms():
     if p.get('range'): lines.append(f'- Expected range: {rng(p["range"]["lo"], p["range"]["hi"], lang)}')
     if p.get('invalidation'): lines.append(f'- View is wrong if: {L(p["invalidation"], lang)}')
     for i, s in enumerate(p.get('scenarios') or []):
-        lines.append(f'- {"Main" if i == 0 else "Alternate"} scenario (~{s["prob"]}%, {t(lang, s["side"])}): {L(s["text"], lang)}')
+        lines.append(f'- {"Main" if i == 0 else "Alternate"} scenario ({pct(s.get("prob"), "~", ", ")}{t(lang, s["side"])}): {L(s["text"], lang)}')
     lines += ['', f'## Track record ({month_label(CUR_MONTH, "en")})', '',
               f'- Plans published: {n}; graded: {ng}; zone reached: {nr}; Target 1 reached: {hit}; invalidated: {void}; total: {r_text(tot, "en", 1) if nr else "n/a"}',
               f'- Full list and grading rules: {SITE}{record_path("en")}', '',

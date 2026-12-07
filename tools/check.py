@@ -57,7 +57,8 @@ if p:
     if not sc: errs.append('scenarios trống')
     for i, s in enumerate(sc):
         if s.get('side') not in SIDES: errs.append(f'scenarios[{i}].side sai')
-        if not isinstance(s.get('prob'), (int, float)) or not 0 <= s['prob'] <= 100: errs.append(f'scenarios[{i}].prob 0–100')
+        pr = s.get('prob')   # optional since 07/12/2026: plans from the V1 card carry no % (null / absent = no %)
+        if pr is not None and (not isinstance(pr, (int, float)) or not 0 <= pr <= 100): errs.append(f'scenarios[{i}].prob 0–100 hoặc null')
         bi(s.get('text'), f'scenarios[{i}].text')
         for fld in ('path', 'route'):
             if s.get(fld) is not None and (not isinstance(s[fld], list) or not all(isinstance(v, (int, float)) for v in s[fld])):

@@ -571,7 +571,7 @@
     var side = p.bias === 'TWO_WAY' || p.bias === 'STAND_ASIDE' ? (p.lean || '') : p.bias;
     bc.className = 'hero card ' + sideCls(side);
     var mc = document.getElementById('main-chip'), s0 = (p.scenarios || [])[0];
-    if (mc) { mc.textContent = s0 ? t('main') + ' ' + s0.prob + '%' : ''; mc.className = 'mchip' + (s0 ? ' ' + sideCls(s0.side) : ''); }
+    if (mc) { mc.textContent = s0 ? t('main') + (typeof s0.prob === 'number' ? ' ' + s0.prob + '%' : '') : ''; mc.className = 'mchip' + (s0 ? ' ' + sideCls(s0.side) : ''); }
     var bv = t(p.bias);
     if (p.bias === 'TWO_WAY' && p.lean) bv += ', ' + t('lean') + ' ' + t(p.lean);
     document.getElementById('bias-val').textContent = bv;
@@ -602,9 +602,11 @@
     var sc = clear('scenarios');
     (p.scenarios || []).forEach(function (s, i) {
       var c = el('div', 'card scen ' + sideCls(s.side));
-      var head = add(el('div', 't'), el('span', null, (i === 0 ? t('main') : t('alt')) + par(t(s.side))), el('span', 'pct num', s.prob + '%'));
-      var bar = el('div', 'bar'); var bi = el('i', 'w' + Math.round(Math.max(0, Math.min(100, s.prob)) / 5) * 5); bar.appendChild(bi);
-      add(sc, add(c, head, bar, scenSteps(scenText(L(s.text)))));
+      var hasP = typeof s.prob === 'number';   // V1 card plans (from 07/12/2026) give no %
+      var head = add(el('div', 't'), el('span', null, (i === 0 ? t('main') : t('alt')) + par(t(s.side))));
+      if (hasP) head.appendChild(el('span', 'pct num', s.prob + '%'));
+      if (hasP) { var bar = el('div', 'bar'); bar.appendChild(el('i', 'w' + Math.round(Math.max(0, Math.min(100, s.prob)) / 5) * 5)); add(sc, add(c, head, bar, scenSteps(scenText(L(s.text))))); }
+      else add(sc, add(c, head, scenSteps(scenText(L(s.text)))));
     });
 
     var zn = clear('zones');
