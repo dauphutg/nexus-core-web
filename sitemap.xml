@@ -3765,6 +3765,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-affects-gold/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-affects-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-affects-gold/"/>
   </url>
   <url>
@@ -4045,6 +4046,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-affects-gold/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-affects-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-affects-gold/"/>
   </url>
   <url>
@@ -4192,33 +4194,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-weekly-outlook/"/>
   </url>
   <url>
+    <loc>https://nexuscore.trade/zh-hant/learn/how-fomc-affects-gold/</loc>
+    <lastmod>2026-12-07T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-affects-gold/"/>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/ar/gold-gram-price/</loc>
-    <lastmod>2026-12-04T22:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T06:00:00+00:00</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/gold-price-saudi-arabia/</loc>
-    <lastmod>2026-12-04T22:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T06:00:00+00:00</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/gold-price-uae/</loc>
-    <lastmod>2026-12-04T22:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T06:00:00+00:00</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/gold-price-qatar/</loc>
-    <lastmod>2026-12-04T22:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T06:00:00+00:00</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/gold-price-bahrain/</loc>
-    <lastmod>2026-12-04T22:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T06:00:00+00:00</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/gold-price-oman/</loc>
-    <lastmod>2026-12-04T22:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T06:00:00+00:00</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
