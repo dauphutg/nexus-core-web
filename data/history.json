@@ -8,8 +8,8 @@
    "bias": "SELL",
    "lean": null,
    "main_zone": "3772–3780",
-   "result": null,
-   "r": null,
+   "result": "void",
+   "r": -1.0,
    "url": "https://nexuscore.trade/en/plan/2026-12-07-newyork/"
   },
   {

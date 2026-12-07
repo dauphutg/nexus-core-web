@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-07",
+ "open": 3785.66,
+ "close": 3781.07,
+ "high": 3823.34,
+ "low": 3747.49,
+ "change": -4.59,
+ "change_pct": -0.12,
+ "biggest_hour": {
+  "start_vn": "2026-12-07 08:00",
+  "move": -26.96
+ },
+ "candles": 92,
+ "tag": "fed",
+ "headline": {
+  "en": "Gold slips 0.12% after a two-week high as a firm dollar shifts focus to the Fed",
+  "ar": "الذهب يتراجع 0.12% بعد قمة أسبوعين مع تحول التركيز إلى الفيدرالي وقوة الدولار",
+  "vi": "Vàng giảm 0,12% sau đỉnh 2 tuần khi USD vững, thị trường chờ quyết định của Fed",
+  "zh": "美元走穩、市場聚焦聯準會，金價自兩週高點回落0.12%"
+ },
+ "reasons": [
+  {
+   "en": "Gold hit a two-week high of 3823.34 around 00:30 UTC, then fell $26.96 in the hour from 01:00 UTC; Reuters said it retreated from the high with the Fed rate decision in focus.",
+   "ar": "بلغ الذهب أعلى مستوى في أسبوعين عند 3823.34 قرابة 00:30 بتوقيت UTC، ثم هبط 26.96 دولار في الساعة التي بدأت عند 01:00 بتوقيت UTC؛ وقالت رويترز إنه تراجع من القمة مع تركيز السوق على قرار الفائدة من الفيدرالي.",
+   "vi": "Vàng lên đỉnh 2 tuần 3823,34 khoảng 00:30 UTC rồi giảm 26,96 USD trong giờ từ 01:00 UTC; Reuters cho biết vàng rời đỉnh khi thị trường tập trung vào quyết định lãi suất của Fed.",
+   "zh": "金價約於UTC 00:30觸及兩週高點3823.34，隨後在UTC 01:00起的一小時內下跌26.96美元；路透指市場聚焦聯準會利率決策，金價自高點回落。"
+  },
+  {
+   "en": "Reuters said a firm dollar kept gold under pressure into the European session; price made a day low of 3747.49 around 17:30 UTC.",
+   "ar": "قالت رويترز إن قوة الدولار أبقت الذهب تحت الضغط خلال الجلسة الأوروبية؛ وسجل السعر أدنى مستوى في اليوم عند 3747.49 قرابة 17:30 بتوقيت UTC.",
+   "vi": "Reuters cho biết USD vững tiếp tục gây áp lực lên vàng sang phiên Âu; giá chạm đáy ngày 3747,49 khoảng 17:30 UTC.",
+   "zh": "路透指美元走穩，使金價在歐洲時段持續承壓；價格約於UTC 17:30觸及日低3747.49。"
+  },
+  {
+   "en": "Reuters reported China's central bank added to gold reserves for a 25th straight month; gold recovered late to close at 3781.07, near the 3785.66 open.",
+   "ar": "أفادت رويترز بأن البنك المركزي الصيني أضاف إلى احتياطياته من الذهب للشهر الخامس والعشرين على التوالي؛ وتعافى الذهب في آخر اليوم ليغلق عند 3781.07 قرب افتتاح 3785.66.",
+   "vi": "Reuters đưa tin ngân hàng trung ương Trung Quốc mua thêm vàng tháng thứ 25 liên tiếp; cuối ngày vàng hồi lên đóng cửa 3781,07, sát giá mở 3785,66.",
+   "zh": "路透報導中國央行連續第25個月增持黃金；金價尾盤回升，收於3781.07，接近開盤價3785.66。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)"
+ ]
+}
