@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-08",
+ "open": 3785.44,
+ "close": 3758.9,
+ "high": 3801.34,
+ "low": 3754.93,
+ "change": -26.54,
+ "change_pct": -0.7,
+ "biggest_hour": {
+  "start_vn": "2026-12-08 08:00",
+  "move": 22.33
+ },
+ "candles": 92,
+ "tag": "fed",
+ "headline": {
+  "en": "Gold falls 0.7% as traders brace for the Fed's final rate decision of the year",
+  "ar": "الذهب يتراجع 0.7% مع ترقب المتداولين آخر قرار للفيدرالي بشأن الفائدة هذا العام",
+  "vi": "Vàng giảm 0,7% khi thị trường chờ quyết định lãi suất cuối năm của Fed",
+  "zh": "市場靜待聯準會年內最後一次利率決策，金價下跌0.7%"
+ },
+ "reasons": [
+  {
+   "en": "Gold lost $26.54 (0.7%) to close at 3758.9; Reuters headlines through the day said traders were bracing for the Fed's final rate decision of the year, and the 19:12 UTC update read \"Gold edges down\".",
+   "ar": "خسر الذهب 26.54 دولار (0.7%) ليغلق عند 3758.9؛ وذكرت عناوين رويترز طوال اليوم أن المتداولين يترقبون آخر قرار للفيدرالي بشأن الفائدة هذا العام، وجاء تحديث الساعة 19:12 بتوقيت UTC بعنوان تراجع طفيف للذهب.",
+   "vi": "Vàng mất 26,54 USD (0,7%), đóng cửa 3758,9; các tiêu đề Reuters trong ngày cho biết thị trường đang chờ quyết định lãi suất cuối năm của Fed, bản tin 19:12 UTC ghi vàng nhích giảm.",
+   "zh": "金價下跌26.54美元（0.7%），收在3758.9；路透全天報導指交易員靜待聯準會年內最後一次利率決策，UTC 19:12的更新稱金價小幅走低。"
+  },
+  {
+   "en": "The biggest hourly swing was a $22.33 rebound from 01:00 UTC, and a spike to the day high of 3801.34 in the 14:00 UTC hour faded; price ended near the day low of 3754.93.",
+   "ar": "كانت أكبر حركة ساعية ارتدادًا بمقدار 22.33 دولار بدءًا من 01:00 بتوقيت UTC، كما تلاشى صعود إلى أعلى مستوى في اليوم عند 3801.34 في ساعة 14:00 بتوقيت UTC؛ وأنهى السعر اليوم قرب أدنى مستوى عند 3754.93.",
+   "vi": "Biến động giờ lớn nhất là nhịp hồi 22,33 USD từ 01:00 UTC; cú vọt lên đỉnh ngày 3801,34 trong giờ 14:00 UTC không giữ được, giá đóng gần đáy ngày 3754,93.",
+   "zh": "單小時最大波動為UTC 01:00起反彈22.33美元；UTC 14:00時段衝上日高3801.34後回落，收盤貼近日低3754.93。"
+  },
+  {
+   "en": "Commentary carried on TradingView flagged headwinds: a Dow Jones Market Talk said gold risks further declines, and a Bloomberg strategist cited the US 10-year yield near 5%.",
+   "ar": "أشارت تعليقات منشورة على TradingView إلى عوامل ضاغطة: ذكر تعليق من داو جونز أن الذهب معرّض لمزيد من التراجع، واستشهد محلل لدى بلومبرغ بعائد السندات الأمريكية لأجل 10 سنوات قرب 5%.",
+   "vi": "Các bình luận trên TradingView nêu yếu tố bất lợi: Dow Jones Market Talk cho rằng vàng có rủi ro giảm thêm, một chiến lược gia Bloomberg nhắc lợi suất Mỹ 10 năm gần 5%.",
+   "zh": "TradingView上的評論點出逆風：道瓊Market Talk指金價有進一步下跌風險，彭博策略師則提到美國10年期公債殖利率接近5%。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)",
+  "TradingView news (Bloomingbit)"
+ ]
+}
