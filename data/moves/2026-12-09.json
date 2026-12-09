@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-09",
+ "open": 3757.09,
+ "close": 3833.47,
+ "high": 3854.38,
+ "low": 3717.66,
+ "change": 76.37,
+ "change_pct": 2.03,
+ "biggest_hour": {
+  "start_vn": "2026-12-10 03:00",
+  "move": 57.89
+ },
+ "candles": 92,
+ "tag": "fomc",
+ "headline": {
+  "en": "Gold jumps 2% to a three-week high as Warsh's dovish tone after a Fed hike hits yields",
+  "ar": "الذهب يقفز 2% إلى أعلى مستوى في 3 أسابيع مع نبرة وارش التيسيرية بعد رفع الفائدة",
+  "vi": "Vàng tăng 2% lên đỉnh 3 tuần khi Warsh nói ôn hòa sau đợt Fed tăng lãi suất",
+  "zh": "聯準會升息後華許發言偏鴿、殖利率走低，金價大漲2%創三週新高"
+ },
+ "reasons": [
+  {
+   "en": "The Fed raised rates at 19:00 UTC and signalled more increases; gold first slid to the day low of 3717.66 in that hour, and Dow Jones Market Talk wrote that gold dipped after the decision.",
+   "ar": "رفع الفيدرالي الفائدة عند 19:00 بتوقيت UTC وألمح إلى مزيد من الزيادات؛ فهبط الذهب أولًا إلى أدنى مستوى في اليوم عند 3717.66 خلال تلك الساعة، وذكر تعليق داو جونز أن الذهب تراجع بعد القرار.",
+   "vi": "Fed tăng lãi suất lúc 19:00 UTC và phát tín hiệu tăng tiếp; vàng trước đó rơi xuống đáy ngày 3717,66 ngay trong giờ này, Dow Jones Market Talk ghi vàng giảm sau quyết định.",
+   "zh": "聯準會於UTC 19:00升息並暗示將再升息；金價先在該小時跌至日低3717.66，道瓊Market Talk指金價在決策後走低。"
+  },
+  {
+   "en": "Price then reversed: the biggest hourly move was $57.89 from 20:00 UTC, and Reuters reported gold hit a three-week high as Fed Chairman Warsh's dovish remarks weighed on yields; the day high was 3854.38.",
+   "ar": "ثم انعكس السعر: كانت أكبر حركة ساعية 57.89 دولار بدءًا من 20:00 بتوقيت UTC، وأفادت رويترز بأن الذهب بلغ أعلى مستوى في 3 أسابيع مع تصريحات رئيس الفيدرالي وارش التيسيرية التي ضغطت على العوائد؛ وبلغ أعلى مستوى في اليوم 3854.38.",
+   "vi": "Giá sau đó đảo chiều: biến động giờ lớn nhất là 57,89 USD từ 20:00 UTC, Reuters đưa tin vàng lên đỉnh 3 tuần khi phát biểu ôn hòa của Chủ tịch Fed Warsh đè nặng lợi suất; đỉnh ngày 3854,38.",
+   "zh": "隨後價格反轉：單小時最大波動為UTC 20:00起的57.89美元，路透報導聯準會主席華許偏鴿發言壓低殖利率，金價觸及三週高點；日高3854.38。"
+  },
+  {
+   "en": "Earlier, Reuters said gold gained as the dollar took a breather before the verdict; gold closed the day up $76.37 (2.03%) at 3833.47.",
+   "ar": "وفي وقت سابق، ذكرت رويترز أن الذهب ارتفع مع استراحة الدولار قبل القرار؛ وأغلق الذهب اليوم مرتفعًا 76.37 دولار (2.03%) عند 3833.47.",
+   "vi": "Trước đó, Reuters cho biết vàng tăng khi đồng USD tạm nghỉ trước quyết định; vàng đóng cửa ngày tăng 76,37 USD (2,03%) ở 3833,47.",
+   "zh": "稍早路透指出，決策前美元喘息帶動金價走高；金價全日上漲76.37美元（2.03%），收在3833.47。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)"
+ ]
+}
