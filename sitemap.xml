@@ -4100,6 +4100,9 @@
     <loc>https://nexuscore.trade/en/learn/gold-safe-haven-geopolitics/</loc>
     <lastmod>2026-11-28T08:00:00+07:00</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-safe-haven-geopolitics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-safe-haven-geopolitics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-safe-haven-geopolitics/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/en/learn/central-bank-gold-buying/</loc>
@@ -4343,6 +4346,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-ppi-affects-gold/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-ppi-affects-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-ppi-affects-gold/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/ar/learn/gold-safe-haven-geopolitics/</loc>
+    <lastmod>2026-12-09T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-safe-haven-geopolitics/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-safe-haven-geopolitics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-safe-haven-geopolitics/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/learn/</loc>
