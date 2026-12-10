@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-10",
+ "open": 3823.81,
+ "close": 3683.32,
+ "high": 3843.08,
+ "low": 3681.64,
+ "change": -140.49,
+ "change_pct": -3.67,
+ "biggest_hour": {
+  "start_vn": "2026-12-10 08:00",
+  "move": -54.65
+ },
+ "candles": 92,
+ "tag": "fed",
+ "headline": {
+  "en": "Gold sinks 3.7% as the Fed's signal of more rate hikes outweighs a cooler CPI",
+  "ar": "الذهب يهبط 3.7% إذ طغت إشارة الفيدرالي إلى مزيد من رفع الفائدة على تباطؤ التضخم",
+  "vi": "Vàng giảm 3,7% khi tín hiệu Fed tăng lãi suất thêm lấn át CPI hạ nhiệt",
+  "zh": "聯準會暗示將再升息，蓋過CPI降溫，金價重挫3.7%"
+ },
+ "reasons": [
+  {
+   "en": "Markets reassessed the Fed's hike and its signal of more increases: the biggest hourly move was a $54.65 drop from 01:00 UTC, as Reuters reported gold slipping from a three-week high.",
+   "ar": "أعادت الأسواق تقييم رفع الفيدرالي للفائدة وإشارته إلى مزيد من الزيادات؛ فكانت أكبر حركة ساعية هبوطًا بمقدار 54.65 دولار بدءًا من 01:00 بتوقيت UTC، فيما أفادت رويترز بتراجع الذهب من أعلى مستوى في 3 أسابيع.",
+   "vi": "Thị trường đánh giá lại việc Fed tăng lãi suất và tín hiệu tăng tiếp: biến động giờ lớn nhất là giảm 54,65 USD từ 01:00 UTC, khi Reuters đưa tin vàng rời đỉnh 3 tuần.",
+   "zh": "市場重新評估聯準會升息及其再升息的訊號：單小時最大波動為UTC 01:00起下跌54.65美元，路透報導金價自三週高點回落。"
+  },
+  {
+   "en": "At the 13:30 UTC US CPI release gold spiked to 3831.87, then reversed within the same bar to 3767.23; Dow Jones Market Talk wrote that gold turned lower after the cooler CPI on the rate-hike outlook.",
+   "ar": "عند صدور مؤشر أسعار المستهلكين الأمريكي في 13:30 بتوقيت UTC قفز الذهب إلى 3831.87 ثم انعكس في الشمعة نفسها إلى 3767.23؛ وكتب تعليق داو جونز أن الذهب اتجه للهبوط بعد بيانات تضخم أهدأ بفعل توقعات رفع الفائدة.",
+   "vi": "Lúc CPI Mỹ công bố 13:30 UTC, vàng vọt lên 3831,87 rồi đảo chiều ngay trong cùng nến xuống 3767,23; Dow Jones Market Talk viết vàng quay đầu giảm sau CPI hạ nhiệt vì triển vọng tăng lãi suất.",
+   "zh": "美國CPI於UTC 13:30公布時，金價急升至3831.87，隨即在同一根K線內反轉至3767.23；道瓊Market Talk指CPI降溫後，因升息前景金價轉跌。"
+  },
+  {
+   "en": "Selling continued into the US afternoon; Reuters said gold was set for its biggest intraday drop in over a month, and it closed down $140.49 (3.67%) at 3683.32, near the 3681.64 low.",
+   "ar": "استمر البيع خلال فترة ما بعد الظهر الأمريكية؛ وذكرت رويترز أن الذهب يتجه لأكبر هبوط يومي في أكثر من شهر، وأغلق منخفضًا 140.49 دولار (3.67%) عند 3683.32 قرب أدنى مستوى 3681.64.",
+   "vi": "Lực bán kéo dài sang chiều phiên Mỹ; Reuters cho biết vàng hướng tới mức giảm trong ngày lớn nhất hơn một tháng, đóng cửa giảm 140,49 USD (3,67%) ở 3683,32, sát đáy 3681,64.",
+   "zh": "賣壓延續至美盤午後；路透指金價將錄得逾一個月來最大單日跌幅，終場下跌140.49美元（3.67%），收在3683.32，貼近日低3681.64。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)"
+ ]
+}
