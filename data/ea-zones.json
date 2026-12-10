@@ -2,9 +2,20 @@
  "v": 1,
  "rules": 5,
  "date": "2026-12-10",
- "edition": "0700",
- "updated_vn": "2026-12-10 06:22",
+ "edition": "1345",
+ "updated_vn": "2026-12-10 14:58",
  "daily_close_vn": "2026-12-11 05:00",
- "bias": "STAND_ASIDE",
- "zones": []
+ "bias": "BUY",
+ "zones": [
+  {
+   "side": "BUY",
+   "lo": 3750.0,
+   "hi": 3758.0,
+   "edge": 3758.0,
+   "void": 3741.3,
+   "t1": 3797.8,
+   "main": true,
+   "grade": "A"
+  }
+ ]
 }
