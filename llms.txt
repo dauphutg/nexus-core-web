@@ -4,31 +4,31 @@
 
 NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three times each trading day: before the Asia session (07:00 GMT+7), before London (13:45 GMT+7) and before New York (19:30 GMT+7). Each plan gives the bias, the main zone, targets, the level that invalidates the view, scenarios with rough probabilities, and the economic calendar. Every plan is graded in public on 15-minute candles after it expires: wins, losses and misses all stay on the record. Analysis only, not financial advice.
 
-## Latest plan (2026-12-10, Pre-New York plan, updated 2026-12-10 19:41 GMT+7)
+## Latest plan (2026-12-11, Asia plan, updated 2026-12-11 06:22 GMT+7)
 
-- Permanent page: https://nexuscore.trade/en/plan/2026-12-10-newyork/
-- Bias: BUY
-- Summary: Sideways, bullish lean: buy 3750⁠–⁠3758, targets 3797.8 then 3803; The view is wrong if price goes below 3741.3
-- Main zone: BUY 3750–3758
-- Target T1: 3797.8
-- Target T2: 3803
-- Target T3: 3843.1
-- Target T4: 3850–3857
-- Target T5: 3717.7
-- Target T6: 3675–3680
-- Expected range: 3754.2–3803
-- View is wrong if: The 3750⁠–⁠3758 buy zone fails on an M15 close below 3741.3 (by more than 1 point) that the next candle does not reverse → bearish lean. An M15 close above 3804.0 that the next candle does not reverse → upper-edge breakout, bullish direction. An H1 close below 3717.7 → the view flips to selling.
-- Main scenario (BUY): Main: sideways with a bullish lean inside 3754⁠–⁠3803 (bullish H1 structure, pivot 3717.7; no trades mid-range; US CPI early in the New York session) → price returns to the lower edge 3750⁠–⁠3758 → buy → targets 3797.8 then 3803.0; at the upper edge 3797⁠–⁠3803 close longs, with only a backup sell on a short-term reversal sign.
-- Alternate scenario (SELL): Alternate: an M15 close below 3741.3 (by more than 1 point) that the next M15 candle does not reverse (M15 structure flips bearish) → drop the lower-edge buy, look to sell a retest of 3742⁠–⁠3750 → targets 3717.7 then 3675⁠–⁠3680; an H1 close below 3717.7 flips the view to selling.
-- Alternate scenario (BUY): Alternate: an M15 close above 3804.0 (by more than 1 point) that the next M15 candle does not reverse (upper-edge breakout, bullish direction) → the backup sell fails, look for a buy retest of 3797⁠–⁠3803 or 3778⁠–⁠3782 → targets 3843.1 then 3850⁠–⁠3857 (major resistance: stop buying there).
+- Permanent page: https://nexuscore.trade/en/plan/2026-12-11-asia/
+- Bias: STAND ASIDE
+- Summary: Stand aside in Asia, bearish lean: watch a pullback to 3714⁠–⁠3720, targets 3689.6 then 3681.6
+- Target T1: 3689.6
+- Target T2: 3681.6
+- Target T3: 3653.5
+- Target T4: 3630–3636
+- Target T5: 3843.1
+- Target T6: 3850–3857
+- Expected range: 3630–3745
+- View is wrong if: The bearish view fails on an H1 close above 3732 (by more than 1 point) → stop selling, only 3730⁠–⁠3745 stays in view; an H1 close above 3831.9 → the view flips to buying. An M15 close below 3680.6 (by more than 1 point) that the next candle does not reverse → the 10/12 daily low breaks and the bearish view extends.
+- Main scenario (SELL): Main: the Asia session stands aside (after last night's US CPI) until there is a fresh development; bearish backdrop (H1 structure down, pivot 3831.9) → price pulls back to 3714⁠–⁠3720 → sell → targets 3689.6 then 3681.6; a deeper pullback to 3730⁠–⁠3745 is the second sell area.
+- Alternate scenario (SELL): Alternate: an M15 close below 3680.6 (by more than 1 point) that the next M15 candle does not reverse (the 10/12 daily low breaks) → sell again on a retest of 3681⁠–⁠3690 or 3703⁠–⁠3713 → targets 3653.5 then 3630⁠–⁠3636; the 3676⁠–⁠3684 backup buy idea fails.
+- Alternate scenario (BUY): Alternate: an H1 close above 3732 (by more than 1 point) → stop selling, with only 3730⁠–⁠3745 left in view for a sell; an H1 close above the 3831.9 pivot → the view flips to buying, look for a buy retest of 3821⁠–⁠3832 → targets 3843.1 then 3850⁠–⁠3857.
 
 ## Track record (December 2026)
 
-- Plans published: 23; graded: 23; zone reached: 32; Target 1 reached: 4; invalidated: 19; total: -11.4R
+- Plans published: 24; graded: 23; zone reached: 32; Target 1 reached: 4; invalidated: 19; total: -11.4R
 - Full list and grading rules: https://nexuscore.trade/en/track-record/
 
 ## Recent plans
 
+- [2026-12-11 Asia plan](https://nexuscore.trade/en/plan/2026-12-11-asia/): STAND ASIDE: Pending
 - [2026-12-10 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-10-newyork/): BUY, main zone 3750–3758: Invalidated -1R
 - [2026-12-10 Pre-London update](https://nexuscore.trade/en/plan/2026-12-10-london/): BUY, main zone 3750–3758: Closed at session end +1.72R
 - [2026-12-10 Asia plan](https://nexuscore.trade/en/plan/2026-12-10-asia/): STAND ASIDE: Stood aside
@@ -40,7 +40,6 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [2026-12-08 Asia plan](https://nexuscore.trade/en/plan/2026-12-08-asia/): BUY, main zone 3768–3777: Closed at session end +0.65R
 - [2026-12-07 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-07-newyork/): SELL, main zone 3772–3780: Invalidated -1R
 - [2026-12-07 Asia plan](https://nexuscore.trade/en/plan/2026-12-07-asia/): TWO-WAY, leaning BUY, main zone 3795–3801: Mixed +0.41R
-- [2026-12-04 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-04-newyork/): TWO-WAY, leaning SELL, main zone 3650–3660: Invalidated -1R
 
 ## Gold trading Q&A
 
