@@ -19,8 +19,8 @@
    "bias": "BUY",
    "lean": null,
    "main_zone": "3750–3758",
-   "result": null,
-   "r": null,
+   "result": "expired",
+   "r": 1.72,
    "url": "https://nexuscore.trade/en/plan/2026-12-10-london/"
   },
   {
@@ -30,7 +30,7 @@
    "bias": "STAND_ASIDE",
    "lean": "BUY",
    "main_zone": null,
-   "result": null,
+   "result": "aside",
    "r": null,
    "url": "https://nexuscore.trade/en/plan/2026-12-10-asia/"
   },
