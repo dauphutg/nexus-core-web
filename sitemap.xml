@@ -4433,6 +4433,9 @@
     <loc>https://nexuscore.trade/en/learn/central-bank-gold-buying/</loc>
     <lastmod>2026-11-28T08:00:00+07:00</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/en/learn/gold-silver-ratio/</loc>
@@ -4689,6 +4692,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/what-moves-the-gold-price/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/what-moves-the-gold-price/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/what-moves-the-gold-price/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/ar/learn/central-bank-gold-buying/</loc>
+    <lastmod>2026-12-11T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/learn/</loc>
