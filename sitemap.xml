@@ -4475,6 +4475,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/central-bank-gold-buying/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
   </url>
   <url>
@@ -4739,6 +4740,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/central-bank-gold-buying/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
   </url>
   <url>
@@ -4935,6 +4937,15 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/gold-safe-haven-geopolitics/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-safe-haven-geopolitics/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-safe-haven-geopolitics/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/learn/central-bank-gold-buying/</loc>
+    <lastmod>2026-12-11T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/central-bank-gold-buying/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/gold-gram-price/</loc>
