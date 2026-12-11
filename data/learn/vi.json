@@ -149,5 +149,80 @@
   "related": [
    "how-fomc-affects-gold"
   ]
+ },
+ {
+  "slug": "central-bank-gold-buying",
+  "example": "context",
+  "publish": "2026-12-11",
+  "order": 0,
+  "q": "Vì sao các ngân hàng trung ương mua vàng nhiều, và việc này ảnh hưởng giá vàng thế nào?",
+  "title": "Ngân hàng trung ương mua vàng: vì sao mua, giá vàng ra sao 2026",
+  "desc": "Ngân hàng trung ương mua bao nhiêu tấn vàng năm 2025–2026, nước nào mua nhiều nhất, vì sao lực mua đỡ giá vàng dài hạn mà ít chi phối biến động trong ngày.",
+  "answer": "Các ngân hàng trung ương mua vàng để đa dạng hoá dự trữ, bớt phụ thuộc vào đồng USD, và vì vàng cất giữ trong nước thì không ai phong toả được. Theo Hội đồng Vàng Thế giới, họ mua ròng hơn 1.000 tấn mỗi năm trong giai đoạn 2022–2024, 863 tấn năm 2025 và 675 tấn trong chín tháng đầu năm 2026. Lực mua này đỡ giá vàng qua nhiều tháng, nhưng hiếm khi quyết định giá chạy lên hay xuống trong một ngày cụ thể.",
+  "sections": [
+   {
+    "h": "Ngân hàng trung ương mua bao nhiêu tấn vàng mỗi năm?",
+    "p": [
+     "Theo Hội đồng Vàng Thế giới (World Gold Council), lượng vàng các ngân hàng trung ương mua ròng vượt 1.000 tấn mỗi năm trong ba năm 2022, 2023 và 2024, riêng năm 2024 là khoảng 1.092 tấn. Năm 2025 con số giảm còn khoảng 863 tấn khi giá vàng lên các mức kỷ lục, nhưng vẫn cao hơn nhiều so với mặt bằng của thập kỷ trước.",
+     "Sang năm 2026 lực mua tăng trở lại: riêng quý III các ngân hàng trung ương mua ròng khoảng 321 tấn, cao hơn 42% so với cùng kỳ 2025, nâng tổng chín tháng đầu năm lên 675 tấn. Khoảng 63% lượng mua trong quý đó không được công bố theo từng nước, nên các nguồn thống kê có lúc chênh nhau."
+    ]
+   },
+   {
+    "h": "Vì sao ngân hàng trung ương mua vàng thay vì giữ USD hay trái phiếu?",
+    "ul": [
+     "Đa dạng hoá dự trữ ngoại hối, giảm phụ thuộc vào đồng USD và hệ thống ngân hàng nước ngoài.",
+     "Vàng cất trong nước không thể bị phong toả; lý do này được nhắc nhiều hơn từ năm 2022, khi phương Tây đóng băng một phần lớn dự trữ của Nga.",
+     "Vàng không phải khoản nợ của ai nên không có rủi ro vỡ nợ, và không chính phủ nào in thêm được.",
+     "Giữ giá trị trong dài hạn khi lạm phát cao hoặc đồng tiền mất giá.",
+     "Các khảo sát hằng năm của Hội đồng Vàng Thế giới cho thấy phần lớn ngân hàng trung ương dự kiến tăng tỷ trọng vàng trong dự trữ."
+    ]
+   },
+   {
+    "h": "Nước nào mua vàng nhiều nhất hiện nay?",
+    "p": [
+     "Năm 2025, Ngân hàng Quốc gia Ba Lan dẫn đầu với khoảng 102 tấn, năm thứ hai liên tiếp đứng đầu; tiếp theo là Kazakhstan khoảng 57 tấn và Brazil khoảng 43 tấn, ngoài ra Trung Quốc và Thổ Nhĩ Kỳ mỗi nước thêm khoảng 27 tấn. Trong quý III/2026, người mua lớn nhất có công bố là Ngân hàng Nhân dân Trung Quốc với khoảng 63 tấn, rồi đến Ba Lan khoảng 40 tấn.",
+     "Không phải ai cũng mua: cũng trong quý III/2026, Nga giảm khoảng 19 tấn, là đợt bán đáng kể duy nhất. Về quy mô nắm giữ, Mỹ vẫn có dự trữ vàng chính thức lớn nhất thế giới, khoảng 8.100 tấn, sau đó là Đức, Ý và Pháp."
+    ]
+   },
+   {
+    "h": "Ngân hàng trung ương mua vàng có làm giá tăng ngay không?",
+    "p": [
+     "Thường là không. Lực mua này diễn ra từ từ và được công bố chậm một tháng hoặc hơn, nên tác động thể hiện qua nhiều tháng chứ không phải vài phút. Trong một ngày giao dịch, số liệu lạm phát, việc làm của Mỹ, quyết định của Fed và hướng đi của đồng USD vẫn là những yếu tố chính.",
+     "Dù vậy, lực mua đều đặn tạo ra một lớp cầu nền, hấp thụ bớt áp lực bán sau các nhịp giảm mạnh. Nó cũng làm mối liên hệ quen thuộc giữa vàng và lãi suất thực yếu đi: năm 2023 và 2024 vàng vẫn tăng dù lợi suất trái phiếu Mỹ ở mức cao. Ngược lại, tin một người mua lớn tạm ngừng mua có thể đè lên giá vàng một thời gian."
+    ]
+   },
+   {
+    "h": "Người Việt theo dõi giá vàng nên dùng số liệu này thế nào?",
+    "ol": [
+     "Xem báo cáo Gold Demand Trends mà Hội đồng Vàng Thế giới công bố mỗi quý, và số liệu hằng tháng dựa trên dữ liệu của Quỹ Tiền tệ Quốc tế (IMF).",
+     "Coi lực mua của ngân hàng trung ương là nền đỡ cho xu hướng dài, không phải lý do để mua vàng ở bất kỳ mức giá nào.",
+     "Nhớ rằng giá vàng miếng, vàng nhẫn trong nước còn phụ thuộc tỷ giá USD/VND và mức chênh với giá thế giới quy đổi, nên không phải lúc nào cũng đi đúng nhịp giá quốc tế.",
+     "Với biến động trong ngày, có thể tham khảo plan vàng miễn phí đăng mỗi ngày trên web, nơi ghi bối cảnh tin tức, các mức giá quan trọng ở cả hai chiều và điều kiện khiến kịch bản không còn đúng.",
+     "Giao dịch vàng có đòn bẩy có thể mất nhiều hơn bạn nghĩ; hãy giữ rủi ro mỗi lệnh nhỏ và chỉ dùng số tiền chịu được nếu mất."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Nước nào có dự trữ vàng lớn nhất thế giới?",
+    "a": "Mỹ, với khoảng 8.100 tấn, tiếp theo là Đức, Ý và Pháp."
+   },
+   {
+    "q": "Ngân hàng trung ương ngừng mua thì giá vàng có giảm không?",
+    "a": "Không nhất thiết. Một nguồn cầu nền yếu đi, nhưng giá vàng còn phụ thuộc đồng USD, lãi suất, dòng tiền vào các quỹ ETF vàng và nhu cầu trú ẩn, và các yếu tố này có thể ngược chiều nhau."
+   },
+   {
+    "q": "Vì sao số liệu mua vàng của ngân hàng trung ương mỗi nơi một khác?",
+    "a": "Vì nhiều nước không công bố hoặc công bố chậm. Hội đồng Vàng Thế giới ước tính tổng cầu từ nhiều nguồn, trong khi số liệu theo từng nước chỉ gồm phần đã báo cáo cho IMF."
+   },
+   {
+    "q": "Xem số liệu ngân hàng trung ương mua vàng ở đâu?",
+    "a": "Hội đồng Vàng Thế giới đăng báo cáo Gold Demand Trends mỗi quý và thống kê hằng tháng về ngân hàng trung ương trên trang Goldhub."
+   }
+  ],
+  "related": [
+   "gold-safe-haven-geopolitics",
+   "how-fomc-affects-gold"
+  ]
  }
 ]
