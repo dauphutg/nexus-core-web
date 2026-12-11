@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-11",
+ "edition": "1930",
+ "updated_vn": "2026-12-11 19:43",
+ "symbol": "XAUUSD",
+ "bias": "BUY",
+ "day_type": {
+  "vi": "Thứ Sáu, phe mua tạm dừng ở cản lớn 3728–3743, chờ giá hồi về hỗ trợ cho phiên New York",
+  "en": "Friday, buyers pause at major resistance 3728–3743; waiting for a pullback to support for the New York session",
+  "ar": "الجمعة، المشترون يتوقفون عند المقاومة الكبرى 3728–3743 بانتظار ارتداد السعر إلى الدعم لجلسة نيويورك",
+  "zh": "週五，多方在大阻力 3728–3743 暫歇，等待紐約盤價格回落至支撐"
+ },
+ "headline": {
+  "vi": "Nghiêng mua: hỗ trợ 3715–3721, đích 3742 rồi 3760.4; huỷ khi M15 đóng dưới 3713.8",
+  "en": "Buy bias: support 3715–3721, targets 3742 then 3760.4; void on M15 close below 3713.8",
+  "ar": "ميل للشراء: دعم 3715–3721، الأهداف 3742 ثم 3760.4؛ تُلغى بإغلاق M15 دون 3713.8",
+  "zh": "偏多：支撐 3715–3721，目標 3742、3760.4；M15 收在 3713.8 之下則觀點失效"
+ },
+ "context": [
+  {
+   "k": {
+    "vi": "Xu hướng D1",
+    "en": "D1 trend",
+    "ar": "اتجاه D1",
+    "zh": "D1 趨勢"
+   },
+   "v": {
+    "vi": "Giá hồi mạnh từ đáy sáng nay và đang chạm cản khung lớn 3728–3743, nơi đường trung bình ngắn ngày và vùng cung H4 chồng lên nhau",
+    "en": "Price rallied hard from this morning's low and is now testing higher-timeframe resistance at 3728–3743, where the short daily moving average and H4 supply overlap",
+    "ar": "ارتد السعر بقوة من قاع هذا الصباح ويختبر الآن مقاومة الإطار الأكبر عند 3728–3743 حيث يتداخل المتوسط المتحرك اليومي القصير مع منطقة عرض H4",
+    "zh": "價格自今早低點強勢反彈，正測試大級別阻力 3728–3743，日線短期均線與 H4 供給區在此重疊"
+   }
+  },
+  {
+   "k": {
+    "vi": "Cấu trúc H4",
+    "en": "H4 structure",
+    "ar": "هيكل H4",
+    "zh": "H4 結構"
+   },
+   "v": {
+    "vi": "Giá nằm trong vùng cung H4 3729.1–3760.4; chỉ khi M15 đóng trên 3761.4 mới coi là phá cản lớn",
+    "en": "Price sits inside H4 supply at 3729.1–3760.4; only an M15 close above 3761.4 would count as a break of major resistance",
+    "ar": "يقع السعر داخل منطقة عرض H4 عند 3729.1–3760.4؛ ولا يُعدّ كسرًا للمقاومة الكبرى إلا إغلاق M15 فوق 3761.4",
+    "zh": "價格位於 H4 供給區 3729.1–3760.4 之內；唯有 M15 收在 3761.4 之上才算突破大阻力"
+   }
+  },
+  {
+   "k": {
+    "vi": "Cấu trúc H1",
+    "en": "H1 structure",
+    "ar": "هيكل H1",
+    "zh": "H1 結構"
+   },
+   "v": {
+    "vi": "Cấu trúc H1 đã đổi tăng; mức vừa phá và đáy ngày 09/12 (3714.8–3720.5) đổi vai thành hỗ trợ",
+    "en": "H1 structure has turned up; the level just broken and the 09/12 daily low (3714.8–3720.5) have flipped into support",
+    "ar": "تحول هيكل H1 إلى الصعود؛ والمستوى المكسور للتو مع قاع يوم 09/12 (3714.8–3720.5) تحوّلا إلى دعم",
+    "zh": "H1 結構已轉升；剛突破的價位與 12/09 日低（3714.8–3720.5）角色互換為支撐"
+   }
+  },
+  {
+   "k": {
+    "vi": "Động lượng H1",
+    "en": "H1 momentum",
+    "ar": "زخم H1",
+    "zh": "H1 動能"
+   },
+   "v": {
+    "vi": "Phe mua tạm dừng tại cản lớn nhưng động lượng chưa có dấu hiệu kiệt",
+    "en": "Buyers have paused at major resistance, but momentum shows no sign of exhaustion yet",
+    "ar": "توقف المشترون عند المقاومة الكبرى، لكن الزخم لا يظهر بعد أي علامة على الاستنفاد",
+    "zh": "多方在大阻力前暫歇，但動能尚未出現力竭跡象"
+   }
+  },
+  {
+   "k": {
+    "vi": "Mức trong ngày",
+    "en": "Intraday level",
+    "ar": "مستويات اليوم",
+    "zh": "日內價位"
+   },
+   "v": {
+    "vi": "Đỉnh ngày 3740.2; vùng 3737.3–3743.0 đã bị bán nhiều lần trên M15",
+    "en": "Day high 3740.2; the 3737.3–3743.0 area has been sold several times on M15",
+    "ar": "قمة اليوم 3740.2؛ وتعرضت المنطقة 3737.3–3743.0 للبيع مرارًا على M15",
+    "zh": "日高 3740.2；3737.3–3743.0 一帶在 M15 上多次遭賣壓"
+   }
+  }
+ ],
+ "main_zone": {
+  "side": "BUY",
+  "lo": 3715,
+  "hi": 3721,
+  "grade": "A"
+ },
+ "invalidation": {
+  "vi": "Vùng chính huỷ khi M15 đóng dưới 3713.8 (quá 1 giá) và nến kế không về → chưa đổi phía, chờ mua 3703–3712 (đích 3730 rồi 3742). Đổi sang bán khi động lượng kiệt và giá quét lên trên 3743.0 rồi M15 đóng lại dưới 3737.3 → bán khi test lại 3737–3745, đích 3731 rồi 3720.5. M15 đóng trên 3761.4 và nến kế không về → mua tiếp khi test lại 3755–3761, đích 3782.4 rồi 3792.9.",
+  "en": "The main zone is void on an M15 close below 3713.8 (by more than 1 point) that the next candle does not reverse → no side change yet, wait to buy 3703–3712 (targets 3730 then 3742). The view flips to selling if momentum exhausts and price sweeps above 3743.0, then an M15 candle closes back below 3737.3 → sell on a retest of 3737–3745, targets 3731 then 3720.5. An M15 close above 3761.4 not reversed by the next candle → buy again on a retest of 3755–3761, targets 3782.4 then 3792.9.",
+  "ar": "تُلغى المنطقة الرئيسية بإغلاق M15 دون 3713.8 (بأكثر من نقطة) لا تعكسه الشمعة التالية ← دون تغيير الاتجاه بعد، انتظار الشراء عند 3703–3712 (الأهداف 3730 ثم 3742). تنقلب الرؤية إلى البيع إذا استُنفد الزخم واكتسح السعر ما فوق 3743.0 ثم أغلقت شمعة M15 مجددًا دون 3737.3 ← البيع عند إعادة اختبار 3737–3745، الأهداف 3731 ثم 3720.5. إغلاق M15 فوق 3761.4 لا تعكسه الشمعة التالية ← الشراء مجددًا عند إعادة اختبار 3755–3761، الأهداف 3782.4 ثم 3792.9.",
+  "zh": "M15 收在 3713.8 之下（超過 1 點）且下一根未收回，主要區域失效 → 暫不轉向，改等 3703–3712 偏多（目標 3730、3742）。若動能力竭、價格掃上 3743.0 後 M15 收回 3737.3 之下 → 轉為偏空，回測 3737–3745 時偏空，目標 3731、3720.5。M15 收在 3761.4 之上且下一根未收回 → 回測 3755–3761 時再偏多，目標 3782.4、3792.9。"
+ },
+ "void": 3713.8,
+ "targets": [
+  {
+   "label": "T1",
+   "lo": 3742,
+   "hi": 3742
+  },
+  {
+   "label": "T2",
+   "lo": 3760.4,
+   "hi": 3760.4
+  },
+  {
+   "label": "T3",
+   "lo": 3730,
+   "hi": 3730
+  },
+  {
+   "label": "T4",
+   "lo": 3731,
+   "hi": 3731
+  },
+  {
+   "label": "T5",
+   "lo": 3720.5,
+   "hi": 3720.5
+  },
+  {
+   "label": "T6",
+   "lo": 3782.4,
+   "hi": 3782.4
+  },
+  {
+   "label": "T7",
+   "lo": 3792.9,
+   "hi": 3792.9
+  }
+ ],
+ "watch": [
+  {
+   "lo": 3728,
+   "hi": 3743,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: cản lớn khung H4/D1 nơi phe mua đang tạm dừng. GIỮ → giá hồi về 3715–3721; PHÁ (M15 đóng trên 3761.4) → xem nhánh mua tiếp ở 3755–3761.",
+    "en": "Watch level, not a trade zone, not graded: major H4/D1 resistance where buyers are pausing. HOLDS → price pulls back to 3715–3721; BREAKS (M15 close above 3761.4) → see the buy-continuation branch at 3755–3761.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: مقاومة كبرى على H4/D1 يتوقف عندها المشترون. إذا صمدت ← يرتد السعر إلى 3715–3721؛ إذا كُسرت (إغلاق M15 فوق 3761.4) ← راجع فرع مواصلة الشراء عند 3755–3761.",
+    "zh": "觀察價位，並非交易區域，不納入評分：H4/D1 大阻力，多方正在此暫歇。守住 → 價格回落至 3715–3721；突破（M15 收在 3761.4 之上）→ 參見 3755–3761 續多分支。"
+   }
+  },
+  {
+   "lo": 3737,
+   "hi": 3745,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: đỉnh ngày 3740.2, vùng đã bị bán nhiều lần trên M15, nằm trong vùng cung H4; chưa được phép. Nếu động lượng kiệt, giá quét trên 3743.0 rồi M15 đóng lại dưới 3737.3 → vùng này thành chỗ bán test lại, đích 3731 rồi 3720.5; M15 đóng trên 3761.4 → phương án bán này hỏng.",
+    "en": "Watch level, not a trade zone, not graded: the day high 3740.2, an area sold several times on M15, inside H4 supply; not cleared. If momentum exhausts and price sweeps above 3743.0, then an M15 candle closes back below 3737.3 → this becomes a sell-retest area, targets 3731 then 3720.5; an M15 close above 3761.4 cancels this sell idea.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: قمة اليوم 3740.2، منطقة تعرضت للبيع مرارًا على M15 داخل عرض H4؛ غير مسموح. إذا استُنفد الزخم واكتسح السعر ما فوق 3743.0 ثم أغلقت M15 مجددًا دون 3737.3 ← تصبح موضعًا لإعادة اختبار البيع، الأهداف 3731 ثم 3720.5؛ وإغلاق M15 فوق 3761.4 يُلغي فكرة البيع هذه.",
+    "zh": "觀察價位，並非交易區域，不納入評分：日高 3740.2，M15 上多次遭賣壓，位於 H4 供給區內；尚未獲准。若動能力竭、價格掃上 3743.0 後 M15 收回 3737.3 之下 → 此區成為回測偏空處，目標 3731、3720.5；M15 收在 3761.4 之上則此偏空構想失效。"
+   }
+  },
+  {
+   "lo": 3755,
+   "hi": 3761,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: mép trên vùng cung H4 3760.4; chưa được phép. PHÁ (M15 đóng trên 3761.4 và nến kế không về) → vùng này đổi vai thành chỗ mua test lại, đích 3782.4 rồi 3792.9.",
+    "en": "Watch level, not a trade zone, not graded: the upper edge of H4 supply at 3760.4; not cleared. BREAKS (M15 close above 3761.4 not reversed by the next candle) → this area flips into a buy-retest spot, targets 3782.4 then 3792.9.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: الحافة العليا لعرض H4 عند 3760.4؛ غير مسموح. إذا كُسرت (إغلاق M15 فوق 3761.4 لا تعكسه الشمعة التالية) ← تتحول هذه المنطقة إلى موضع لإعادة اختبار الشراء، الأهداف 3782.4 ثم 3792.9.",
+    "zh": "觀察價位，並非交易區域，不納入評分：H4 供給區上緣 3760.4；尚未獲准。突破（M15 收在 3761.4 之上且下一根未收回）→ 此區角色互換為回測偏多處，目標 3782.4、3792.9。"
+   }
+  }
+ ],
+ "zones": [
+  {
+   "side": "BUY",
+   "lo": 3715,
+   "hi": 3721,
+   "grade": "A",
+   "status": {
+    "vi": "Vùng chính – mức vừa phá và đáy ngày 09/12 đổi vai thành hỗ trợ, đã test 1 lần; có hiệu lực phiên New York, lúc lập giá chưa hồi về.",
+    "en": "Main zone – the level just broken and the 09/12 daily low flipped into support, tested once; valid for the New York session, not yet revisited at publication.",
+    "ar": "المنطقة الرئيسية – المستوى المكسور للتو وقاع يوم 09/12 تحوّلا إلى دعم، اختُبرت مرة واحدة؛ صالحة لجلسة نيويورك ولم يعد إليها السعر وقت الإعداد.",
+    "zh": "主要區域——剛突破的價位與 12/09 日低角色互換為支撐，已測試 1 次；紐約盤有效，發布時價格尚未回落至此。"
+   },
+   "t1": 3742
+  },
+  {
+   "side": "BUY",
+   "lo": 3703,
+   "hi": 3712,
+   "grade": "B",
+   "status": {
+    "vi": "Vùng phụ – vùng cầu H1 phía dưới; có hiệu lực phiên New York, huỷ khi M15 đóng dưới 3701.8; mục tiêu 3730 rồi 3742.",
+    "en": "Secondary zone – H1 demand below; valid for the New York session, void on an M15 close below 3701.8; targets 3730 then 3742.",
+    "ar": "منطقة ثانوية – طلب H1 في الأسفل؛ صالحة لجلسة نيويورك، تُلغى بإغلاق M15 دون 3701.8؛ الأهداف 3730 ثم 3742.",
+    "zh": "次要區域——下方 H1 需求區；紐約盤有效，M15 收在 3701.8 之下則失效；目標 3730、3742。"
+   },
+   "t1": 3730
+  }
+ ],
+ "scenarios": [
+  {
+   "side": "BUY",
+   "prob": null,
+   "path": [
+    3721,
+    3742,
+    3760.4
+   ],
+   "route": [
+    3721,
+    3742,
+    3760.4
+   ],
+   "branch": {
+    "at": 0,
+    "to": [
+     3712,
+     3730,
+     3742
+    ]
+   },
+   "text": {
+    "vi": "Chính: phe mua đang tạm dừng tại cản lớn 3728–3743, chưa kiệt → giá hồi về 3715–3721 → mua → đích 3742 rồi 3760.4; M15 đóng dưới 3713.8 (quá 1 giá) và nến kế không về thì bỏ vùng này, chờ mua 3703–3712, đích 3730 rồi 3742.",
+    "en": "Main: buyers are pausing at major resistance 3728–3743 but not exhausted → price pulls back to 3715–3721 → buy → targets 3742 then 3760.4; an M15 close below 3713.8 (by more than 1 point) not reversed by the next candle drops this zone, then wait to buy 3703–3712, targets 3730 then 3742.",
+    "ar": "الرئيسي: يتوقف المشترون عند المقاومة الكبرى 3728–3743 دون استنفاد ← يرتد السعر إلى 3715–3721 ← الشراء ← الأهداف 3742 ثم 3760.4؛ وإغلاق M15 دون 3713.8 (بأكثر من نقطة) لا تعكسه الشمعة التالية يُسقط هذه المنطقة، ثم انتظار الشراء عند 3703–3712، الأهداف 3730 ثم 3742.",
+    "zh": "主要：多方在大阻力 3728–3743 暫歇但尚未力竭 → 價格回落至 3715–3721 → 偏多 → 目標 3742，其次 3760.4；若 M15 收在 3713.8 之下（超過 1 點）且下一根未收回，放棄此區，改等 3703–3712 偏多，目標 3730、3742。"
+   }
+  },
+  {
+   "side": "SELL",
+   "prob": null,
+   "path": [
+    3737.3,
+    3731,
+    3720.5
+   ],
+   "route": [
+    3743,
+    3737,
+    3731,
+    3720.5
+   ],
+   "text": {
+    "vi": "Phụ: động lượng kiệt và giá quét lên trên 3743.0 rồi M15 đóng lại dưới 3737.3 (đổi sang bán) → bán khi giá hồi test lại 3737–3745 → đích 3731 rồi 3720.5; vùng mua 3715–3721 khi đó chỉ còn là chỗ chốt.",
+    "en": "Alternate: momentum exhausts and price sweeps above 3743.0, then an M15 candle closes back below 3737.3 (flip to sell) → sell on a retest of 3737–3745 → targets 3731 then 3720.5; the 3715–3721 buy zone then serves only as a profit-taking area.",
+    "ar": "البديل: يُستنفد الزخم ويكتسح السعر ما فوق 3743.0 ثم تغلق شمعة M15 مجددًا دون 3737.3 (التحول إلى البيع) ← البيع عند إعادة اختبار 3737–3745 ← الأهداف 3731 ثم 3720.5؛ وتصبح منطقة الشراء 3715–3721 مجرد موضع لجني الأرباح.",
+    "zh": "次要：動能力竭、價格掃上 3743.0 後 M15 收回 3737.3 之下（轉為偏空）→ 回測 3737–3745 時偏空 → 目標 3731，其次 3720.5；屆時 3715–3721 偏多區僅作為獲利了結處。"
+   }
+  },
+  {
+   "side": "BUY",
+   "prob": null,
+   "path": [
+    3761.4,
+    3782.4,
+    3792.9
+   ],
+   "route": [
+    3761.4,
+    3761,
+    3782.4,
+    3792.9
+   ],
+   "text": {
+    "vi": "Phụ: M15 đóng trên 3761.4 (quá 1 giá) và nến M15 kế không về (phá cản lớn H4) → mua tiếp khi test lại 3755–3761 → đích 3782.4 rồi 3792.9; phương án bán dự phòng 3737–3745 hỏng.",
+    "en": "Alternate: an M15 close above 3761.4 (by more than 1 point) not reversed by the next M15 candle (major H4 resistance breaks) → buy again on a retest of 3755–3761 → targets 3782.4 then 3792.9; the backup sell idea at 3737–3745 fails.",
+    "ar": "البديل: إغلاق M15 فوق 3761.4 (بأكثر من نقطة) لا تعكسه شمعة M15 التالية (كسر مقاومة H4 الكبرى) ← الشراء مجددًا عند إعادة اختبار 3755–3761 ← الأهداف 3782.4 ثم 3792.9؛ ويفشل احتياط البيع عند 3737–3745.",
+    "zh": "次要：M15 收在 3761.4 之上（超過 1 點）且下一根 M15 未收回（突破 H4 大阻力）→ 回測 3755–3761 時再偏多 → 目標 3782.4，其次 3792.9；3737–3745 偏空備案失效。"
+   }
+  }
+ ],
+ "range": {
+  "lo": 3703,
+  "hi": 3792.9
+ },
+ "news": [
+  {
+   "time": "12/12 02:00",
+   "impact": "medium",
+   "text": {
+    "vi": "Thống đốc Fed Waller phát biểu (USD)",
+    "en": "Fed Governor Waller speaks (USD)",
+    "ar": "كلمة عضو الفيدرالي والر (USD)",
+    "zh": "聯準會理事沃勒發表講話（USD）"
+   }
+  }
+ ],
+ "next_update": {
+  "vi": "Plan sáng 07:00 VN thứ Hai 14/12",
+  "en": "Morning plan at 07:00 VN on Monday 14/12",
+  "ar": "خطة الصباح الساعة 07:00 بتوقيت فيتنام يوم الاثنين 14/12",
+  "zh": "越南時間 12/14（週一）07:00 早盤計畫"
+ },
+ "chart": {
+  "vi": "data/charts/2026-12-11-1930-vi.png",
+  "en": "data/charts/2026-12-11-1930-en.png"
+ }
+}
