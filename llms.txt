@@ -25,12 +25,12 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 
 ## Track record (December 2026)
 
-- Plans published: 26; graded: 25; zone reached: 32; Target 1 reached: 4; invalidated: 19; total: -11.4R
+- Plans published: 26; graded: 26; zone reached: 34; Target 1 reached: 5; invalidated: 20; total: -10.6R
 - Full list and grading rules: https://nexuscore.trade/en/track-record/
 
 ## Recent plans
 
-- [2026-12-11 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-11-newyork/): BUY, main zone 3715–3721: Pending
+- [2026-12-11 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-11-newyork/): BUY, main zone 3715–3721: Mixed +0.76R
 - [2026-12-11 Pre-London update](https://nexuscore.trade/en/plan/2026-12-11-london/): BUY, main zone 3655–3659: Zone not reached 0R
 - [2026-12-11 Asia plan](https://nexuscore.trade/en/plan/2026-12-11-asia/): STAND ASIDE: Stood aside
 - [2026-12-10 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-10-newyork/): BUY, main zone 3750–3758: Invalidated -1R
@@ -102,6 +102,7 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 
 ## Why gold moved (recent days)
 
+- [2026-12-11: Gold rises 1.2% as the dollar and Treasury yields retreat, rebounding from a Fed-driven dip](https://nexuscore.trade/en/why-gold-moved/2026-12-11-dollar/) (+1.17%)
 - [2026-12-10: Gold sinks 3.7% as the Fed's signal of more rate hikes outweighs a cooler CPI](https://nexuscore.trade/en/why-gold-moved/2026-12-10-fed/) (-3.67%)
 - [2026-12-09: Gold jumps 2% to a three-week high as Warsh's dovish tone after a Fed hike hits yields](https://nexuscore.trade/en/why-gold-moved/2026-12-09-fomc/) (+2.03%)
 - [2026-12-08: Gold falls 0.7% as traders brace for the Fed's final rate decision of the year](https://nexuscore.trade/en/why-gold-moved/2026-12-08-fed/) (-0.7%)
@@ -111,7 +112,6 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [2026-12-02: Gold rises 1.55% as soft US jobs data eases higher-for-longer rate bets](https://nexuscore.trade/en/why-gold-moved/2026-12-02-jobs/) (+1.55%)
 - [2026-12-01: Gold falls 0.62% as a stronger dollar, higher yields and Fed hike bets cap a rally](https://nexuscore.trade/en/why-gold-moved/2026-12-01-dollar/) (-0.62%)
 - [2026-11-30: Gold falls 0.81% as a firmer dollar and Fed rate-hike bets erase an early jump](https://nexuscore.trade/en/why-gold-moved/2026-11-30-fed/) (-0.81%)
-- [2026-11-27: Gold jumps 2.41% as easing AI jitters lift risk appetite and the dollar rally stalls](https://nexuscore.trade/en/why-gold-moved/2026-11-27-risk-on/) (+2.41%)
 
 ## Pages
 

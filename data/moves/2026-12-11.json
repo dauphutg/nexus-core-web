@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-11",
+ "open": 3688.91,
+ "close": 3732.05,
+ "high": 3740.2,
+ "low": 3641.61,
+ "change": 43.14,
+ "change_pct": 1.17,
+ "biggest_hour": {
+  "start_vn": "2026-12-11 14:00",
+  "move": 35.43
+ },
+ "candles": 92,
+ "tag": "dollar",
+ "headline": {
+  "en": "Gold rises 1.2% as the dollar and Treasury yields retreat, rebounding from a Fed-driven dip",
+  "ar": "الذهب يرتفع 1.2% مع تراجع الدولار وعوائد السندات الأمريكية بعد هبوط مرتبط بالفيدرالي",
+  "vi": "Vàng tăng 1,2% khi USD và lợi suất Mỹ hạ, hồi lại sau nhịp giảm vì Fed",
+  "zh": "美元與美債殖利率回落，金價自聯準會引發的跌勢反彈，上漲1.2%"
+ },
+ "reasons": [
+  {
+   "en": "Asian trading extended the post-Fed selloff to a 3641.61 low; Reuters wrote gold was heading for a weekly drop as the Fed signalled more rate hikes.",
+   "ar": "امتد البيع الذي أعقب قرار الفيدرالي خلال التداولات الآسيوية إلى أدنى مستوى عند 3641.61؛ وكتبت رويترز أن الذهب يتجه لخسارة أسبوعية مع إشارة الفيدرالي إلى مزيد من رفع الفائدة.",
+   "vi": "Phiên Á nối dài đà bán sau Fed xuống đáy 3641,61; Reuters viết vàng hướng tới tuần giảm khi Fed phát tín hiệu tăng lãi suất thêm.",
+   "zh": "亞洲時段延續聯準會決議後的賣壓，金價下探3641.61低點；路透指聯準會暗示將再升息，金價恐錄得週線跌幅。"
+  },
+  {
+   "en": "The rebound began in European hours: the biggest hourly move was a $35.43 gain from 07:00 UTC, and gold reached a 3740.20 high by 11:00 UTC.",
+   "ar": "بدأ الارتداد خلال الجلسة الأوروبية؛ إذ كانت أكبر حركة ساعية صعودًا بمقدار 35.43 دولار بدءًا من 07:00 بتوقيت UTC، وبلغ الذهب أعلى مستوى عند 3740.20 بحلول 11:00 بتوقيت UTC.",
+   "vi": "Nhịp hồi bắt đầu từ phiên Âu: biến động giờ lớn nhất là tăng 35,43 USD từ 07:00 UTC, và vàng lên đỉnh 3740,20 lúc 11:00 UTC.",
+   "zh": "反彈始於歐洲時段：單小時最大波動為UTC 07:00起上漲35.43美元，金價於UTC 11:00前觸及3740.20高點。"
+  },
+  {
+   "en": "Reuters attributed the gains to softer oil, a weaker dollar and lower Treasury yields; after a dip to 3683.18 in the US session, gold closed up $43.14 (1.17%) at 3732.05.",
+   "ar": "عزت رويترز المكاسب إلى تراجع النفط وضعف الدولار وانخفاض عوائد سندات الخزانة الأمريكية؛ وبعد هبوط إلى 3683.18 خلال الجلسة الأمريكية، أغلق الذهب مرتفعًا 43.14 دولار (1.17%) عند 3732.05.",
+   "vi": "Reuters cho rằng đà tăng đến từ giá dầu hạ, USD yếu và lợi suất trái phiếu Mỹ giảm; sau cú giảm về 3683,18 trong phiên Mỹ, vàng đóng cửa tăng 43,14 USD (1,17%) ở 3732,05.",
+   "zh": "路透將漲勢歸因於油價走軟、美元轉弱及美債殖利率下滑；美盤一度回落至3683.18後，金價終場上漲43.14美元（1.17%），收在3732.05。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)"
+ ]
+}
