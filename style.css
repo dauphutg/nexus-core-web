@@ -897,3 +897,20 @@ html:lang(zh-Hant) .mchip.buy{color:#7A4500;background:#FBEBD3}html:lang(zh-Hant
 .wk-table .wk-d{display:block;margin-top:2px;font-size:12px;color:var(--ink3);font-weight:400}
 .wk-table td:first-child{white-space:normal}
 @media (max-width:480px){.wk-table th:nth-child(3),.wk-table td:nth-child(3){display:none}.wk-table th,.wk-table td{padding:10px 8px}.wk-table th{font-size:11px;letter-spacing:.02em}}
+
+/* free tools (13/12/2026) */
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+@media (max-width:720px){.tool-grid{grid-template-columns:1fr}}
+.tool-in h2,.tool-out h2{font-size:1rem;margin:0 0 12px}
+.tf{display:flex;flex-direction:column;gap:4px;margin:0 0 12px;font-size:.92rem}
+.tf input{font:inherit;font-size:1.05rem;padding:10px 12px;border:1px solid var(--line,#d0d5dd);border-radius:10px;background:var(--bg,#fff);color:inherit;width:100%;box-sizing:border-box}
+.tf input:focus{outline:2px solid var(--accent,#c9a227);outline-offset:1px}
+.to{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid var(--line,#e4e7ec)}
+.to strong{font-size:1.15rem}
+.to strong.big{font-size:1.6rem}
+.sess{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 12px;border-radius:10px;margin:0 0 8px;border:1px solid var(--line,#e4e7ec)}
+.sess span.muted{grid-column:1/-1;font-size:.88rem}
+.sess.on{border-color:#16a34a;background:rgba(22,163,74,.08)}
+.gold-state{margin:8px 0;padding:10px 12px}
+.gold-state.on{border-color:#16a34a}
+.gold-state.off{border-color:#9ca3af}

@@ -1832,6 +1832,258 @@ def country_page(c_):
     bc = crumbs(lang, [('NEXUS CORE', PATH[lang]), ('سعر غرام الذهب', GRAM_PATH), (f"الذهب {c_['in']}", c_['path'])])
     return finish(doc, head_tags(lang, title, desc, paths, SITE + '/assets/logo-banner.png', og='website', langs=['ar']), ld(page_ld, fq, bc))
 
+# ---------- free gold tools (approved 13/12/2026, after the Pro-Scalper review): lot size, risk:reward, sessions clock ----------
+# Static pages in 4 languages; the numbers are worked out in the browser by /tools.js (CSP allows only same-origin scripts).
+TOOLS_JS_V = '20261213a'
+TOOL_SLUGS = ['gold-lot-size-calculator', 'gold-risk-reward-calculator', 'gold-trading-sessions-clock']
+TOOL_KIND = {'gold-lot-size-calculator': 'lot', 'gold-risk-reward-calculator': 'rr', 'gold-trading-sessions-clock': 'clock'}
+def tools_index_path(lang): return f"{PFX[lang]}/tools/"
+def tool_path(lang, slug): return f"{PFX[lang]}/tools/{slug}/"
+
+TOOLS_TXT = {
+ 'en': {
+  'idx_h1': 'Free gold trading tools', 'idx_lede': 'Three free calculators for XAUUSD traders: size every trade from your risk, check the reward against the risk, and see which session is open in your own time.',
+  'eyebrow': 'Free tools', 'calc': 'Your numbers', 'res': 'Result', 'others': 'More free tools', 'faq': 'Questions', 'plan_btn': "See today's free gold plan",
+  'note': 'Contract size is 100 oz per 1.00 lot at most brokers; check yours. These tools do the arithmetic only. Trading leveraged gold can lose more than you expect.',
+  'gold-lot-size-calculator': {
+   'title': 'Gold Lot Size Calculator: XAUUSD Position Size From Your Risk',
+   'desc': 'Free XAUUSD lot size calculator. Enter balance, risk % and stop in pips to get the lot size, pip value and dollar risk for gold.',
+   'h1': 'Gold lot size calculator (XAUUSD)',
+   'answer': 'Lot size = (balance × risk %) ÷ (stop in pips × pip value per lot). On XAUUSD one pip is a $0.10 move, so 1.00 lot (100 oz) is worth $10 per pip and 0.01 lot is worth $0.10. Example: $5,000 at 1% risk with a 50-pip stop is $50 ÷ (50 × $10) = 0.10 lot.',
+   'L': {'bal': 'Account balance (USD)', 'risk': 'Risk per trade (%)', 'stop': 'Stop distance (pips)', 'cs': 'Contract size (oz per lot)',
+         'o_risk': 'Money at risk', 'o_lot': 'Lot size', 'o_pip': 'Pip value per 1.00 lot', 'o_pipyou': 'Pip value for your lot', 'o_real': 'Real risk at this lot',
+         'too_small': 'Risk is smaller than 0.01 lot: widen the risk or tighten the stop.'},
+   'secs': [('How many pips is a $1 move in gold?', '$1 on the gold price is 10 pips, because one pip on XAUUSD is $0.10. A 50-pip stop is a $5 move against you.'),
+            ('Why round the lot size down?', 'Brokers take lots in steps of 0.01. Rounding down keeps the real risk at or under the amount you chose; the calculator shows the real risk after rounding.'),
+            ('How much should I risk per trade?', 'Many traders keep risk at 0.5–1% of the account per idea, so a run of ten losses would cost about 5–10%, not the account.')],
+   'faq': [('What is 0.01 lot in gold?', '0.01 lot is 1 oz of gold at most brokers, worth $0.10 per pip ($1 per $1 move).'),
+           ('Is pip value the same at every broker?', 'Only if the contract is 100 oz per lot. Some brokers use other sizes; set yours in the calculator.')]},
+  'gold-risk-reward-calculator': {
+   'title': 'Gold Risk Reward Calculator: Pips, Dollars and R for XAUUSD',
+   'desc': 'Free XAUUSD risk reward calculator. Enter entry, stop and target to get pips, dollars, the R multiple and the win rate you need to break even.',
+   'h1': 'Gold risk : reward calculator',
+   'answer': 'Risk is the distance from entry to stop, reward the distance from entry to target, both in pips ($0.10 each on XAUUSD). Reward ÷ risk is the R multiple. At 1 : 2 you break even winning one trade in three (33.3%).',
+   'L': {'entry': 'Entry price', 'sl': 'Stop price', 'tp': 'Target price', 'lots': 'Lot size', 'cs': 'Contract size (oz per lot)',
+         'o_side': 'Direction', 'o_rp': 'Risk (pips)', 'o_wp': 'Reward (pips)', 'o_r': 'Risk : reward', 'o_ru': 'Money at risk', 'o_wu': 'Money at target', 'o_be': 'Win rate to break even',
+         'buy': 'Long (target above entry)', 'sell': 'Short (target below entry)', 'bad': 'Stop and target must be on opposite sides of entry.'},
+   'secs': [('What is a good risk reward for gold?', 'Many gold traders look for at least 1 : 1.5 to 1 : 2, because gold often reverses before far targets. A higher ratio needs fewer wins but is reached less often.'),
+            ('What win rate do I need?', 'Break-even win rate = 1 ÷ (1 + R). At 1 : 1 it is 50%, at 1 : 2 it is 33.3%, at 1 : 3 it is 25%, before spread and costs.'),
+            ('Does spread change the result?', 'Yes. Spread is paid on every trade, so add it to the stop distance for a realistic risk figure.')],
+   'faq': [('How do I find the stop and target?', 'Use the levels of a plan you trust. The free NEXUS CORE plan gives zones, targets and the level that cancels each idea, three times a day.'),
+           ('Does the tool place trades?', 'No. It only does the arithmetic in your browser; nothing is sent anywhere.')]},
+  'gold-trading-sessions-clock': {
+   'title': 'Gold Trading Sessions Clock: XAUUSD Market Hours in Your Time',
+   'desc': 'Live gold market hours in your own time zone: Asia, London and New York sessions, the daily break and the weekly open, with the last gold price.',
+   'h1': 'Gold trading sessions clock',
+   'answer': 'Gold (XAUUSD) trades nearly 24 hours, from Sunday 18:00 to Friday 17:00 New York time, with a one-hour break each day at 17:00 New York time. The busiest hours are the London and New York overlap. The clock below shows every session in your own time and updates by itself.',
+   'L': {'now': 'Your time', 'asia': 'Asia (Tokyo)', 'london': 'London', 'ny': 'New York', 'open': 'Open', 'closed': 'Closed', 'opens_in': 'opens in', 'closes_in': 'closes in',
+         'gold_open': 'Gold market open', 'gold_closed': 'Gold market closed (daily break or weekend)', 'px': 'Gold price', 'as_of': 'hourly close', 'h': 'h', 'm': 'm'},
+   'secs': [('When does the gold market open on Sunday?', 'At 18:00 New York time on Sunday (23:00 London in winter). The first hour can gap from Friday close.'),
+            ('What are the best hours to trade gold?', 'Most volume comes when London and New York are both open, roughly 13:00–17:00 London time, and around US data at 08:30 New York time.'),
+            ('Does daylight saving change the hours?', 'Yes. The US and UK change clocks on different dates, so session times in your zone move for a few weeks in March and in October/November. The clock adjusts by itself.')],
+   'faq': [('Why is there a break every day?', 'Most brokers pause gold for about an hour at 17:00 New York time while the trading day rolls over.'),
+           ('Is the price live?', 'It is the last closed hourly candle, updated with each NEXUS CORE plan. Use your broker for live quotes.')]},
+ },
+ 'ar': {
+  'idx_h1': 'أدوات تداول الذهب المجانية', 'idx_lede': 'ثلاث حاسبات مجانية لمتداولي XAUUSD: حجم الصفقة حسب المخاطرة، ونسبة العائد إلى المخاطرة، وساعة الجلسات بتوقيتك.',
+  'eyebrow': 'أدوات مجانية', 'calc': 'أرقامك', 'res': 'النتيجة', 'others': 'أدوات مجانية أخرى', 'faq': 'أسئلة شائعة', 'plan_btn': 'خطة الذهب المجانية لليوم',
+  'note': 'حجم العقد 100 أونصة لكل لوت واحد لدى معظم الوسطاء؛ تحقّق من وسيطك. هذه الأدوات تحسب الأرقام فقط، وتداول الذهب بالرافعة قد يسبب خسارة أكبر من المتوقع.',
+  'gold-lot-size-calculator': {
+   'title': 'حاسبة حجم اللوت للذهب XAUUSD حسب نسبة المخاطرة',
+   'desc': 'حاسبة مجانية لحجم اللوت في الذهب: أدخل الرصيد ونسبة المخاطرة ومسافة وقف الخسارة بالنقاط لتعرف حجم الصفقة وقيمة النقطة.',
+   'h1': 'حاسبة حجم اللوت للذهب (XAUUSD)',
+   'answer': 'حجم اللوت = (الرصيد × نسبة المخاطرة) ÷ (المسافة بالنقاط × قيمة النقطة للوت). في XAUUSD النقطة حركة 0.10 دولار، فاللوت الكامل (100 أونصة) يساوي 10 دولارات للنقطة. مثال: 5,000 دولار بمخاطرة 1% ووقف 50 نقطة = 50 ÷ (50 × 10) = 0.10 لوت.',
+   'L': {'bal': 'رصيد الحساب (دولار)', 'risk': 'المخاطرة لكل صفقة (%)', 'stop': 'مسافة الوقف (نقاط)', 'cs': 'حجم العقد (أونصة لكل لوت)',
+         'o_risk': 'المبلغ المعرّض للخطر', 'o_lot': 'حجم اللوت', 'o_pip': 'قيمة النقطة للوت الكامل', 'o_pipyou': 'قيمة النقطة لحجمك', 'o_real': 'المخاطرة الفعلية',
+         'too_small': 'المخاطرة أصغر من 0.01 لوت: ارفع النسبة أو قلّل مسافة الوقف.'},
+   'secs': [('كم نقطة في حركة دولار واحد للذهب؟', 'دولار واحد في سعر الذهب يساوي 10 نقاط، لأن النقطة في XAUUSD تساوي 0.10 دولار. وقف 50 نقطة يعني حركة 5 دولارات ضدك.'),
+            ('لماذا نقرّب حجم اللوت إلى الأسفل؟', 'يقبل الوسطاء الحجم بخطوات 0.01. التقريب إلى الأسفل يُبقي المخاطرة الفعلية ضمن المبلغ الذي اخترته، وتعرض الحاسبة المخاطرة بعد التقريب.'),
+            ('كم أخاطر في كل صفقة؟', 'كثير من المتداولين يبقون المخاطرة بين 0.5% و1% من الحساب لكل فكرة، فتكلّف عشر خسائر متتالية نحو 5–10% لا الحساب كله.')],
+   'faq': [('ما هو 0.01 لوت في الذهب؟', 'أونصة واحدة لدى معظم الوسطاء، وقيمتها 0.10 دولار للنقطة.'),
+           ('هل قيمة النقطة واحدة عند كل الوسطاء؟', 'فقط إذا كان العقد 100 أونصة لكل لوت. غيّر حجم العقد في الحاسبة حسب وسيطك.')]},
+  'gold-risk-reward-calculator': {
+   'title': 'حاسبة العائد إلى المخاطرة للذهب: النقاط والدولار وR',
+   'desc': 'حاسبة مجانية لنسبة العائد إلى المخاطرة في XAUUSD: أدخل الدخول والوقف والهدف لتعرف النقاط والمبالغ ونسبة النجاح اللازمة للتعادل.',
+   'h1': 'حاسبة العائد إلى المخاطرة للذهب',
+   'answer': 'المخاطرة هي المسافة من الدخول إلى الوقف، والعائد هو المسافة من الدخول إلى الهدف، وكلاهما بالنقاط (0.10 دولار للنقطة). العائد ÷ المخاطرة = R. عند 1 : 2 يكفي الفوز بصفقة من كل ثلاث (33.3%) للتعادل.',
+   'L': {'entry': 'سعر الدخول', 'sl': 'سعر الوقف', 'tp': 'سعر الهدف', 'lots': 'حجم اللوت', 'cs': 'حجم العقد (أونصة لكل لوت)',
+         'o_side': 'الاتجاه', 'o_rp': 'المخاطرة (نقاط)', 'o_wp': 'العائد (نقاط)', 'o_r': 'المخاطرة : العائد', 'o_ru': 'المبلغ المعرّض للخطر', 'o_wu': 'المبلغ عند الهدف', 'o_be': 'نسبة النجاح للتعادل',
+         'buy': 'صعود (الهدف أعلى من الدخول)', 'sell': 'هبوط (الهدف أدنى من الدخول)', 'bad': 'يجب أن يكون الوقف والهدف على جانبين مختلفين من الدخول.'},
+   'secs': [('ما النسبة الجيدة للعائد إلى المخاطرة في الذهب؟', 'يبحث كثير من متداولي الذهب عن 1 : 1.5 إلى 1 : 2 على الأقل، لأن الذهب كثيرًا ما يرتد قبل الأهداف البعيدة.'),
+            ('ما نسبة النجاح التي أحتاجها؟', 'نسبة التعادل = 1 ÷ (1 + R): عند 1 : 1 هي 50%، وعند 1 : 2 هي 33.3%، وعند 1 : 3 هي 25%، قبل الفارق والتكاليف.'),
+            ('هل يؤثر الفارق السعري؟', 'نعم، يُدفع الفارق في كل صفقة، فأضفه إلى مسافة الوقف لتقدير مخاطرة واقعي.')],
+   'faq': [('كيف أحدد الوقف والهدف؟', 'استخدم مستويات خطة تثق بها. خطة NEXUS CORE المجانية تعطي المناطق والأهداف ومستوى الإلغاء ثلاث مرات يوميًا.'),
+           ('هل تفتح الأداة صفقات؟', 'لا، تحسب الأرقام في متصفحك فقط ولا ترسل أي شيء.')]},
+  'gold-trading-sessions-clock': {
+   'title': 'ساعة جلسات تداول الذهب: مواعيد XAUUSD بتوقيتك',
+   'desc': 'مواعيد سوق الذهب مباشرة بتوقيتك: جلسات آسيا ولندن ونيويورك، والاستراحة اليومية، وافتتاح الأسبوع، مع آخر سعر للذهب.',
+   'h1': 'ساعة جلسات تداول الذهب',
+   'answer': 'يُتداول الذهب (XAUUSD) قرابة 24 ساعة، من الأحد 18:00 حتى الجمعة 17:00 بتوقيت نيويورك (الإثنين 02:00 إلى السبت 01:00 بتوقيت مكة شتاءً)، مع استراحة ساعة يوميًا. أنشط الساعات عند تداخل لندن ونيويورك. الساعة أدناه تعرض كل جلسة بتوقيتك وتتحدث تلقائيًا.',
+   'L': {'now': 'توقيتك', 'asia': 'آسيا (طوكيو)', 'london': 'لندن', 'ny': 'نيويورك', 'open': 'مفتوحة', 'closed': 'مغلقة', 'opens_in': 'تفتح بعد', 'closes_in': 'تغلق بعد',
+         'sep': '، ', 'gold_open': 'سوق الذهب مفتوح', 'gold_closed': 'سوق الذهب مغلق (استراحة يومية أو عطلة)', 'px': 'سعر الذهب', 'as_of': 'إغلاق الساعة', 'h': 'س', 'm': 'د'},
+   'secs': [('متى يفتح سوق الذهب أسبوعيًا بتوقيت مكة؟', 'الأحد 18:00 بتوقيت نيويورك، أي الإثنين 02:00 بتوقيت مكة في الشتاء و01:00 في الصيف الأمريكي.'),
+            ('ما أفضل ساعات تداول الذهب في الخليج؟', 'أكثر السيولة عند تداخل لندن ونيويورك، نحو 16:00–20:00 بتوقيت مكة شتاءً، وعند صدور البيانات الأمريكية 16:30 بتوقيت مكة.'),
+            ('هل يتغير التوقيت صيفًا؟', 'نعم، تغيّر أمريكا وبريطانيا الساعة في تواريخ مختلفة، والخليج لا يغيّر، فتتحرك مواعيد الجلسات ساعة. الساعة هنا تتكيّف تلقائيًا.')],
+   'faq': [('لماذا توجد استراحة يومية؟', 'يوقف معظم الوسطاء تداول الذهب نحو ساعة عند 17:00 بتوقيت نيويورك مع انتقال يوم التداول.'),
+           ('هل السعر مباشر؟', 'هو آخر شمعة ساعة مكتملة، ويتحدّث مع كل خطة من NEXUS CORE. استخدم وسيطك للأسعار المباشرة.')]},
+ },
+ 'vi': {
+  'idx_h1': 'Công cụ giao dịch vàng miễn phí', 'idx_lede': 'Ba công cụ miễn phí cho người giao dịch XAUUSD: tính khối lượng lệnh theo mức rủi ro, tính tỷ lệ lời/lỗ, và xem phiên nào đang mở theo giờ của bạn.',
+  'eyebrow': 'Công cụ miễn phí', 'calc': 'Số của bạn', 'res': 'Kết quả', 'others': 'Công cụ miễn phí khác', 'faq': 'Câu hỏi thường gặp', 'plan_btn': 'Xem plan vàng miễn phí hôm nay',
+  'note': 'Phần lớn sàn tính 1 lot = 100 oz; hãy kiểm tra sàn của bạn. Công cụ chỉ làm phép tính. Giao dịch vàng có đòn bẩy có thể lỗ nhiều hơn bạn nghĩ.',
+  'gold-lot-size-calculator': {
+   'title': 'Tính khối lượng lot vàng XAUUSD theo mức rủi ro',
+   'desc': 'Công cụ miễn phí tính lot vàng: nhập vốn, % rủi ro và khoảng dừng lỗ (pip) để ra số lot, giá trị mỗi pip và số tiền rủi ro.',
+   'h1': 'Tính khối lượng lot vàng (XAUUSD)',
+   'answer': 'Số lot = (vốn × % rủi ro) ÷ (số pip dừng lỗ × giá trị 1 pip của 1 lot). Với XAUUSD, 1 pip là 0,10 USD giá, nên 1 lot (100 oz) = 10 USD mỗi pip, 0,01 lot = 0,10 USD. Ví dụ: vốn 5.000 USD, rủi ro 1%, dừng lỗ 50 pip → 50 ÷ (50 × 10) = 0,10 lot.',
+   'L': {'bal': 'Vốn tài khoản (USD)', 'risk': 'Rủi ro mỗi lệnh (%)', 'stop': 'Khoảng dừng lỗ (pip)', 'cs': 'Hợp đồng (oz mỗi lot)',
+         'o_risk': 'Số tiền rủi ro', 'o_lot': 'Số lot', 'o_pip': 'Giá trị 1 pip của 1 lot', 'o_pipyou': 'Giá trị 1 pip với số lot của bạn', 'o_real': 'Rủi ro thực với số lot này',
+         'too_small': 'Mức rủi ro nhỏ hơn 0,01 lot: tăng % rủi ro hoặc thu hẹp dừng lỗ.'},
+   'secs': [('Giá vàng chạy 1 USD là bao nhiêu pip?', '1 USD giá vàng = 10 pip, vì 1 pip XAUUSD là 0,10 USD. Dừng lỗ 50 pip nghĩa là giá chạy ngược 5 USD.'),
+            ('Vì sao làm tròn số lot xuống?', 'Sàn nhận lot theo bước 0,01. Làm tròn xuống giữ rủi ro thực không vượt mức bạn chọn; công cụ hiện rủi ro thực sau khi làm tròn.'),
+            ('Nên rủi ro bao nhiêu mỗi lệnh?', 'Nhiều người giữ 0,5–1% vốn mỗi lệnh, để 10 lệnh thua liên tiếp chỉ mất khoảng 5–10% chứ không cháy tài khoản.')],
+   'faq': [('0,01 lot vàng là bao nhiêu?', 'Ở phần lớn sàn là 1 oz vàng, mỗi pip 0,10 USD.'),
+           ('Giá trị pip có giống nhau ở mọi sàn?', 'Chỉ khi hợp đồng là 100 oz mỗi lot. Sàn khác cỡ hợp đồng thì sửa ô "Hợp đồng" trong công cụ.')]},
+  'gold-risk-reward-calculator': {
+   'title': 'Tính tỷ lệ lời lỗ (R:R) vàng XAUUSD: pip, USD và R',
+   'desc': 'Công cụ miễn phí tính R:R cho vàng: nhập giá vào, dừng lỗ, chốt lời để ra số pip, số tiền, tỷ lệ R và tỉ lệ thắng cần để hoà vốn.',
+   'h1': 'Tính tỷ lệ lời / lỗ cho vàng',
+   'answer': 'Rủi ro là khoảng cách từ giá vào tới dừng lỗ, lợi nhuận là khoảng cách tới chốt lời, đều tính bằng pip (0,10 USD mỗi pip). Lợi nhuận ÷ rủi ro = R. Với 1 : 2, chỉ cần thắng 1 trong 3 lệnh (33,3%) là hoà vốn.',
+   'L': {'entry': 'Giá vào', 'sl': 'Giá dừng lỗ', 'tp': 'Giá chốt lời', 'lots': 'Số lot', 'cs': 'Hợp đồng (oz mỗi lot)',
+         'o_side': 'Chiều', 'o_rp': 'Rủi ro (pip)', 'o_wp': 'Lợi nhuận (pip)', 'o_r': 'Rủi ro : lợi nhuận', 'o_ru': 'Số tiền rủi ro', 'o_wu': 'Số tiền ở chốt lời', 'o_be': 'Tỉ lệ thắng để hoà vốn',
+         'buy': 'Mua (chốt lời trên giá vào)', 'sell': 'Bán (chốt lời dưới giá vào)', 'bad': 'Dừng lỗ và chốt lời phải nằm hai phía của giá vào.'},
+   'secs': [('Tỷ lệ R:R bao nhiêu là tốt với vàng?', 'Nhiều người giao dịch vàng chọn tối thiểu 1 : 1,5 tới 1 : 2, vì vàng hay quay đầu trước khi tới mục tiêu xa.'),
+            ('Cần thắng bao nhiêu % để hoà vốn?', 'Tỉ lệ hoà vốn = 1 ÷ (1 + R): 1 : 1 là 50%, 1 : 2 là 33,3%, 1 : 3 là 25%, chưa tính spread và phí.'),
+            ('Spread có làm thay đổi kết quả?', 'Có. Spread trả ở mọi lệnh, nên cộng spread vào khoảng dừng lỗ để ra rủi ro sát thực tế.')],
+   'faq': [('Lấy dừng lỗ và chốt lời ở đâu?', 'Từ một plan bạn tin. Plan NEXUS CORE miễn phí ghi vùng, mục tiêu và mức huỷ ý tưởng, 3 lần mỗi ngày.'),
+           ('Công cụ có đặt lệnh không?', 'Không. Công cụ chỉ tính trong trình duyệt, không gửi dữ liệu đi đâu.')]},
+  'gold-trading-sessions-clock': {
+   'title': 'Đồng hồ phiên giao dịch vàng: giờ XAUUSD theo giờ của bạn',
+   'desc': 'Giờ thị trường vàng trực tiếp theo múi giờ của bạn: phiên Á, London, New York, giờ nghỉ hằng ngày và giờ mở tuần, kèm giá vàng mới nhất.',
+   'h1': 'Đồng hồ phiên giao dịch vàng',
+   'answer': 'Vàng (XAUUSD) giao dịch gần 24 giờ, từ 18:00 Chủ nhật tới 17:00 thứ Sáu giờ New York (06:00 sáng thứ Hai tới 05:00 sáng thứ Bảy giờ Việt Nam mùa đông), nghỉ 1 giờ mỗi ngày. Sôi động nhất khi London và New York cùng mở. Đồng hồ dưới đây hiện mọi phiên theo giờ của bạn và tự cập nhật.',
+   'L': {'now': 'Giờ của bạn', 'asia': 'Phiên Á (Tokyo)', 'london': 'London', 'ny': 'New York', 'open': 'Đang mở', 'closed': 'Đã đóng', 'opens_in': 'mở sau', 'closes_in': 'đóng sau',
+         'gold_open': 'Thị trường vàng đang mở', 'gold_closed': 'Thị trường vàng đang nghỉ (giờ nghỉ hằng ngày hoặc cuối tuần)', 'px': 'Giá vàng', 'as_of': 'đóng nến giờ', 'h': ' giờ', 'm': ' phút'},
+   'secs': [('Thị trường vàng mở cửa tuần lúc mấy giờ ở Việt Nam?', '06:00 sáng thứ Hai giờ Việt Nam vào mùa đông, 05:00 vào mùa hè của Mỹ. Giờ đầu tiên có thể có khoảng trống giá so với đóng cửa thứ Sáu.'),
+            ('Giờ nào giao dịch vàng sôi động nhất?', 'Khi London và New York cùng mở, khoảng 20:00–24:00 giờ Việt Nam mùa đông, và quanh giờ tin Mỹ 20:30.'),
+            ('Giờ mùa hè có làm đổi giờ phiên?', 'Có. Mỹ và Anh đổi giờ vào ngày khác nhau, Việt Nam không đổi, nên giờ phiên lệch 1 tiếng theo mùa. Đồng hồ tự điều chỉnh.')],
+   'faq': [('Vì sao vàng nghỉ mỗi ngày?', 'Phần lớn sàn tạm dừng vàng khoảng 1 giờ lúc 17:00 giờ New York khi chuyển ngày giao dịch.'),
+           ('Giá có phải giá trực tiếp?', 'Là giá đóng nến 1 giờ gần nhất, cập nhật theo mỗi plan NEXUS CORE. Xem giá trực tiếp trên sàn của bạn.')]},
+ },
+ 'zh-hant': {
+  'idx_h1': '免費黃金交易工具', 'idx_lede': '三個免費 XAUUSD 計算工具：依風險算出手數、比較報酬與風險、用你的時區看各交易時段。',
+  'eyebrow': '免費工具', 'calc': '你的數字', 'res': '結果', 'others': '更多免費工具', 'faq': '常見問題', 'plan_btn': '看今日免費黃金計畫',
+  'note': '多數券商 1 手 = 100 盎司，請確認你的券商。工具只做計算；槓桿交易黃金可能虧損超出預期。',
+  'gold-lot-size-calculator': {
+   'title': '黃金手數計算器：依風險算 XAUUSD 下單手數',
+   'desc': '免費 XAUUSD 手數計算器：輸入帳戶餘額、風險百分比與停損點數，算出手數、每點價值與風險金額。',
+   'h1': '黃金手數計算器（XAUUSD）',
+   'answer': '手數 =（餘額 × 風險%）÷（停損點數 × 每手每點價值）。XAUUSD 一點是價格變動 0.10 美元，所以 1 手（100 盎司）每點 10 美元，0.01 手每點 0.10 美元。例：5,000 美元、風險 1%、停損 50 點 → 50 ÷（50 × 10）= 0.10 手。',
+   'L': {'bal': '帳戶餘額（美元）', 'risk': '每筆風險（%）', 'stop': '停損距離（點）', 'cs': '合約大小（每手盎司）',
+         'o_risk': '風險金額', 'o_lot': '手數', 'o_pip': '1 手每點價值', 'o_pipyou': '你的手數每點價值', 'o_real': '此手數的實際風險',
+         'too_small': '風險小於 0.01 手：提高風險比例或縮小停損。'},
+   'secs': [('黃金漲跌 1 美元是幾點？', '1 美元 = 10 點，因為 XAUUSD 一點是 0.10 美元。停損 50 點就是逆向 5 美元。'),
+            ('為什麼手數要無條件捨去？', '券商以 0.01 手為單位。捨去能讓實際風險不超過你設定的金額，計算器會顯示捨去後的實際風險。'),
+            ('每筆該冒多少風險？', '許多交易者每筆控制在帳戶的 0.5–1%，連輸十筆約虧 5–10%，不至於爆倉。')],
+   'faq': [('黃金 0.01 手是多少？', '多數券商為 1 盎司，每點 0.10 美元。'),
+           ('每家券商的點值都一樣嗎？', '只有合約為每手 100 盎司時相同；不同請在計算器修改合約大小。')]},
+  'gold-risk-reward-calculator': {
+   'title': '黃金風險報酬比計算器：XAUUSD 點數、美元與 R',
+   'desc': '免費 XAUUSD 風險報酬計算器：輸入進場、停損、目標，算出點數、金額、R 倍數與損益兩平所需勝率。',
+   'h1': '黃金風險報酬比計算器',
+   'answer': '風險是進場到停損的距離，報酬是進場到目標的距離，都以點計（每點 0.10 美元）。報酬 ÷ 風險 = R。1 : 2 時，三筆贏一筆（33.3%）即可損益兩平。',
+   'L': {'entry': '進場價', 'sl': '停損價', 'tp': '目標價', 'lots': '手數', 'cs': '合約大小（每手盎司）',
+         'o_side': '方向', 'o_rp': '風險（點）', 'o_wp': '報酬（點）', 'o_r': '風險：報酬', 'o_ru': '風險金額', 'o_wu': '目標金額', 'o_be': '損益兩平勝率',
+         'buy': '做多（目標高於進場）', 'sell': '做空（目標低於進場）', 'bad': '停損與目標須在進場價兩側。'},
+   'secs': [('黃金多少風險報酬比算好？', '許多黃金交易者至少找 1 : 1.5 到 1 : 2，因為黃金常在遠目標前反轉。'),
+            ('需要多少勝率？', '損益兩平勝率 = 1 ÷（1 + R）：1 : 1 為 50%，1 : 2 為 33.3%，1 : 3 為 25%，未含點差與成本。'),
+            ('點差會影響結果嗎？', '會。每筆都要付點差，把點差加進停損距離，風險才接近實際。')],
+   'faq': [('停損和目標怎麼定？', '用你信任的計畫價位。NEXUS CORE 免費計畫每天三次列出區域、目標與觀點失效價位。'),
+           ('工具會下單嗎？', '不會，只在瀏覽器內計算，不會傳送任何資料。')]},
+  'gold-trading-sessions-clock': {
+   'title': '黃金交易時段時鐘：用你的時區看 XAUUSD 時間',
+   'desc': '即時黃金市場時間（你的時區）：亞洲盤、倫敦盤、紐約盤、每日休市與每週開盤，附最新黃金價格。',
+   'h1': '黃金交易時段時鐘',
+   'answer': '黃金（XAUUSD）幾乎 24 小時交易，從紐約時間週日 18:00 到週五 17:00（台北冬令時間週一 07:00 至週六 06:00），每天休市約 1 小時。倫敦盤與紐約盤重疊時最活躍。下方時鐘以你的時區顯示各盤並自動更新。',
+   'L': {'now': '你的時間', 'asia': '亞洲盤（東京）', 'london': '倫敦盤', 'ny': '紐約盤', 'open': '開盤中', 'closed': '已收盤', 'opens_in': '開盤倒數', 'closes_in': '收盤倒數',
+         'gold_open': '黃金市場開盤中', 'gold_closed': '黃金市場休市（每日休市或週末）', 'px': '黃金價格', 'as_of': '小時收盤', 'h': '小時', 'm': '分'},
+   'secs': [('黃金每週幾點開盤（台北時間）？', '紐約時間週日 18:00，即台北時間週一 07:00（美國夏令時間為 06:00）。第一個小時可能與週五收盤有跳空。'),
+            ('黃金最佳交易時間？', '倫敦與紐約同時開盤時成交最多，約台北時間冬令 21:00–翌日 01:00，以及美國數據公布的 21:30 前後。'),
+            ('夏令時間會改變時段嗎？', '會。美國與英國在不同日期調整，台灣不調整，因此各盤時間隨季節差 1 小時。時鐘會自動調整。')],
+   'faq': [('為什麼每天會休市？', '多數券商在紐約時間 17:00 換日時暫停黃金交易約 1 小時。'),
+           ('價格是即時的嗎？', '是最近一根已收盤的 1 小時 K 線，隨 NEXUS CORE 每份計畫更新。即時報價請看你的券商。')]},
+ },
+}
+
+
+def _tool_form(kind, L):
+    def inp(i, lab, val, step='any'):
+        return f'<label class="tf"><span>{esc(lab)}</span><input id="{i}" type="number" inputmode="decimal" step="{step}" value="{val}" dir="ltr"></label>'
+    def out(i, lab):
+        return f'<div class="to"><span class="muted">{esc(lab)}</span><strong id="{i}" class="num" dir="ltr">–</strong></div>'
+    if kind == 'lot':
+        f = inp('t-bal', L['bal'], 5000) + inp('t-risk', L['risk'], 1) + inp('t-stop', L['stop'], 50) + inp('t-cs', L['cs'], 100)
+        o = out('o-risk', L['o_risk']) + out('o-lot', L['o_lot']) + out('o-pip', L['o_pip']) + out('o-pipyou', L['o_pipyou']) + out('o-real', L['o_real']) + '<p id="o-warn" class="muted small"></p>'
+    elif kind == 'rr':
+        f = inp('t-entry', L['entry'], 4200) + inp('t-sl', L['sl'], 4195) + inp('t-tp', L['tp'], 4210) + inp('t-lots', L['lots'], 0.1) + inp('t-cs2', L['cs'], 100)
+        o = out('o-side', L['o_side']) + out('o-rp', L['o_rp']) + out('o-wp', L['o_wp']) + out('o-r', L['o_r']) + out('o-ru', L['o_ru']) + out('o-wu', L['o_wu']) + out('o-be', L['o_be'])
+    else:
+        sess = ''.join(f'<div class="sess off" id="s-{k}"><strong>{esc(L[k])}</strong><span id="s-{k}-t" class="num" dir="ltr">–</span><span id="s-{k}-st" class="muted"></span></div>' for k in ('asia', 'london', 'ny'))
+        f = (f'<div class="to"><span class="muted">{esc(L["now"])} <span id="c-tz"></span></span><strong id="c-now" class="num big" dir="ltr">–</strong></div>'
+             f'<div class="card gold-state" id="c-goldbox"><strong id="c-gold"></strong></div>'
+             f'<div class="to"><span class="muted">{esc(L["px"])} <span id="c-pxt"></span></span><strong id="c-px" class="num" dir="ltr">–</strong></div>')
+        o = sess
+    return f, o
+
+
+def tool_page(lang, slug):
+    T_ = TOOLS_TXT[lang]; x = T_[slug]; kind = TOOL_KIND[slug]
+    paths = {l: tool_path(l, slug) for l in LANGS}
+    doc = shell(lang, 'learn', paths)
+    f, o = _tool_form(kind, x['L'])
+    cfg = json.dumps({'tool': kind, 'lang': lang, 'L': x['L']}, ensure_ascii=False).replace('</', '<\\/')
+    secs = ''.join(f'<h2 class="ah">{esc(h_)}</h2><p>{esc(p_)}</p>' for h_, p_ in x['secs'])
+    faq = ''.join(f'<details class="card qa"><summary>{esc(q_)}</summary><p>{esc(a_)}</p></details>' for q_, a_ in x['faq'])
+    others = ''.join(f'<a class="card rel" href="{tool_path(lang, s)}"><strong>{esc(T_[s]["h1"])}</strong></a>' for s in TOOL_SLUGS if s != slug)
+    body = (f'  <section id="view-learn">\n    <div class="plan-head"><div><p class="eyebrow"><a href="{tools_index_path(lang)}">{esc(T_["eyebrow"])}</a></p>'
+            f'<h1>{esc(x["h1"])}</h1></div></div>\n'
+            f'    <div class="card answer"><p>{esc(x["answer"])}</p></div>\n'
+            f'    <div class="tool-grid"><div class="card tool-in"><h2>{esc(T_["calc"])}</h2>{f}</div><div class="card tool-out"><h2>{esc(T_["res"])}</h2>{o}</div></div>\n'
+            f'    <p class="muted small">{esc(T_["note"])}</p>\n'
+            f'    <p><a class="btn" href="{today_path(lang)}">{esc(T_["plan_btn"])}{ARROW}</a></p>\n'
+            f'    <article class="stack prose">{secs}</article>\n'
+            f'    <h2>{esc(T_["faq"])}</h2><div class="stack-sm">{faq}</div>\n'
+            f'    <h2>{esc(T_["others"])}</h2><div class="qgrid">{others}</div>\n'
+            f'    <script type="application/json" id="tool-cfg">{cfg}</script><script src="/tools.js?v={TOOLS_JS_V}" defer></script>\n  </section>')
+    doc = set_view(doc, body)
+    url = SITE + paths[lang]
+    app = {'@type': 'WebApplication', '@id': url + '#app', 'name': x['h1'], 'url': url, 'applicationCategory': 'FinanceApplication', 'operatingSystem': 'Any',
+           'inLanguage': HL[lang], 'description': x['desc'], 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'publisher': {'@id': SITE + '/#org'}}
+    fq = {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': HL[lang], 'mainEntity': [
+        {'@type': 'Question', 'name': q_, 'acceptedAnswer': {'@type': 'Answer', 'text': a_}} for q_, a_ in x['secs'] + x['faq']]}
+    bc = crumbs(lang, [('NEXUS CORE', PATH[lang]), (T_['eyebrow'], tools_index_path(lang)), (x['h1'], paths[lang])])
+    return finish(doc, head_tags(lang, x['title'], x['desc'], paths, SITE + '/assets/logo-banner.png', og='website'), ld(app, fq, bc))
+
+
+def tools_index(lang):
+    T_ = TOOLS_TXT[lang]
+    paths = {l: tools_index_path(l) for l in LANGS}
+    doc = shell(lang, 'learn', paths)
+    cards = ''.join(f'<a class="card rel" href="{tool_path(lang, s)}"><strong>{esc(T_[s]["h1"])}</strong><span class="muted">{esc(T_[s]["desc"])}</span></a>' for s in TOOL_SLUGS)
+    body = (f'  <section id="view-learn">\n    <div class="plan-head"><div><p class="eyebrow">{esc(T_["eyebrow"])}</p><h1>{esc(T_["idx_h1"])}</h1>'
+            f'<p class="lede">{esc(T_["idx_lede"])}</p></div></div>\n    <div class="qgrid">{cards}</div>\n'
+            f'    <p><a class="btn" href="{today_path(lang)}">{esc(T_["plan_btn"])}{ARROW}</a></p>\n  </section>')
+    doc = set_view(doc, body)
+    url = SITE + paths[lang]
+    page_ld = {'@type': 'CollectionPage', '@id': url, 'name': T_['idx_h1'], 'description': T_['idx_lede'], 'inLanguage': HL[lang], 'isPartOf': {'@id': SITE + '/#website'}}
+    return finish(doc, head_tags(lang, T_['idx_h1'] + ' | XAUUSD | NEXUS CORE', T_['idx_lede'], paths, SITE + '/assets/logo-banner.png', og='website'), ld(page_ld))
+
+
+def tools_strip(lang):
+    T_ = TOOLS_TXT[lang]
+    return (f'    <a class="vip-strip" href="{tools_index_path(lang)}"><span class="vip-tag">{esc(T_["eyebrow"])}</span>'
+            f'<span class="t">{esc(", ".join(T_[s]["h1"] for s in TOOL_SLUGS))}</span><span class="go">{ARROW}</span></a>\n')
+
 def learn_index(lang):
     paths = {l: (learn_index_path(l) if l in LEARN_LANGS else PATH[l]) for l in LANGS}
     doc = shell(lang, 'learn', paths)
@@ -1841,6 +2093,7 @@ def learn_index(lang):
     body = (f'  <section id="view-learn">\n    <div class="plan-head"><div><p class="eyebrow">{esc(t(lang, "ln_eyebrow"))}</p><h1>{esc(t(lang, "ln_index_h1"))}</h1>'
             f'<p class="lede">{esc(t(lang, "ln_index_lede"))}</p></div></div>\n'
             + (f'    <a class="vip-strip" href="{GRAM_PATH}"><span class="vip-tag">ذهب</span><span class="t">سعر غرام الذهب اليوم بالريال السعودي والدرهم الإماراتي</span><span class="go">{ARROW}</span></a>\n' if lang == 'ar' and gram_price() else '') +
+            tools_strip(lang) +
             f'    {("<h2>" + esc(t(lang, "mv_recent")) + "</h2><div class=\"stack-sm\">" + mv + "</div>") if mv else ""}\n'
             f'    <h2>{esc(t(lang, "ln_all"))}</h2>\n    <div class="qgrid">{ql}</div>\n  </section>')
     doc = set_view(doc, body)
@@ -1922,6 +2175,11 @@ def sitemap():
             one(lang, learn_path(lang, slug), x['publish'] + 'T08:00:00+07:00', '0.6', learn_pair(lang, slug))
     gp = gram_price()
     if gp: one('ar', GRAM_PATH, gp[1].isoformat(), '0.7', {'ar': GRAM_PATH})
+    tl = {l: tools_index_path(l) for l in LANGS}
+    for l in LANGS: one(l, tl[l], TODAY_VN, '0.6', tl)
+    for sl in TOOL_SLUGS:
+        tp_ = {l: tool_path(l, sl) for l in LANGS}
+        for l in LANGS: one(l, tp_[l], TODAY_VN, '0.7', tp_)
     if gp:
         for c_ in COUNTRIES: one('ar', c_['path'], gp[1].isoformat(), '0.7', {'ar': c_['path']})
     out.append('</urlset>')
@@ -1974,6 +2232,7 @@ def llms():
               f'- [今日黃金計畫（繁體中文）]({SITE}/zh-hant/today/): the same plan in Traditional Chinese',
               f'- [Terms of Use]({SITE}{legal_path("en", "terms")}), [Privacy Policy]({SITE}{legal_path("en", "privacy")}), [Risk Disclosure]({SITE}{legal_path("en", "risk")})',
               f'- [Track record]({SITE}{record_path("en")}): every plan, graded week by week',
+              *[f'- [{TOOLS_TXT["en"][sl]["h1"]}]({SITE}{tool_path("en", sl)}): {TOOLS_TXT["en"][sl]["desc"]}' for sl in TOOL_SLUGS],
               f'- [سعر غرام الذهب اليوم]({SITE}{GRAM_PATH}): gold price per gram today (24/22/21/18K) in USD, SAR, AED and QAR, from the latest closed hourly candle',
               *[f'- [سعر الذهب اليوم {c_["in"]}]({SITE}{c_["path"]}): gold price today in {c_["code"]} (fixed US-dollar peg {c_["fx"]})' for c_ in COUNTRIES],
               f'- [VIP Plan]({SITE}{signals_path("en")}): members-only daily analysis, 1–2 focused zones with real-time updates',
@@ -2064,6 +2323,9 @@ if __name__ == '__main__':
             for c_ in COUNTRIES:
                 c_html = country_page(c_)
                 if c_html: write(c_['path'].strip('/') + '/index.html', c_html)
+    for lang in LANGS:   # free tools (13/12/2026)
+        write(tools_index_path(lang).strip('/') + '/index.html', tools_index(lang))
+        for sl in TOOL_SLUGS: write(tool_path(lang, sl).strip('/') + '/index.html', tool_page(lang, sl))
     write('en/index.html', EN_ROOT)
     # guessable addresses that used to 404 (audit 24/11/2026): forward to the real page
     def _stub(path, target, lang='en'):

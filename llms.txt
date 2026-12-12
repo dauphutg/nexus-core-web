@@ -122,6 +122,9 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [今日黃金計畫（繁體中文）](https://nexuscore.trade/zh-hant/today/): the same plan in Traditional Chinese
 - [Terms of Use](https://nexuscore.trade/en/terms/), [Privacy Policy](https://nexuscore.trade/en/privacy/), [Risk Disclosure](https://nexuscore.trade/en/risk-disclosure/)
 - [Track record](https://nexuscore.trade/en/track-record/): every plan, graded week by week
+- [Gold lot size calculator (XAUUSD)](https://nexuscore.trade/en/tools/gold-lot-size-calculator/): Free XAUUSD lot size calculator. Enter balance, risk % and stop in pips to get the lot size, pip value and dollar risk for gold.
+- [Gold risk : reward calculator](https://nexuscore.trade/en/tools/gold-risk-reward-calculator/): Free XAUUSD risk reward calculator. Enter entry, stop and target to get pips, dollars, the R multiple and the win rate you need to break even.
+- [Gold trading sessions clock](https://nexuscore.trade/en/tools/gold-trading-sessions-clock/): Live gold market hours in your own time zone: Asia, London and New York sessions, the daily break and the weekly open, with the last gold price.
 - [سعر غرام الذهب اليوم](https://nexuscore.trade/ar/gold-gram-price/): gold price per gram today (24/22/21/18K) in USD, SAR, AED and QAR, from the latest closed hourly candle
 - [سعر الذهب اليوم في السعودية](https://nexuscore.trade/ar/gold-price-saudi-arabia/): gold price today in SAR (fixed US-dollar peg 3.75)
 - [سعر الذهب اليوم في الإمارات](https://nexuscore.trade/ar/gold-price-uae/): gold price today in AED (fixed US-dollar peg 3.6725)
