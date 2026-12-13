@@ -1676,50 +1676,68 @@
  {
   "slug": "gold-weekly-outlook",
   "example": "scenarios",
-  "publish": "2026-11-23",
+  "publish": "2026-12-13",
   "order": 0,
-  "q": "What is the gold price outlook for this week?",
-  "title": "Gold weekly outlook: how to build it and how to use it",
-  "answer": "Nobody knows where gold will close this week, but a useful weekly outlook can be built from three things: the weekly and daily trend, the US data and Fed events on the calendar, and the price zones where gold reacted recently. The result is a set of scenarios with rough odds and a level that cancels each one, not a single price target.",
+  "q": "What is the gold price outlook for this week (14–18 December 2026)?",
+  "title": "Gold weekly outlook, 14–18 December 2026: last week's numbers, the events ahead and the levels to watch",
+  "answer": "Gold (XAUUSD) closed last week at 3732.05, down 53.61 dollars (1.42%) from the 3785.66 weekly open, after a 212.77-dollar range between 3854.38 and 3641.61. This week the main US releases are PPI on Tuesday and retail sales on Wednesday, both at 8:30 a.m. New York time, with the Bank of England and ECB decisions on Thursday and the Bank of Japan on Friday. The levels below come only from our latest public plan; they are scenarios, not a forecast of where gold will close.",
   "sections": [
    {
-    "h": "1. Start with the weekly and daily structure",
+    "h": "How did gold trade last week (7–11 December)?",
     "p": [
-     "Look at last week's candle first: did gold close near its high, near its low or in the middle? Then the daily chart: are highs and lows rising, falling or overlapping? This tells you which side deserves the benefit of the doubt for the week.",
-     "A close near the weekly high after a strong week often leads to follow-through early in the next week, but also to a retest of the breakout area. A close in the middle of a wide range usually means more two-way trade."
+     "Gold opened the week at 3785.66 and closed at 3732.05, a loss of 53.61 dollars or 1.42%. The high was 3854.38 and the low 3641.61, so the week covered 212.77 dollars from top to bottom.",
+     "The Fed was the story. Gold slipped into Wednesday's decision, closing Tuesday at 3758.90. The Fed raised rates and signalled more increases; gold dipped to 3717.66, then jumped to the 3854.38 weekly high on dovish remarks from the Fed Chair and closed Wednesday up 2.03% at 3833.47.",
+     "Thursday reversed that move. A cooler CPI print sent gold briefly to 3831.87, but the outlook for more hikes won, and gold closed down 140.49 dollars (3.67%) at 3683.32. Friday's Asian session extended the drop to 3641.61 before a weaker dollar and lower Treasury yields lifted gold 1.17% to the 3732.05 close."
     ]
    },
    {
-    "h": "2. Mark the events of the week",
+    "h": "What news is gold waiting for this week?",
+    "p": [
+     "Times are New York (London in brackets). With the Fed meeting behind us, the week is about US growth data and three other central banks."
+    ],
     "ul": [
-     "Inflation releases: CPI, PPI or the PCE index.",
-     "The US jobs report (NFP), usually on the first Friday of the month.",
-     "Fed meetings, the rate decision and speeches by Fed officials.",
-     "US holidays and early closes, which thin liquidity.",
-     "Big geopolitical headlines that can push safe-haven demand."
+     "Tuesday 15 Dec, 8:30 a.m. (13:30): US PPI for November; the consensus is -0.2% month on month after +0.3%, with core PPI at +0.2%.",
+     "Wednesday 16 Dec, 8:30 a.m. (13:30): US retail sales for November, expected flat after +0.2%; flash S&P Global PMIs follow at 9:45 a.m. (14:45).",
+     "Thursday 17 Dec, 7:00 a.m. (12:00): Bank of England decision; 8:15 a.m. (13:15): ECB decision; 8:30 a.m. (13:30): weekly jobless claims and the Philadelphia Fed survey.",
+     "Friday 18 Dec, Asian session: Bank of Japan decision (no fixed time); 10:00 a.m. (15:00): final University of Michigan sentiment for December."
     ]
    },
    {
-    "h": "3. Map the levels",
+    "h": "Which gold price levels matter this week?",
     "p": [
-     "Last week's high and low, the weekly open, round numbers such as 3600 or 3650, and the zones where strong moves started. Draw them as zones a few dollars wide, not single lines. Price often reacts around a zone rather than at an exact tick."
+     "Our latest public plan (Friday 11 December, New York session) marks major resistance at 3728–3743, which is where Friday's close of 3732.05 sits. Support is 3715–3721, with a deeper area at 3703–3712.",
+     "Above, 3760.4 is the next reference; only a sustained move above 3761.4 would count as a break of that resistance, and the plan's next references after that are 3782.4 and 3792.9. A drop below 3713.8 cancels the plan's main support. The plan's working range was 3703–3792.9.",
+     "These levels were set before the weekend. Monday's morning plan will update them, so treat this list as a starting map, not as fixed lines."
     ]
    },
    {
-    "h": "From a weekly view to a daily plan",
+    "h": "What are the risks for gold this week?",
+    "ul": [
+     "Last week gold moved 140 dollars in a single session. Daily ranges of 80–150 dollars can return around the data releases.",
+     "Central bank decisions on Thursday and Friday can move the dollar sharply, and gold with it, outside US hours.",
+     "Liquidity starts to thin in the second half of December ahead of the holidays, which can make spikes sharper.",
+     "Size positions for the range, not for the move you hope for, and never risk money you cannot afford to lose."
+    ]
+   },
+   {
+    "h": "From this weekly view to the daily plan",
     "p": [
-     "A weekly outlook is a frame; the trading happens day by day. NEXUS CORE publishes a plan before every session with scenarios and odds, and every plan is graded in public on the Track Record page. The box on this page shows the scenarios of the latest plan."
+     "A weekly outlook is a frame; decisions are made day by day. NEXUS CORE publishes a plan before each session, with the next one due on Monday morning (Asian session), and every plan is graded in public on the Track Record page. The box on this page shows the scenarios of the latest plan."
     ]
    }
   ],
   "faq": [
    {
-    "q": "Can anyone predict the exact gold price next week?",
-    "a": "No. Treat any weekly outlook as conditional scenarios with a clear level that proves each one wrong."
+    "q": "Where did gold close last week?",
+    "a": "At 3732.05 on Friday 11 December, down 1.42% on the week, after a high of 3854.38 and a low of 3641.61."
    },
    {
-    "q": "When does the gold trading week start?",
-    "a": "Spot gold reopens on Sunday at 18:00 New York time (06:00 GMT+7 in winter, 05:00 in summer) and closes on Friday at 17:00 New York time."
+    "q": "Is there a Fed meeting this week?",
+    "a": "No. The Fed decided on 9 December. This week brings the Bank of England and the ECB on Thursday 17 December and the Bank of Japan on Friday 18 December."
+   },
+   {
+    "q": "Can anyone predict the exact gold price next week?",
+    "a": "No. Treat any weekly outlook as conditional scenarios with a clear level that proves each one wrong."
    }
   ],
   "related": [
