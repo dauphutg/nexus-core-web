@@ -2880,5 +2880,83 @@
    "how-much-to-risk-per-trade-gold",
    "free-daily-xauusd-analysis"
   ]
+ },
+ {
+  "slug": "how-retail-sales-affects-gold",
+  "example": "news",
+  "publish": "2026-12-14",
+  "order": 0,
+  "q": "How do US retail sales affect the gold price, and when is the next report?",
+  "title": "US Retail Sales and Gold: Release Time and What to Watch (2026)",
+  "desc": "November US retail sales are out Wed 16 Dec 2026 at 08:30 New York / 13:30 London. Why the report moves gold and which numbers to read first.",
+  "answer": "US retail sales measure what consumers spend in stores, restaurants and online, and the Census Bureau publishes them monthly at 08:30 New York time (13:30 in London). A stronger-than-expected number points to a solid economy and fewer Fed rate cuts, which tends to lift the dollar and yields and weigh on gold; a weaker number tends to support gold. The November 2026 report is due on Wednesday, 16 December.",
+  "sections": [
+   {
+    "h": "When are US retail sales released in New York and London time?",
+    "p": [
+     "The November 2026 advance retail sales report is scheduled for Wednesday, 16 December 2026 at 08:30 New York time, which is 13:30 in London. It lands one day after the Producer Price Index (PPI), due Tuesday, 15 December at the same time, so gold traders get an inflation read and a demand read back to back.",
+     "As of 14 December, the consensus on the Forex Factory calendar was 0.0% month on month for the headline figure (after 0.2% in October) and -0.1% for sales excluding autos (after 0.6%). Forecasts can shift before the release, so check them again on the day."
+    ]
+   },
+   {
+    "h": "Why do retail sales move the gold price?",
+    "p": [
+     "Consumer spending makes up roughly two-thirds of US GDP, and retail sales are one of the earliest monthly snapshots of it. Strong spending gives the Fed less reason to cut rates, which tends to push up the dollar and Treasury yields; gold pays no interest, so it usually comes under pressure.",
+     "Weak spending raises the odds of cuts later, which tends to soften the dollar and yields and support gold. The effect is usually smaller than NFP or CPI, but it grows when the market is worried about a slowdown."
+    ]
+   },
+   {
+    "h": "Which retail sales numbers matter most for gold?",
+    "ul": [
+     "The headline month-on-month change versus the forecast: the surprise matters more than the level.",
+     "Sales excluding autos, because car sales swing a lot from month to month.",
+     "The control group, which strips out autos, gasoline, building materials and food services and feeds into GDP estimates. Many traders watch it more closely than the headline.",
+     "Revisions to the previous month, which can flip the market's reading of the whole report.",
+     "The figures are nominal, not adjusted for inflation, so higher prices alone can lift sales without more goods being bought."
+    ]
+   },
+   {
+    "h": "Why does the November report get extra attention?",
+    "p": [
+     "November covers Black Friday, Cyber Monday and the start of holiday shopping, so it is read as a test of the US consumer in the busiest spending period of the year. The data is seasonally adjusted, though, so compare the result with the forecast rather than with October's raw totals.",
+     "Coming late in the year, the report also shapes expectations for Fed policy in early 2027. A big surprise in the control group can move gold more than usual, especially when holiday liquidity is starting to thin."
+    ]
+   },
+   {
+    "h": "How should gold traders prepare for the retail sales release?",
+    "ol": [
+     "Know the consensus for the headline and the control group before 08:30 New York (13:30 London).",
+     "Mark the key levels above and below the price before the release.",
+     "Avoid entering in the first minute after the number: spreads widen and slippage is common.",
+     "Watch the dollar index and the 2-year Treasury yield to see whether the market reads the number as strong or weak.",
+     "Check the free daily gold plan on this site; on news days it lists the release time, the levels on both sides and what would cancel the idea.",
+     "Leveraged trading around news can lose more than you expect, so keep risk small and only trade money you can afford to lose."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is retail sales a high-impact event for gold?",
+    "a": "Usually medium. It becomes high-impact when the market fears a slowdown or when the control group comes in far from the forecast."
+   },
+   {
+    "q": "What time are US retail sales released?",
+    "a": "08:30 New York time, which is 13:30 in London for most of the year. The November 2026 report is due on Wednesday, 16 December."
+   },
+   {
+    "q": "Do strong retail sales always push gold lower?",
+    "a": "No. If the number was expected, if the previous month is revised down, or if geopolitical news dominates, gold may not fall or may bounce back quickly."
+   },
+   {
+    "q": "Who publishes the retail sales report?",
+    "a": "The US Census Bureau, in its Advance Monthly Retail Trade report, usually around the middle of each month."
+   }
+  ],
+  "related": [
+   "how-ppi-affects-gold",
+   "how-cpi-affects-gold",
+   "fed-rates-and-gold",
+   "gold-and-the-us-dollar"
+  ]
  }
 ]
