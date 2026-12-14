@@ -19,8 +19,8 @@
    "bias": "SELL",
    "lean": null,
    "main_zone": "3713–3719",
-   "result": null,
-   "r": null,
+   "result": "hit",
+   "r": 1.55,
    "url": "https://nexuscore.trade/en/plan/2026-12-14-london/"
   },
   {
