@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-14",
+ "open": 3728.81,
+ "close": 3665.98,
+ "high": 3747.66,
+ "low": 3654.43,
+ "change": -62.83,
+ "change_pct": -1.68,
+ "biggest_hour": {
+  "start_vn": "2026-12-14 21:00",
+  "move": -24.76
+ },
+ "candles": 92,
+ "tag": "fed",
+ "headline": {
+  "en": "Gold falls 1.7% as oil-driven inflation fears and a firm dollar lift Fed hike bets",
+  "ar": "الذهب يتراجع 1.7% مع مخاوف التضخم بفعل النفط وقوة الدولار ورهانات رفع الفائدة",
+  "vi": "Vàng giảm 1,7% khi lo ngại lạm phát do dầu và USD mạnh đẩy cược Fed tăng lãi suất",
+  "zh": "油價推升通膨憂慮、美元走強，押注聯準會升息升溫，金價下跌1.7%"
+ },
+ "reasons": [
+  {
+   "en": "Gold peaked at 3747.66 just after the open, then slid; Dow Jones Newswires cited rate-hike bets ahead of PPI data, and Reuters said rising oil prices stoked rate hike fears.",
+   "ar": "بلغ الذهب ذروته عند 3747.66 بعد الافتتاح مباشرة ثم انزلق؛ وأشارت داو جونز إلى رهانات رفع الفائدة قبل بيانات أسعار المنتجين، وقالت رويترز إن ارتفاع أسعار النفط أذكى مخاوف رفع الفائدة.",
+   "vi": "Vàng lên đỉnh 3747,66 ngay sau mở cửa rồi trượt dần; Dow Jones nêu cược tăng lãi suất trước số liệu PPI, Reuters viết giá dầu tăng làm dấy lo ngại tăng lãi suất.",
+   "zh": "金價開盤後不久觸及3747.66高點隨即回落；道瓊社指市場在PPI數據前押注升息，路透則稱油價上漲加深升息憂慮。"
+  },
+  {
+   "en": "Selling picked up in the US session: the biggest hourly move was a $24.76 drop from 14:00 UTC, and gold hit a 3654.43 low at 17:15 UTC.",
+   "ar": "تسارع البيع خلال الجلسة الأمريكية؛ إذ كانت أكبر حركة ساعية هبوطًا بمقدار 24.76 دولار بدءًا من 14:00 بتوقيت UTC، وسجل الذهب أدنى مستوى عند 3654.43 عند 17:15 بتوقيت UTC.",
+   "vi": "Lực bán mạnh lên trong phiên Mỹ: biến động giờ lớn nhất là giảm 24,76 USD từ 14:00 UTC, vàng chạm đáy 3654,43 lúc 17:15 UTC.",
+   "zh": "美盤賣壓加劇：單小時最大波動為UTC 14:00起下跌24.76美元，金價於UTC 17:15觸及3654.43低點。"
+  },
+  {
+   "en": "Reuters linked the drop to dollar strength and higher energy prices feeding hawkish Fed bets, while dpa-AFX cited worries over renewed U.S.-Iran attacks; gold closed down $62.83 (1.68%) at 3665.98.",
+   "ar": "ربطت رويترز التراجع بقوة الدولار وارتفاع أسعار الطاقة اللذين عززا رهانات التشدد لدى الفيدرالي، فيما أشارت dpa-AFX إلى مخاوف من تجدد الهجمات بين الولايات المتحدة وإيران؛ وأغلق الذهب منخفضًا 62.83 دولار (1.68%) عند 3665.98.",
+   "vi": "Reuters gắn cú giảm với USD mạnh và giá năng lượng cao làm tăng cược Fed cứng rắn, còn dpa-AFX nêu lo ngại Mỹ–Iran tấn công trở lại; vàng đóng cửa giảm 62,83 USD (1,68%) ở 3665,98.",
+   "zh": "路透將跌勢歸因於美元走強與能源價格上揚，強化聯準會偏鷹押注；dpa-AFX則提及美伊恐再度交火的憂慮。金價終場下跌62.83美元（1.68%），收在3665.98。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)",
+  "TradingView news (dpa-AFX)"
+ ]
+}
