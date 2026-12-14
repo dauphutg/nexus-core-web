@@ -4953,6 +4953,9 @@
     <loc>https://nexuscore.trade/ar/learn/how-retail-sales-affects-gold/</loc>
     <lastmod>2026-12-14T08:00:00+07:00</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-retail-sales-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-retail-sales-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/ar/learn/how-retail-sales-affects-gold/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/learn/</loc>
@@ -5168,6 +5171,14 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/central-bank-gold-buying/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/central-bank-gold-buying/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/central-bank-gold-buying/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/learn/how-retail-sales-affects-gold/</loc>
+    <lastmod>2026-12-14T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-retail-sales-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-retail-sales-affects-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/zh-hant/learn/how-retail-sales-affects-gold/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/gold-gram-price/</loc>
