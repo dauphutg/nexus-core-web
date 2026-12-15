@@ -19,8 +19,8 @@
    "bias": "SELL",
    "lean": null,
    "main_zone": "3672–3678",
-   "result": null,
-   "r": null,
+   "result": "void",
+   "r": -2.0,
    "url": "https://nexuscore.trade/en/plan/2026-12-15-asia/"
   },
   {
