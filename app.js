@@ -227,20 +227,12 @@
   // language dropdown: close when tapping outside or pressing Escape
   document.addEventListener('click', function (ev) { var d = document.getElementById('lang-dd'); if (d && d.open && !d.contains(ev.target)) d.open = false; });
   document.addEventListener('keydown', function (ev) { var d = document.getElementById('lang-dd'); if (ev.key === 'Escape' && d && d.open) { d.open = false; d.querySelector('summary').focus(); } });
-  // one visit count per browser session (counts only – source, language, page; no IP, no id) → /api/stats for the weekly report
-  try {
-    if (!ME && !sessionStorage.getItem('nc_hit') && !/bot|crawl|spider|preview|lighthouse|headless/i.test(navigator.userAgent)) {
-      sessionStorage.setItem('nc_hit', '1');
-      var hitApp = navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
-      var hitLang = /^\/ar(\/|$)/.test(location.pathname) ? 'ar' : /^\/vi(\/|$)/.test(location.pathname) ? 'vi' : /^\/zh-hant(\/|$)/.test(location.pathname) ? 'zh-hant' : 'en';
-      fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ src: SRC, page: PAGE, lang: hitLang, app: hitApp ? 1 : 0 }) }).catch(function () {});
-    }
-  } catch (e) {}
   // The address decides the language: / and /en/… = English, /ar/… = Arabic, /vi/… = Vietnamese.
   var PATH_LANG = /^\/ar(\/|$)/.test(location.pathname) ? 'ar' : /^\/vi(\/|$)/.test(location.pathname) ? 'vi' : /^\/zh-hant(\/|$)/.test(location.pathname) ? 'zh-hant' : 'en';
   // a returning visitor who picked Arabic/Vietnamese and lands on the English home page goes to their language
+  var MOVING = false;  // true when this page sends the visitor on to another address: that page counts the visit
   if ((KIND === 'home' || KIND === 'today') && PATH_LANG === 'en' && (saved === 'ar' || saved === 'vi' || saved === 'zh-hant') && /^\/(index\.html|today\/?)?$/.test(location.pathname)) {
+    MOVING = true;
     location.replace('/' + saved + location.pathname.replace(/^\/(index\.html)?/, '/').replace(/^\/\//, '/') + location.search + location.hash);
   }
   // the server sends first-time visitors to their language by IP country unless cookie nc_lang says what they picked:
@@ -249,9 +241,22 @@
   if (saved === 'en' || saved === 'ar' || saved === 'vi' || saved === 'zh-hant') {
     langCookie(saved);
     if (saved === 'en' && PATH_LANG !== 'en' && (KIND === 'home' || KIND === 'today') && /^\/(ar|vi|zh-hant)\/(today\/)?$/.test(location.pathname)) {
+      MOVING = true;
       location.replace(location.pathname.replace(/^\/(ar|vi|zh-hant)/, '') + location.search + location.hash);
     }
   }
+  // one visit count per browser session (counts only – source, language, page; no IP, no id) → /api/stats for the weekly report.
+  // Sent after the language redirects above and skipped when moving on (15/12/2026): a returning Vietnamese/Arabic/Chinese
+  // visitor opening / or the installed app used to be counted as English before being sent to their language.
+  try {
+    if (!ME && !MOVING && !sessionStorage.getItem('nc_hit') && !/bot|crawl|spider|preview|lighthouse|headless/i.test(navigator.userAgent)) {
+      sessionStorage.setItem('nc_hit', '1');
+      var hitApp = navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+      var hitLang = /^\/ar(\/|$)/.test(location.pathname) ? 'ar' : /^\/vi(\/|$)/.test(location.pathname) ? 'vi' : /^\/zh-hant(\/|$)/.test(location.pathname) ? 'zh-hant' : 'en';
+      fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ src: SRC, page: PAGE, lang: hitLang, app: hitApp ? 1 : 0 }) }).catch(function () {});
+    }
+  } catch (e) {}
   // old in-page tabs (#signals, #history) now have their own pages
   if (KIND === 'home' && (location.hash === '#signals' || location.hash === '#history')) {
     var tl = document.querySelector('.tabs [data-tab="' + (location.hash === '#signals' ? 'signals' : 'track') + '"]');
