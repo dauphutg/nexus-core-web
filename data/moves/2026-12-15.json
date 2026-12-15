@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-15",
+ "open": 3662.47,
+ "close": 3703.68,
+ "high": 3726.7,
+ "low": 3652.43,
+ "change": 41.2,
+ "change_pct": 1.13,
+ "biggest_hour": {
+  "start_vn": "2026-12-15 20:00",
+  "move": -30.57
+ },
+ "candles": 92,
+ "tag": "yields",
+ "headline": {
+  "en": "Gold rises 1.1% on bargain hunting as US yields and the dollar slip",
+  "ar": "الذهب يرتفع 1.1% مع عمليات شراء انتقائية وتراجع عوائد السندات الأمريكية والدولار",
+  "vi": "Vàng tăng 1,1% nhờ lực mua bắt đáy khi lợi suất Mỹ và USD giảm",
+  "zh": "美債殖利率與美元走軟，逢低買盤進場，金價上漲1.1%"
+ },
+ "reasons": [
+  {
+   "en": "After a 3652.43 low just after the open, gold climbed toward 3710 before the US data; Reuters said gold gained 1% as US yields eased ahead of inflation data.",
+   "ar": "بعد أدنى مستوى عند 3652.43 عقب الافتتاح مباشرة، صعد الذهب نحو 3710 قبل البيانات الأمريكية؛ وقالت رويترز إن الذهب ارتفع 1% مع تراجع العوائد الأمريكية قبل بيانات التضخم.",
+   "vi": "Sau đáy 3652,43 ngay đầu phiên, vàng leo dần lên quanh 3710 trước số liệu Mỹ; Reuters viết vàng tăng 1% khi lợi suất Mỹ hạ nhiệt trước số liệu lạm phát.",
+   "zh": "金價開盤後不久觸及3652.43低點，隨後在美國數據公布前回升至3710附近；路透指出，美債殖利率在通膨數據前回落，金價上漲1%。"
+  },
+  {
+   "en": "The biggest hourly move was a $30.57 drop from 13:00 UTC around the 13:30 UTC US PPI release; Reuters said inflation fears kept Fed hike bets alive.",
+   "ar": "كانت أكبر حركة ساعية هبوطًا بمقدار 30.57 دولار بدءًا من 13:00 بتوقيت UTC تزامنًا مع صدور مؤشر أسعار المنتجين الأمريكي عند 13:30 بتوقيت UTC؛ وقالت رويترز إن مخاوف التضخم أبقت رهانات رفع الفائدة قائمة.",
+   "vi": "Biến động giờ lớn nhất là giảm 30,57 USD từ 13:00 UTC, quanh lúc công bố PPI Mỹ 13:30 UTC; Reuters viết lo ngại lạm phát vẫn giữ cược Fed tăng lãi suất.",
+   "zh": "單小時最大波動為UTC 13:00起下跌30.57美元，時間點與UTC 13:30公布的美國PPI相符；路透稱通膨憂慮使聯準會升息押注延續。"
+  },
+  {
+   "en": "Buyers returned later: Dow Jones said yields and the dollar slipped and dpa-AFX cited easing oil prices; gold hit 3726.70 at 18:00 UTC and closed up $41.21 (1.13%) at 3703.68.",
+   "ar": "عاد المشترون لاحقًا؛ إذ قالت داو جونز إن العوائد والدولار تراجعا، وأشارت dpa-AFX إلى تراجع أسعار النفط؛ وبلغ الذهب 3726.70 عند 18:00 بتوقيت UTC وأغلق مرتفعًا 41.21 دولار (1.13%) عند 3703.68.",
+   "vi": "Lực mua quay lại sau đó: Dow Jones nêu lợi suất và USD giảm, dpa-AFX nêu giá dầu hạ; vàng lên 3726,70 lúc 18:00 UTC và đóng cửa tăng 41,21 USD (1,13%) ở 3703,68.",
+   "zh": "買盤隨後回流：道瓊社指殖利率與美元下滑，dpa-AFX則提及油價回落；金價於UTC 18:00觸及3726.70，終場上漲41.21美元（1.13%），收在3703.68。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)",
+  "TradingView news (dpa-AFX)",
+  "ForexFactory calendar"
+ ]
+}
