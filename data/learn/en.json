@@ -190,6 +190,18 @@
     ]
    },
    {
+    "h": "What time does the gold market open? Hours by time zone",
+    "p": [
+     "Spot gold (XAUUSD) trades almost around the clock from Sunday evening to Friday evening New York time, with a one-hour break each day. In winter that gives:"
+    ],
+    "ul": [
+     "Weekly open: Sunday 18:00 New York = 23:00 UTC and London = Monday 03:00 Dubai = Monday 06:00 Bangkok.",
+     "Weekly close: Friday 17:00 New York = 22:00 UTC and London = Saturday 02:00 Dubai = Saturday 05:00 Bangkok.",
+     "Daily break: 17:00 to 18:00 New York = 22:00 to 23:00 UTC = 05:00 to 06:00 Bangkok.",
+     "During US daylight time (March to early November) the UTC, Dubai and Bangkok times are one hour earlier. Your broker server time may differ by a few minutes."
+    ]
+   },
+   {
     "h": "Timing tips",
     "p": [
      "Many intraday traders prepare during Asia, look for the first move at the London open, and reassess before New York. Large moves often come in the first 30–60 minutes after major US numbers. The last hour before the daily close (17:00 New York) tends to be thin.",
@@ -211,6 +223,10 @@
    {
     "q": "Is the Asia session bad for gold?",
     "a": "Not bad — just slower. It suits range trading; breakout traders usually wait for London."
+   },
+   {
+    "q": "What is the best session to trade XAUUSD?",
+    "a": "For movement, the London to New York overlap; for calmer range trading, the Asia session. The best choice is the session you can follow with full attention."
    }
   ],
   "related": [
@@ -394,6 +410,17 @@
     ]
    },
    {
+    "h": "Core CPI m/m: what the number means for gold",
+    "p": [
+     "'m/m' is the change from the previous month; core CPI m/m leaves out food and energy, so it shows underlying inflation. It is the line most traders watch on the economic calendar."
+    ],
+    "ul": [
+     "If CPI goes up more than forecast: yields and the dollar usually rise and gold tends to fall.",
+     "If CPI is in line: the reaction is often short and depends on what the market expected beforehand.",
+     "If CPI comes in below forecast: gold tends to rise as rate-cut hopes grow."
+    ]
+   },
+   {
     "h": "Typical reaction pattern",
     "p": [
      "The first one to five minutes after 8:30 ET are often a spike in both directions as spreads widen. The more reliable move usually appears after the first 15-minute candle closes, once yields and the dollar have settled. A reading in line with forecasts can still move gold if expectations had shifted beforehand."
@@ -422,6 +449,10 @@
    {
     "q": "Is CPI more important than NFP for gold?",
     "a": "Both are major. When inflation is the Fed's main concern, CPI often moves gold more."
+   },
+   {
+    "q": "How will today's US CPI data affect gold?",
+    "a": "Nobody knows the number in advance. Check the forecast on the economic calendar and the levels in today's pre-New York plan, which lists the release time; then let the first 15-minute candle after 8:30 New York time close before acting."
    }
   ],
   "related": [
@@ -438,7 +469,7 @@
   "slug": "how-nfp-affects-gold",
   "example": "news",
   "q": "How does the NFP report affect gold?",
-  "title": "How the US jobs report (NFP) affects gold",
+  "title": "NFP Effect on Gold: How the US Jobs Report Moves XAUUSD",
   "answer": "The US Employment Situation report — nonfarm payrolls, the unemployment rate and wages — is usually released on the first Friday of the month at 8:30 New York time. Strong job growth and wages tend to lift yields and the dollar and push gold lower; weak numbers tend to lift gold. Revisions to earlier months can matter as much as the headline.",
   "sections": [
    {
@@ -447,6 +478,17 @@
      "Nonfarm payrolls: jobs added versus forecast.",
      "Unemployment rate: a rise is usually read as softer labor market.",
      "Average hourly earnings: wage growth feeds inflation expectations."
+    ]
+   },
+   {
+    "h": "If NFP is higher than forecast, what happens to gold?",
+    "p": [
+     "On the economic calendar the headline number is listed as 'Non-Farm Employment Change'. What moves gold is the gap between that number and the forecast."
+    ],
+    "ul": [
+     "Higher than forecast: yields and the dollar usually rise and gold tends to fall.",
+     "Lower than forecast: gold tends to rise as rate-cut hopes grow.",
+     "Mixed (strong jobs but weak wages, or a higher unemployment rate): the first spike often reverses."
     ]
    },
    {
@@ -478,6 +520,10 @@
    {
     "q": "Should I trade the NFP spike?",
     "a": "Spikes are fast and spreads widen; most traders do better waiting for the dust to settle."
+   },
+   {
+    "q": "Does a positive NFP number mean gold will fall?",
+    "a": "Not by itself. A positive number only means jobs were added; the market reacts to how far it is from the forecast, to wages and to the revisions of earlier months."
    }
   ],
   "related": [
@@ -1912,10 +1958,21 @@
   "example": "news",
   "publish": "2026-11-24",
   "order": 1,
-  "q": "How does PCE inflation affect gold?",
+  "q": "How does the core PCE price index (m/m) affect gold?",
   "title": "Core PCE Price Index (m/m) Effect on Gold Explained",
   "answer": "PCE is the inflation measure the Federal Reserve targets, released monthly by the US Bureau of Economic Analysis at 08:30 New York time. A hotter-than-expected core PCE usually lifts yields and the dollar and weighs on gold, because it makes rate cuts less likely; a softer reading usually helps gold. The reaction is often smaller than for CPI because CPI comes out first and markets already estimate PCE from it.",
   "sections": [
+   {
+    "h": "Reading the core PCE m/m number",
+    "p": [
+     "'m/m' (also written MoM) is the change from the previous month. Traders compare it with the forecast on the economic calendar, because gold reacts to the surprise, not to the number itself. A gap of 0.1 percentage point is already a big surprise for core PCE m/m."
+    ],
+    "ul": [
+     "Above forecast (hot): yields and the dollar usually rise and gold tends to fall.",
+     "In line with forecast: the move is often small and fades within the hour.",
+     "Below forecast (soft): yields usually ease and gold tends to rise."
+    ]
+   },
    {
     "h": "What the report contains",
     "ul": [
@@ -1949,6 +2006,10 @@
    {
     "q": "What time is PCE released?",
     "a": "08:30 New York time, which is 20:30 GMT+7 in winter and 19:30 GMT+7 in summer."
+   },
+   {
+    "q": "How does gold react to the PCE inflation report?",
+    "a": "Usually with a spike in the first minutes after 08:30 New York time, then a cleaner move once the first 15-minute candle has closed and yields and the dollar have settled. The PCE inflation data moves gold most when it differs from what CPI and PPI suggested."
    }
   ],
   "related": [

@@ -2,6 +2,8 @@
   // Public website served by Cloudflare (replaces GitHub Pages). Built by build-public.sh.
   "name": "nexus-site",
   "compatibility_date": "2025-09-01",
+  // Needed by Cloudflare's PR preview builds (`npx wrangler preview`); can stay empty. Production deploys ignore it.
+  "previews": {},
   // Small script: sends first-time visitors on / and /today/ to their language by IP country (see the file).
   "main": "tools/site-worker.js",
   // nexuscore.trade/api/* stays on Worker nexus-push (more specific route wins).
