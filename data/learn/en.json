@@ -3019,5 +3019,83 @@
    "fed-rates-and-gold",
    "gold-and-the-us-dollar"
   ]
+ },
+ {
+  "slug": "how-gdp-affects-gold",
+  "example": "news",
+  "publish": "2026-12-16",
+  "order": 0,
+  "q": "How does US GDP affect the gold price, and when is the next GDP report?",
+  "title": "US GDP and Gold: Release Time and What to Watch (Dec 2026)",
+  "desc": "The Q3 2026 GDP third estimate is out Wed 23 Dec at 08:30 New York / 13:30 London, with PCE. How GDP moves gold and what to read first.",
+  "answer": "US GDP measures the total output of the economy, and the Bureau of Economic Analysis (BEA) publishes it at 08:30 New York time (13:30 in London). Stronger-than-expected growth tends to lift the dollar and Treasury yields and weigh on gold, while weaker growth tends to support gold. The third estimate for Q3 2026 is due on Wednesday, 23 December, together with November PCE inflation.",
+  "sections": [
+   {
+    "h": "When is the next US GDP report in New York and London time?",
+    "p": [
+     "The BEA has scheduled the third estimate of third-quarter 2026 GDP for Wednesday, 23 December 2026 at 08:30 New York time, which is 13:30 in London. The same release slot also carries Personal Income and Outlays for November, which includes the PCE price index, so gold gets a growth read and the Fed's preferred inflation gauge in one minute.",
+     "Release dates can change, so check the BEA schedule again in the days before. It also lands just before Christmas, when many desks are already closed and liquidity is thin."
+    ]
+   },
+   {
+    "h": "What did the earlier Q3 2026 GDP estimates show?",
+    "p": [
+     "The advance estimate put real GDP growth at a 3.4% annualised rate in Q3 2026. The second estimate on 25 November revised it up to 4.3%, mainly on stronger business investment (led by software) and consumer spending, after 2.2% growth in Q2.",
+     "The third estimate usually changes the headline less than the second did, so the market often reacts more to the details and to the PCE numbers released at the same time. A large revision in either direction can still move gold."
+    ]
+   },
+   {
+    "h": "Why does GDP move the gold price?",
+    "p": [
+     "Strong growth gives the Federal Reserve less reason to cut rates, which tends to push up the dollar and Treasury yields. Gold pays no interest, so higher yields raise the cost of holding it and it usually comes under pressure.",
+     "Weak growth raises the odds of rate cuts and can increase demand for safe havens, which tends to support gold. A very weak number that sparks recession fears can also hit risk assets and send investors toward gold."
+    ]
+   },
+   {
+    "h": "Which parts of the GDP report matter most for gold?",
+    "ul": [
+     "The headline annualised growth rate versus the forecast: the surprise matters more than the level.",
+     "Revisions compared with the previous estimate, especially for the third estimate.",
+     "Consumer spending, which makes up roughly two-thirds of the US economy.",
+     "The GDP price index and core PCE prices for the quarter, which show inflation inside the report.",
+     "Real final sales to private domestic purchasers, a cleaner read of underlying demand that strips out trade and inventories."
+    ]
+   },
+   {
+    "h": "How should gold traders prepare for the GDP and PCE release?",
+    "ol": [
+     "Note the consensus for GDP and for November core PCE before 08:30 New York (13:30 London).",
+     "Mark the key levels above and below the price before the release.",
+     "Avoid entering in the first minute: spreads widen and slippage is common, even more so in holiday liquidity.",
+     "Watch the dollar index and the 2-year Treasury yield to see whether the market reads the data as strong or weak.",
+     "Check the free daily gold plan on this site; on news days it lists the release time, the levels on both sides and what would cancel the idea.",
+     "Leveraged trading around news can lose more than you expect, so keep risk small and only trade money you can afford to lose."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is GDP a high-impact event for gold?",
+    "a": "The advance estimate is usually the most market-moving. The second and third estimates tend to matter less unless the revision is large or they come out alongside other key data, as on 23 December 2026 with PCE."
+   },
+   {
+    "q": "What time is US GDP released?",
+    "a": "08:30 New York time, which is 13:30 in London in winter. The Q3 2026 third estimate is due on Wednesday, 23 December 2026."
+   },
+   {
+    "q": "Does strong GDP always push gold lower?",
+    "a": "No. If the number was expected, if inflation data released at the same time surprises, or if geopolitical news dominates, gold may not fall or may recover quickly."
+   },
+   {
+    "q": "Who publishes US GDP?",
+    "a": "The Bureau of Economic Analysis (BEA), part of the US Department of Commerce. Each quarter gets an advance, a second and a third estimate, about one month apart."
+   }
+  ],
+  "related": [
+   "how-pce-affects-gold",
+   "fed-rates-and-gold",
+   "gold-and-real-yields",
+   "trading-gold-on-holidays"
+  ]
  }
 ]
