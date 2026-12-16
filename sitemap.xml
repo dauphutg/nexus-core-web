@@ -4948,6 +4948,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-price-prediction-tomorrow/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-price-prediction-tomorrow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-price-prediction-tomorrow/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-price-prediction-tomorrow/"/>
   </url>
   <url>
@@ -5313,6 +5314,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-price-prediction-tomorrow/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-price-prediction-tomorrow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-price-prediction-tomorrow/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-price-prediction-tomorrow/"/>
   </url>
   <url>
@@ -5569,6 +5571,15 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/gold-and-real-yields/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-and-real-yields/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-and-real-yields/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/learn/gold-price-prediction-tomorrow/</loc>
+    <lastmod>2026-12-16T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-price-prediction-tomorrow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-price-prediction-tomorrow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-price-prediction-tomorrow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-price-prediction-tomorrow/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/</loc>
