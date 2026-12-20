@@ -8,8 +8,8 @@
    "bias": "BUY",
    "lean": null,
    "main_zone": "3670–3675",
-   "result": null,
-   "r": null,
+   "result": "hit",
+   "r": 1.45,
    "url": "https://nexuscore.trade/en/plan/2026-12-17-newyork/"
   },
   {
@@ -19,8 +19,8 @@
    "bias": "BUY",
    "lean": null,
    "main_zone": "3666–3672",
-   "result": null,
-   "r": null,
+   "result": "hit",
+   "r": 1.31,
    "url": "https://nexuscore.trade/en/plan/2026-12-17-london/"
   },
   {

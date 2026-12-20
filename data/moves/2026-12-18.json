@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-18",
+ "open": 3696.18,
+ "close": 3657.89,
+ "high": 3712.64,
+ "low": 3627.76,
+ "change": -38.29,
+ "change_pct": -1.04,
+ "biggest_hour": {
+  "start_vn": "2026-12-18 09:00",
+  "move": -25.53
+ },
+ "candles": 92,
+ "tag": "fed",
+ "headline": {
+  "en": "Gold fell 1.04% as hawkish Fed rate-hike bets and a firmer dollar weighed",
+  "ar": "تراجع الذهب 1.04% مع رهانات رفع الفائدة من الفيدرالي وقوة الدولار",
+  "vi": "Vàng giảm 1,04% do kỳ vọng Fed tăng lãi suất và đồng USD mạnh lên",
+  "zh": "黃金下跌1.04%，聯準會升息預期升溫、美元走強施壓"
+ },
+ "reasons": [
+  {
+   "en": "Newswire headlines through the day tied the drop to hawkish Fed signals; one report put rate-hike odds near 85%, and gold headed for a second straight weekly fall.",
+   "ar": "ربطت عناوين وكالات الأنباء طوال اليوم التراجع بإشارات متشددة من الفيدرالي؛ وقدّر أحد التقارير احتمالات رفع الفائدة بنحو 85%، ليتجه الذهب إلى ثاني خسارة أسبوعية متتالية.",
+   "vi": "Tin hãng thông tấn trong ngày gắn đà giảm với tín hiệu cứng rắn của Fed; một bài đưa xác suất tăng lãi suất lên khoảng 85%, vàng hướng tới tuần giảm thứ hai liên tiếp.",
+   "zh": "當天通訊社標題將跌勢歸因於聯準會鷹派訊號；有報導指升息機率約85%，黃金邁向連續第二週下跌。"
+  },
+  {
+   "en": "The sharpest hour came early in Asia (09:00 Vietnam time), when gold lost about 25.5 USD while markets weighed central bank decisions.",
+   "ar": "جاءت أقوى ساعة في بداية الجلسة الآسيوية (09:00 بتوقيت فيتنام)، إذ خسر الذهب نحو 25.5 دولار بينما كانت الأسواق تقيّم قرارات البنوك المركزية.",
+   "vi": "Giờ giảm mạnh nhất rơi vào đầu phiên Á (09:00 giờ VN), vàng mất khoảng 25,5 USD khi thị trường cân nhắc các quyết định của ngân hàng trung ương.",
+   "zh": "跌幅最大的一小時出現在亞洲盤早段（越南時間09:00），市場消化各央行決策之際，金價約跌25.5美元。"
+  },
+  {
+   "en": "Later reports said rising Treasury yields and a stronger dollar kept pressure on bullion; price touched 3627.76 before closing at 3657.89.",
+   "ar": "أفادت تقارير لاحقة بأن ارتفاع عوائد سندات الخزانة وقوة الدولار أبقيا الضغط على المعدن؛ ولمس السعر 3627.76 قبل أن يغلق عند 3657.89.",
+   "vi": "Các bài sau đó cho biết lợi suất trái phiếu Mỹ và USD tăng tiếp tục đè giá; vàng chạm 3627,76 trước khi đóng cửa 3657,89.",
+   "zh": "稍後報導指美債殖利率上升與美元走強持續壓抑金價；價格一度觸及3627.76，收在3657.89。"
+  }
+ ],
+ "sources": [
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)"
+ ]
+}
