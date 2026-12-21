@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-21",
+ "open": 3662.58,
+ "close": 3619.09,
+ "high": 3690.31,
+ "low": 3612.22,
+ "change": -43.49,
+ "change_pct": -1.19,
+ "biggest_hour": {
+  "start_vn": "2026-12-21 09:00",
+  "move": -19.57
+ },
+ "candles": 92,
+ "tag": "yields",
+ "headline": {
+  "en": "Gold fell 1.19% as Fed rate-hike bets lifted Treasury yields",
+  "ar": "تراجع الذهب 1.19% مع رهانات رفع الفائدة التي دفعت عوائد السندات للصعود",
+  "vi": "Vàng giảm 1,19% khi kỳ vọng Fed tăng lãi suất đẩy lợi suất trái phiếu lên",
+  "zh": "黃金下跌1.19%，聯準會升息預期推高美債殖利率"
+ },
+ "reasons": [
+  {
+   "en": "Newswire headlines through the day tied the fall to climbing yields and a hawkish Fed rate outlook, with traders waiting for US inflation data later in the week. Gold closed at 3619.09 after a low of 3612.22.",
+   "ar": "ربطت عناوين وكالات الأنباء خلال اليوم التراجع بصعود العوائد وتوقعات الفائدة المتشددة من الفيدرالي، مع ترقب بيانات التضخم الأمريكية لاحقًا هذا الأسبوع. وأغلق الذهب عند 3619.09 بعد قاع عند 3612.22.",
+   "vi": "Tin hãng thông tấn trong ngày gắn đà giảm với lợi suất đi lên và triển vọng lãi suất cứng rắn của Fed, trong lúc thị trường chờ số liệu lạm phát Mỹ công bố ngày 23/12. Vàng đóng cửa 3619,09 sau khi chạm đáy 3612,22.",
+   "zh": "當天通訊社標題將跌勢歸因於殖利率攀升與聯準會偏鷹的利率前景，市場同時等待本週稍後的美國通膨數據。金價觸及3612.22低點後，收在3619.09。"
+  },
+  {
+   "en": "Gold first rose to 3690.31 in early Asia, when headlines cited a softer dollar. The sharpest hour followed at 09:00 Vietnam time, a drop of about 19.6 USD with no major US release scheduled.",
+   "ar": "صعد الذهب أولًا إلى 3690.31 في بداية الجلسة الآسيوية، حين أشارت العناوين إلى ضعف الدولار. ثم جاءت أقوى ساعة عند 09:00 بتوقيت فيتنام بتراجع نحو 19.6 دولار دون صدور بيانات أمريكية كبرى مجدولة.",
+   "vi": "Đầu phiên Á vàng tăng lên 3690,31, khi các tiêu đề nhắc tới USD yếu hơn. Giờ chạy mạnh nhất đến ngay sau đó, lúc 09:00 giờ VN: giảm khoảng 19,6 USD dù không có tin Mỹ lớn nào theo lịch.",
+   "zh": "亞洲盤早段金價先升至3690.31，當時標題提到美元走軟。隨後越南時間09:00出現波動最大的一小時，下跌約19.6美元，當時並無重大美國數據排定公布。"
+  },
+  {
+   "en": "In the US session, reports also pointed to higher crude oil prices and Middle East attacks keeping inflation risks high.",
+   "ar": "وخلال الجلسة الأمريكية، أشارت التقارير أيضًا إلى ارتفاع أسعار النفط الخام وهجمات في الشرق الأوسط تُبقي مخاطر التضخم مرتفعة.",
+   "vi": "Trong phiên Mỹ, các bản tin còn nhắc tới giá dầu thô tăng và các vụ tấn công ở Trung Đông khiến rủi ro lạm phát vẫn cao.",
+   "zh": "美國盤時段，報導亦提到原油價格上漲，以及中東襲擊事件使通膨風險居高不下。"
+  }
+ ],
+ "sources": [
+  "ForexFactory calendar",
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)",
+  "TradingView news (dpa-AFX)"
+ ]
+}
