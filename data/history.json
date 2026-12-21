@@ -3,6 +3,17 @@
  "days": [
   {
    "date": "2026-12-21",
+   "edition": "1930",
+   "session": "newyork",
+   "bias": "SELL",
+   "lean": null,
+   "main_zone": "3648–3654",
+   "result": null,
+   "r": null,
+   "url": "https://nexuscore.trade/en/plan/2026-12-21-newyork/"
+  },
+  {
+   "date": "2026-12-21",
    "edition": "1345",
    "session": "london",
    "bias": "SELL",
