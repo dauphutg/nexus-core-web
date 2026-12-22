@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-23",
+ "edition": "0700",
+ "updated_vn": "2026-12-23 06:22",
+ "symbol": "XAUUSD",
+ "bias": "BUY",
+ "day_type": {
+  "vi": "Thứ Tư, phiên Á: phía mua sau cú quét đáy 3567.9 rồi đóng lại; không mua đuổi, chờ hồi chậm về 3595–3600",
+  "en": "Wednesday, Asia session: buy side after the 3567.9 low was swept and reclaimed; no chasing, waiting for a slow pullback into 3595–3600",
+  "ar": "الأربعاء، جلسة آسيا: جانب الشراء بعد كنس القاع 3567.9 والإغلاق فوقه؛ لا ملاحقة للسعر، بانتظار تراجع بطيء إلى 3595–3600",
+  "zh": "週三亞洲盤：掃過低點 3567.9 後收回，偏多；不追價，等待緩慢回落至 3595–3600"
+ },
+ "headline": {
+  "vi": "Thiên mua: vùng 3595–3600, đích 3618 rồi 3626; huỷ dưới 3594",
+  "en": "Buy bias: zone 3595–3600, targets 3618 then 3626; void below 3594",
+  "ar": "ميل للشراء: المنطقة 3595–3600، الأهداف 3618 ثم 3626؛ تُلغى دون 3594",
+  "zh": "偏多：區域 3595–3600，目標 3618、3626；3594 之下觀點失效"
+ },
+ "context": [
+  {
+   "k": {
+    "vi": "Xu hướng D1",
+    "en": "D1 trend",
+    "ar": "اتجاه D1",
+    "zh": "D1 趨勢"
+   },
+   "v": {
+    "vi": "Phía mua từ 20:15 ngày 22/12: giá chạm vùng cầu H4, quét đáy 3567.9 rồi M15 đóng lại ở 3575.3",
+    "en": "Buy side since 20:15 VN on 22/12: price tested H4 demand, swept the 3567.9 low and M15 closed back at 3575.3",
+    "ar": "جانب الشراء منذ 20:15 بتوقيت فيتنام يوم 22/12: لمس السعر منطقة طلب H4 وكنس القاع 3567.9 ثم أغلقت M15 عائدة عند 3575.3",
+    "zh": "自越南時間 12/22 20:15 起偏多：價格觸及 H4 需求區，掃過低點 3567.9 後 M15 收回至 3575.3"
+   }
+  },
+  {
+   "k": {
+    "vi": "Cấu trúc H4",
+    "en": "H4 structure",
+    "ar": "هيكل H4",
+    "zh": "H4 結構"
+   },
+   "v": {
+    "vi": "Vùng cầu H4 3552.1–3572.7 vừa đỡ giá; phía trên còn cản 3635.9. Đường trung bình ngắn H4 nằm trên giá, ngay dưới 3620–3628",
+    "en": "The 3552.1–3572.7 H4 demand area has just held; resistance remains above at 3635.9. The short H4 average sits above price, just under 3620–3628",
+    "ar": "صمدت منطقة طلب H4 عند 3552.1–3572.7 للتو؛ وتبقى مقاومة في الأعلى عند 3635.9. المتوسط القصير على H4 فوق السعر، أسفل 3620–3628 مباشرة",
+    "zh": "H4 需求區 3552.1–3572.7 剛守住；上方仍有阻力 3635.9。H4 短期均線位於價格上方，緊鄰 3620–3628 之下"
+   }
+  },
+  {
+   "k": {
+    "vi": "Cấu trúc H1",
+    "en": "H1 structure",
+    "ar": "هيكل H1",
+    "zh": "H1 結構"
+   },
+   "v": {
+    "vi": "Mức cấu trúc chung của H1 và M15 là 3627.9, giá còn ở dưới. M15 đóng trên 3628.9 và nến kế không về thì cấu trúc M15 tăng lại",
+    "en": "3627.9 is the shared H1 and M15 structure level and price is still below it. An M15 close above 3628.9 not reversed turns M15 structure back up",
+    "ar": "المستوى الهيكلي المشترك بين H1 وM15 هو 3627.9 والسعر ما زال دونه. إغلاق M15 فوق 3628.9 دون عودة يعيد هيكل M15 إلى الصعود",
+    "zh": "H1 與 M15 的共同結構價位為 3627.9，價格仍在其下。M15 收在 3628.9 之上且未收回，則 M15 結構重新向上"
+   }
+  },
+  {
+   "k": {
+    "vi": "Động lượng H1",
+    "en": "H1 momentum",
+    "ar": "زخم H1",
+    "zh": "H1 動能"
+   },
+   "v": {
+    "vi": "Giá đã lên trên đường trung bình ngắn H1; đường này nằm trong vùng 3595–3600 và làm hỗ trợ khi giá hồi",
+    "en": "Price is back above the short H1 average, which sits inside 3595–3600 and supports a pullback",
+    "ar": "عاد السعر فوق المتوسط القصير على H1، وهو يقع داخل 3595–3600 ويدعم أي تراجع",
+    "zh": "價格已回到 H1 短期均線之上；該均線位於 3595–3600 內，為回落提供支撐"
+   }
+  },
+  {
+   "k": {
+    "vi": "Mức trong ngày",
+    "en": "Intraday level",
+    "ar": "مستويات اليوم",
+    "zh": "日內價位"
+   },
+   "v": {
+    "vi": "Trên: 3620–3628 (giá mở cửa ngày 22/12 3621.8, đỉnh phiên Mỹ 3621.9), rồi 3635.9. Dưới: 3595–3600, 3565–3573 (đáy ngày 22/12 3567.9), rồi 3552",
+    "en": "Above: 3620–3628 (22/12 daily open 3621.8, New York high 3621.9), then 3635.9. Below: 3595–3600, 3565–3573 (22/12 low 3567.9), then 3552",
+    "ar": "في الأعلى: 3620–3628 (افتتاح يوم 22/12 عند 3621.8 وقمة نيويورك 3621.9)، ثم 3635.9. في الأسفل: 3595–3600، و3565–3573 (قاع 22/12 عند 3567.9)، ثم 3552",
+    "zh": "上方：3620–3628（12/22 日開盤價 3621.8、紐約盤高點 3621.9），其次 3635.9。下方：3595–3600、3565–3573（12/22 日低 3567.9），其次 3552"
+   }
+  }
+ ],
+ "main_zone": {
+  "side": "BUY",
+  "lo": 3595,
+  "hi": 3600,
+  "grade": "A"
+ },
+ "invalidation": {
+  "vi": "Vùng 3595–3600 huỷ khi M15 đóng dưới 3594 và nến kế không về. M15 đóng dưới 3566.9 (đáy 3567.9 − 1 giá) và nến kế không về → hết đảo, phía về bán; bỏ mua ở 3595–3600 và 3565–3573, chờ bán khi giá test lại 3567–3572. M15 đóng trên 3628.9 (mức cấu trúc M15 3627.9 + 1 giá) và nến kế không về → phía mua tiếp diễn; bỏ bán ở 3620–3628, không mua đuổi, chờ mua hồi 3608–3613.",
+  "en": "The 3595–3600 zone is void on an M15 close below 3594 not reversed by the next candle. An M15 close below 3566.9 (3567.9 low − 1) not reversed → the reversal is over and the bias returns to the sell side; drop the buys at 3595–3600 and 3565–3573 and wait for a sell on a retest of 3567–3572. An M15 close above 3628.9 (M15 structure level 3627.9 + 1) not reversed → the buy side continues; drop the sell at 3620–3628, no chasing, wait for a pullback buy at 3608–3613.",
+  "ar": "تُلغى المنطقة 3595–3600 بإغلاق M15 دون 3594 لا تعكسه الشمعة التالية. إغلاق M15 دون 3566.9 (القاع 3567.9 − 1) دون عودة ← ينتهي الانعكاس ويعود الاتجاه إلى جانب البيع؛ يُلغى الشراء عند 3595–3600 و3565–3573 ويُنتظر البيع عند إعادة اختبار 3567–3572. إغلاق M15 فوق 3628.9 (مستوى هيكل M15 عند 3627.9 + 1) دون عودة ← يستمر جانب الشراء؛ يُلغى البيع عند 3620–3628، دون ملاحقة، وانتظار الشراء عند التراجع إلى 3608–3613.",
+  "zh": "M15 收在 3594 之下且下一根未收回，區域 3595–3600 觀點失效。M15 收在 3566.9（低點 3567.9 − 1）之下且未收回 → 反轉結束，轉回偏空；取消 3595–3600 與 3565–3573 偏多，等待回測 3567–3572 偏空。M15 收在 3628.9（M15 結構價位 3627.9 + 1）之上且未收回 → 偏多延續；取消 3620–3628 偏空，不追多，等待回落至 3608–3613 偏多。"
+ },
+ "void": 3594,
+ "targets": [
+  {
+   "label": "T1",
+   "lo": 3618,
+   "hi": 3618
+  },
+  {
+   "label": "T2",
+   "lo": 3626,
+   "hi": 3626
+  },
+  {
+   "label": "T3",
+   "lo": 3590,
+   "hi": 3590
+  },
+  {
+   "label": "T4",
+   "lo": 3600,
+   "hi": 3600
+  }
+ ],
+ "watch": [
+  {
+   "lo": 3620,
+   "hi": 3628,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: cản gồm giá mở cửa ngày 22/12 3621.8, đỉnh phiên Mỹ 3621.9 và mức cấu trúc H1/M15 3627.9; chưa được phép bán. PHÁ (M15 đóng trên 3628.9 và nến kế không về) → bỏ bán ở đây, phía mua tiếp diễn.",
+    "en": "Watch level, not a trade zone, not graded: resistance from the 22/12 daily open at 3621.8, the New York high at 3621.9 and the H1/M15 structure level at 3627.9; selling not yet cleared. BREAKS (M15 close above 3628.9 not reversed) → no sell here, the buy side continues.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: مقاومة من افتتاح يوم 22/12 عند 3621.8 وقمة نيويورك 3621.9 ومستوى هيكل H1/M15 عند 3627.9؛ البيع غير مسموح بعد. إذا كُسر (إغلاق M15 فوق 3628.9 دون عودة) ← لا بيع هنا ويستمر جانب الشراء.",
+    "zh": "觀察價位，並非交易區域，不納入評分：12/22 日開盤價 3621.8、紐約盤高點 3621.9 與 H1/M15 結構價位 3627.9 構成阻力；尚未獲准偏空。突破（M15 收在 3628.9 之上且未收回）→ 取消此處偏空，偏多延續。"
+   }
+  },
+  {
+   "lo": 3608,
+   "hi": 3613,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: vùng cung M15 3608.8–3612.7 sẽ đổi vai thành hỗ trợ. Chỉ xét mua hồi ở đây sau khi M15 đóng trên 3628.9 và nến kế không về; chưa được phép.",
+    "en": "Watch level, not a trade zone, not graded: the 3608.8–3612.7 M15 supply area, which would flip to support. A pullback buy here is considered only after an M15 close above 3628.9 that is not reversed; not yet cleared.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: منطقة عرض M15 عند 3608.8–3612.7 التي ستتحول إلى دعم. لا يُنظر في الشراء عند التراجع هنا إلا بعد إغلاق M15 فوق 3628.9 دون عودة؛ غير مسموح بعد.",
+    "zh": "觀察價位，並非交易區域，不納入評分：M15 供給區 3608.8–3612.7，屆時角色互換為支撐。僅在 M15 收在 3628.9 之上且未收回後，才考慮回落至此偏多；尚未獲准。"
+   }
+  },
+  {
+   "lo": 3567,
+   "hi": 3572,
+   "text": {
+    "vi": "Mức theo dõi, không phải vùng vào lệnh, không được chấm: đáy ngày 22/12 3567.9. PHÁ (M15 đóng dưới 3566.9 và nến kế không về) → đổi vai thành kháng cự, là chỗ giá test lại; chưa được phép bán.",
+    "en": "Watch level, not a trade zone, not graded: the 22/12 day low at 3567.9. BREAKS (M15 close below 3566.9 not reversed) → flips to resistance, the retest spot; selling not yet cleared.",
+    "ar": "مستوى للمراقبة، وليس منطقة دخول، ولا يدخل في التقييم: قاع يوم 22/12 عند 3567.9. إذا كُسر (إغلاق M15 دون 3566.9 دون عودة) ← يتحول إلى مقاومة، وهو موضع إعادة الاختبار؛ البيع غير مسموح بعد.",
+    "zh": "觀察價位，並非交易區域，不納入評分：12/22 日低 3567.9。跌破（M15 收在 3566.9 之下且未收回）→ 角色互換為阻力，為回測位置；尚未獲准偏空。"
+   }
+  }
+ ],
+ "zones": [
+  {
+   "side": "BUY",
+   "lo": 3595,
+   "hi": 3600,
+   "grade": "A",
+   "status": {
+    "vi": "Vùng chính – chỗ hồi gần nhất: đỉnh hồi 3597.9–3600.7 vừa bị vượt nay đổi vai thành hỗ trợ, khoảng trống giá M15 3593.2–3595.6 và phần trên khoảng trống giá H1 3586.9–3600.4, có đường trung bình H1 và M15 đi kèm; hiệu lực phiên Á; huỷ khi M15 đóng dưới 3594 và nến kế không về; mục tiêu 3618 rồi 3626.",
+    "en": "Main zone – the nearest pullback area: the 3597.9–3600.7 rebound highs just broken and now acting as support, the 3593.2–3595.6 M15 price gap and the upper part of the 3586.9–3600.4 H1 price gap, backed by H1 and M15 moving averages; valid for the Asia session; void on an M15 close below 3594 not reversed by the next candle; targets 3618 then 3626.",
+    "ar": "المنطقة الرئيسية – أقرب موضع تراجع: قمم الارتداد 3597.9–3600.7 التي اختُرقت للتو وتحولت إلى دعم، وفجوة M15 السعرية 3593.2–3595.6، والجزء العلوي من فجوة H1 السعرية 3586.9–3600.4، مع متوسطات متحركة على H1 وM15؛ صالحة لجلسة آسيا؛ تُلغى بإغلاق M15 دون 3594 لا تعكسه الشمعة التالية؛ الأهداف 3618 ثم 3626.",
+    "zh": "主要區域——最近的回落位置：剛被突破的反彈高點 3597.9–3600.7 轉為支撐、M15 價格缺口 3593.2–3595.6 與 H1 價格缺口 3586.9–3600.4 的上半部，並有 H1 與 M15 均線配合；亞洲盤有效；M15 收在 3594 之下且下一根未收回則失效；目標 3618、3626。"
+   },
+   "void": 3594,
+   "t1": 3618
+  },
+  {
+   "side": "BUY",
+   "lo": 3565,
+   "hi": 3573,
+   "grade": "B",
+   "status": {
+    "vi": "Vùng phụ – đáy ngày 22/12 3567.9, giá mở cửa ngày 27/11 3566.2 và phần trên vùng cầu H4 3552.1–3572.7; hiệu lực phiên Á; huỷ khi M15 đóng dưới 3566.9 và nến kế không về; mục tiêu 3590 rồi 3600.",
+    "en": "Secondary zone – the 22/12 day low at 3567.9, the 27/11 daily open at 3566.2 and the upper part of the 3552.1–3572.7 H4 demand area; valid for the Asia session; void on an M15 close below 3566.9 not reversed by the next candle; targets 3590 then 3600.",
+    "ar": "منطقة ثانوية – قاع يوم 22/12 عند 3567.9، وافتتاح يوم 27/11 عند 3566.2، والجزء العلوي من منطقة طلب H4 عند 3552.1–3572.7؛ صالحة لجلسة آسيا؛ تُلغى بإغلاق M15 دون 3566.9 لا تعكسه الشمعة التالية؛ الأهداف 3590 ثم 3600.",
+    "zh": "次要區域——12/22 日低 3567.9、11/27 日開盤價 3566.2 與 H4 需求區 3552.1–3572.7 的上半部；亞洲盤有效；M15 收在 3566.9 之下且下一根未收回則失效；目標 3590、3600。"
+   },
+   "void": 3560,
+   "t1": 3590
+  }
+ ],
+ "scenarios": [
+  {
+   "side": "BUY",
+   "prob": null,
+   "path": [
+    3600,
+    3618,
+    3626
+   ],
+   "route": [
+    3600,
+    3618,
+    3626
+   ],
+   "branch": {
+    "at": 0,
+    "to": [
+     3573,
+     3590
+    ]
+   },
+   "text": {
+    "vi": "Chính: phía mua sau khi giá quét 3567.9 rồi đóng lại → không mua đuổi ở giá hiện tại; giá hồi chậm về 3595–3600 thì mua ở đó → đích 3618 rồi 3626; hồi sâu hơn thì mua ở 3565–3573 → đích 3590.",
+    "en": "Main: buy side after price swept 3567.9 and closed back above → no chasing at current price; on a slow pullback into 3595–3600, buy there → targets 3618 then 3626; on a deeper pullback, buy at 3565–3573 → target 3590.",
+    "ar": "الرئيسي: جانب الشراء بعد كنس 3567.9 والإغلاق فوقه ← لا ملاحقة عند السعر الحالي؛ عند تراجع بطيء إلى 3595–3600 يكون الشراء هناك ← الأهداف 3618 ثم 3626؛ وإذا كان التراجع أعمق فالشراء عند 3565–3573 ← الهدف 3590.",
+    "zh": "主要：掃過 3567.9 後收回，偏多 → 不在現價追多；緩慢回落至 3595–3600 則於該處偏多 → 目標 3618、3626；若回落更深，則於 3565–3573 偏多 → 目標 3590。"
+   }
+  },
+  {
+   "side": "BUY",
+   "prob": null,
+   "path": [
+    3628.9,
+    3613,
+    3627
+   ],
+   "route": [
+    3628.9,
+    3613,
+    3627
+   ],
+   "text": {
+    "vi": "Phụ: M15 đóng trên 3628.9 và nến kế không về (cấu trúc M15 tăng lại) → phía mua tiếp diễn, bỏ bán ở 3620–3628, không mua đuổi vì cản 3635.9 sát trên → chờ mua hồi 3608–3613 → đích 3627.",
+    "en": "Alternate: an M15 close above 3628.9 not reversed by the next candle (M15 structure turns back up) → the buy side continues, drop the sell at 3620–3628, no chasing as resistance at 3635.9 is just above → wait for a pullback buy at 3608–3613 → target 3627.",
+    "ar": "البديل: إغلاق M15 فوق 3628.9 لا تعكسه الشمعة التالية (عودة هيكل M15 للصعود) ← يستمر جانب الشراء، ويُلغى البيع عند 3620–3628، دون ملاحقة لأن المقاومة 3635.9 قريبة في الأعلى ← انتظار الشراء عند التراجع إلى 3608–3613 ← الهدف 3627.",
+    "zh": "次要：M15 收在 3628.9 之上且下一根未收回（M15 結構重新向上）→ 偏多延續，取消 3620–3628 偏空；上方緊鄰阻力 3635.9，不追多 → 等待回落至 3608–3613 偏多 → 目標 3627。"
+   }
+  },
+  {
+   "side": "SELL",
+   "prob": null,
+   "path": [
+    3566.9,
+    3569.5,
+    3552
+   ],
+   "route": [
+    3566.9,
+    3569.5,
+    3552
+   ],
+   "text": {
+    "vi": "Phụ: M15 đóng dưới 3566.9 và nến kế không về (hết đảo, phía về bán) → bỏ mua ở 3595–3600 và 3565–3573 → chờ bán khi giá test lại 3567–3572 → đích 3552.",
+    "en": "Alternate: an M15 close below 3566.9 not reversed by the next candle (the reversal is over, bias back to the sell side) → drop the buys at 3595–3600 and 3565–3573 → wait for a sell on a retest of 3567–3572 → target 3552.",
+    "ar": "البديل: إغلاق M15 دون 3566.9 لا تعكسه الشمعة التالية (انتهاء الانعكاس وعودة الاتجاه إلى جانب البيع) ← يُلغى الشراء عند 3595–3600 و3565–3573 ← انتظار البيع عند إعادة اختبار 3567–3572 ← الهدف 3552.",
+    "zh": "次要：M15 收在 3566.9 之下且下一根未收回（反轉結束，轉回偏空）→ 取消 3595–3600 與 3565–3573 偏多 → 等待回測 3567–3572 偏空 → 目標 3552。"
+   }
+  }
+ ],
+ "range": {
+  "lo": 3552,
+  "hi": 3636
+ },
+ "news": [
+  {
+   "time": "23/12 20:30",
+   "impact": "high",
+   "text": {
+    "vi": "Chỉ số giá PCE lõi m/m (USD)",
+    "en": "Core PCE Price Index m/m (USD)",
+    "ar": "مؤشر أسعار PCE الأساسي m/m (USD)",
+    "zh": "核心 PCE 物價指數月率（USD）"
+   }
+  },
+  {
+   "time": "23/12 20:30",
+   "impact": "high",
+   "text": {
+    "vi": "GDP quý, bản cuối (USD)",
+    "en": "Final GDP q/q (USD)",
+    "ar": "الناتج المحلي الإجمالي ربع السنوي – القراءة النهائية (USD)",
+    "zh": "GDP 季率終值（USD）"
+   }
+  },
+  {
+   "time": "23/12 20:30",
+   "impact": "medium",
+   "text": {
+    "vi": "Chỉ số giá GDP, bản cuối (USD)",
+    "en": "Final GDP Price Index q/q (USD)",
+    "ar": "مؤشر أسعار الناتج المحلي – القراءة النهائية (USD)",
+    "zh": "GDP 物價指數終值（USD）"
+   }
+  },
+  {
+   "time": "25/12",
+   "impact": "holiday",
+   "text": {
+    "vi": "Nghỉ lễ Giáng sinh (USD) – thanh khoản thấp",
+    "en": "Christmas holiday (USD) – thin liquidity",
+    "ar": "عطلة عيد الميلاد (USD) – سيولة ضعيفة",
+    "zh": "聖誕節假期（USD）——流動性偏低"
+   }
+  }
+ ],
+ "next_update": {
+  "vi": "Cập nhật 13:45 VN, Thứ Tư 23/12 (phiên London)",
+  "en": "Update at 13:45 VN, Wednesday 23/12 (London session)",
+  "ar": "تحديث الساعة 13:45 بتوقيت فيتنام، الأربعاء 23/12 (جلسة لندن)",
+  "zh": "越南時間 12/23 週三 13:45 更新（倫敦盤）"
+ },
+ "chart": {
+  "vi": "data/charts/2026-12-23-0700-vi.png",
+  "en": "data/charts/2026-12-23-0700-en.png"
+ },
+ "alert": {
+  "vi": "Tin đỏ Mỹ phiên New York hôm nay: PCE lõi và GDP bản cuối (USD) – giá có thể giật mạnh quanh giờ tin.",
+  "en": "High-impact US data in today's New York session: Core PCE and Final GDP (USD) – expect sharp moves around the release.",
+  "ar": "بيانات أمريكية عالية التأثير في جلسة نيويورك اليوم: مؤشر PCE الأساسي والقراءة النهائية للناتج المحلي (USD) – توقّع تحركات حادة وقت صدورها.",
+  "zh": "今日紐約盤有美國重磅數據：核心 PCE 與 GDP 終值（USD）——公布前後價格可能劇烈波動。"
+ }
+}
