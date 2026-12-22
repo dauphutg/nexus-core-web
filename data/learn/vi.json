@@ -531,5 +531,96 @@
    "how-retail-sales-affects-gold",
    "gold-price-prediction-tomorrow"
   ]
+ },
+ {
+  "slug": "gold-trading-plan-new-york-session",
+  "example": "session",
+  "publish": "2026-12-22",
+  "order": 0,
+  "q": "Phiên New York giao dịch vàng mấy giờ Việt Nam, và lập plan thế nào?",
+  "title": "Phiên Mỹ giao dịch vàng 2026: mấy giờ, lập plan ra sao",
+  "desc": "Phiên Mỹ của vàng sôi động từ 20:30 giờ Việt Nam mùa đông, 19:30 mùa hè. Bảng giờ cần nhớ, việc nên xem trước phiên và cách viết plan từng bước.",
+  "answer": "Phiên New York (phiên Mỹ) của vàng thường sôi động từ 20:30 giờ Việt Nam vào mùa đông và 19:30 vào mùa hè, khi các số liệu lớn của Mỹ được công bố. Khoảng ba tiếng sau đó trùng với cuối phiên London, thường là lúc giá vàng biến động mạnh nhất trong ngày. Một plan cho phiên này nên bắt đầu từ những gì phiên Á và London đã làm, ghi rõ giờ tin, rồi chọn một vùng giá phía trên và một vùng phía dưới, mỗi vùng kèm một mức huỷ.",
+  "sections": [
+   {
+    "h": "Phiên New York giao dịch vàng bắt đầu lúc mấy giờ Việt Nam?",
+    "p": [
+     "Vào mùa đông, phần lớn số liệu quan trọng của Mỹ ra lúc 20:30 giờ Việt Nam, còn sàn chứng khoán New York mở cửa lúc 21:30. Vàng giao ngay vẫn chạy xuyên đêm và chỉ nghỉ khoảng một tiếng, từ 5:00 đến 6:00 sáng hôm sau ở phần lớn sàn.",
+     "Khi Mỹ dùng giờ mùa hè, các mốc này đều sớm hơn một tiếng vì Việt Nam không đổi giờ. Năm 2027, Mỹ đổi giờ ngày 14/3 còn Anh đến 28/3 mới đổi, nên trong hai tuần đó tin Mỹ đã ra lúc 19:30 trong khi London vẫn mở cửa lúc 15:00 giờ Việt Nam."
+    ]
+   },
+   {
+    "h": "Khung giờ nào trong phiên Mỹ vàng chạy mạnh nhất?",
+    "p": [
+     "Thường là từ 20:30 đến khoảng 23:30 giờ Việt Nam, khi London và New York cùng giao dịch. Các mốc dưới đây tính theo mùa đông, mùa hè thì trừ đi một tiếng:"
+    ],
+    "ul": [
+     "20:30: lạm phát CPI, việc làm NFP, doanh số bán lẻ, GDP, PCE; đây là nhóm tin dễ làm vàng giật nhất.",
+     "21:30: chứng khoán Mỹ mở cửa, tâm lý thị trường và hướng đi của USD có thể đổi.",
+     "22:00: các số liệu như ISM và niềm tin tiêu dùng, trùng giờ phiên đấu giá vàng buổi chiều của LBMA ở London.",
+     "Khoảng 23:00 đến 23:30: London nghỉ dần, giá hay chậm lại hoặc quay đầu.",
+     "1:30 sáng: hợp đồng vàng tương lai COMEX chốt giá thanh toán trong ngày.",
+     "2:00 sáng: quyết định lãi suất vào ngày Fed họp, họp báo bắt đầu lúc 2:30."
+    ]
+   },
+   {
+    "h": "Giá vàng thường chạy thế nào trong phiên New York?",
+    "p": [
+     "Có ba kiểu hay gặp. Kiểu thứ nhất là đi tiếp: London đã chọn hướng, tin Mỹ ủng hộ hướng đó và giá kéo dài thêm. Kiểu thứ hai là đảo chiều: vàng đã đi gần hết biên độ thường ngày trước 20:30, tin ra ngược hướng và giá quay lại.",
+     "Kiểu thứ ba là giật hai đầu: số liệu lẫn lộn khiến giá vọt lên rồi rơi xuống trong vài phút, sau đó mới rõ hướng. Không ai biết trước tối nay sẽ là kiểu nào, vì vậy plan cần cả kịch bản chính lẫn kịch bản thay thế."
+    ]
+   },
+   {
+    "h": "Trước phiên Mỹ cần xem những gì?",
+    "ul": [
+     "Giá cao nhất và thấp nhất của phiên London, và London đi một mạch hay đã quay về chỗ xuất phát.",
+     "Quãng đường vàng đã đi trong ngày so với biên độ thường thấy; đi càng nhiều thì phần còn lại thường càng hẹp.",
+     "Lịch tin Mỹ: giờ ra, số dự báo, số kỳ trước và lịch phát biểu của quan chức Fed.",
+     "Hướng của USD và lợi suất trái phiếu Mỹ trước giờ tin.",
+     "Các vùng giá trong plan buổi sáng: vùng nào còn hiệu lực, vùng nào đã bị phá."
+    ]
+   },
+   {
+    "h": "Cách lập plan giao dịch vàng phiên New York từng bước?",
+    "ol": [
+     "Trước 20:00 giờ Việt Nam, viết một câu về hướng nghiêng của bạn và lý do, đừng đợi tin ra rồi mới viết.",
+     "Chọn một vùng phía trên và một vùng phía dưới giá hiện tại, mỗi vùng kèm một mức huỷ rõ ràng.",
+     "Ghi giờ tin và tránh vào lệnh đúng phút công bố, vì spread giãn và lệnh dễ bị trượt giá.",
+     "Tính khối lượng từ khoảng cách tới mức huỷ, sao cho nếu sai thì chỉ mất một phần nhỏ tài khoản.",
+     "Đặt sẵn giờ dừng, ví dụ 23:30. Càng về khuya thanh khoản thường càng mỏng, mà thức canh giá rồi sáng hôm sau đi làm thì khó giữ được tỉnh táo."
+    ]
+   },
+   {
+    "h": "Xem plan vàng phiên Mỹ miễn phí ở đâu, lúc mấy giờ?",
+    "p": [
+     "NEXUS CORE đăng plan phiên New York vào khoảng 19:30 giờ Việt Nam các ngày giao dịch mùa đông, tức trước giờ tin Mỹ chừng một tiếng; mùa hè là khoảng 18:30. Bạn có thể xem plan vàng miễn phí mỗi ngày trên web, có tin trong ngày, vùng giá hai chiều, các kịch bản, và kết quả cũ cả thắng lẫn thua.",
+     "Giao dịch vàng có đòn bẩy rủi ro cao, nhất là quanh giờ tin. Chỉ nên dùng số tiền bạn chịu được nếu mất."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Phiên Mỹ mở cửa lúc mấy giờ Việt Nam?",
+    "a": "Với vàng, giờ đáng chú ý nhất là 20:30 mùa đông và 19:30 mùa hè, khi tin Mỹ ra. Sàn chứng khoán New York mở sau đó một tiếng: 21:30 mùa đông và 20:30 mùa hè."
+   },
+   {
+    "q": "Phiên Mỹ hay phiên London vàng chạy mạnh hơn?",
+    "a": "Ngày có tin lớn của Mỹ thì thường là phiên Mỹ, nhất là lúc còn trùng giờ với London. Ngày ít tin, phiên London có khi lại sôi động hơn."
+   },
+   {
+    "q": "Phiên New York tuần Giáng sinh 2026 có gì khác?",
+    "a": "Tối thứ Tư 23/12, lúc 20:30 giờ Việt Nam, lịch tin có GDP quý 3 và PCE lõi của Mỹ. Thứ Năm 24/12 chứng khoán Mỹ đóng cửa sớm, lúc 1:00 sáng 25/12 giờ Việt Nam, và nghỉ cả ngày 25/12. Thanh khoản thường mỏng, nên xem lại giờ giao dịch vàng của sàn bạn dùng."
+   },
+   {
+    "q": "Giá vàng phiên Mỹ có ảnh hưởng giá vàng SJC sáng hôm sau không?",
+    "a": "Có thể có. Giá thế giới biến động trong đêm thường được các tiệm vàng tính vào bảng giá sáng hôm sau, nhưng mức thay đổi còn tuỳ tỷ giá USD/VND và chênh lệch giữa giá trong nước với giá thế giới."
+   }
+  ],
+  "related": [
+   "how-gdp-affects-gold",
+   "how-retail-sales-affects-gold",
+   "how-fomc-affects-gold",
+   "gold-price-prediction-tomorrow"
+  ]
  }
 ]
