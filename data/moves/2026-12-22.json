@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-22",
+ "open": 3621.84,
+ "close": 3599.78,
+ "high": 3630.0,
+ "low": 3567.93,
+ "change": -22.06,
+ "change_pct": -0.61,
+ "biggest_hour": {
+  "start_vn": "2026-12-22 21:00",
+  "move": 21.0
+ },
+ "candles": 92,
+ "tag": "yields",
+ "headline": {
+  "en": "Gold fell 0.61% as an oil-driven inflation scare lifted yields",
+  "ar": "تراجع الذهب 0.61% مع مخاوف تضخم يقودها النفط رفعت العوائد",
+  "vi": "Vàng giảm 0,61% khi giá dầu gây lo lạm phát, đẩy lợi suất lên",
+  "zh": "黃金下跌0.61%，油價引發通膨憂慮推高殖利率"
+ },
+ "reasons": [
+  {
+   "en": "Reuters headlines through the US session tied the fall to oil-driven inflation fears lifting yields, with gold at its lowest in more than three weeks. The low was 3567.93 and the close 3599.78.",
+   "ar": "ربطت عناوين رويترز خلال الجلسة الأمريكية التراجع بمخاوف التضخم الناتجة عن النفط والتي رفعت العوائد، مع وصول الذهب إلى أدنى مستوى في أكثر من ثلاثة أسابيع. وبلغ القاع 3567.93 والإغلاق 3599.78.",
+   "vi": "Các tiêu đề Reuters trong phiên Mỹ gắn đà giảm với nỗi lo lạm phát do giá dầu, khiến lợi suất đi lên, và vàng xuống thấp nhất hơn ba tuần. Đáy ngày là 3567,93, đóng cửa 3599,78.",
+   "zh": "路透社在美國盤的標題將跌勢歸因於油價帶動的通膨憂慮推高殖利率，金價並創下逾三週新低。當日低點為3567.93，收在3599.78。"
+  },
+  {
+   "en": "Bets on a Fed rate hike weighed on gold from the Asian session, and a firmer dollar was cited later in the day, ahead of US inflation data due on 23 December.",
+   "ar": "ضغطت رهانات رفع الفائدة من الفيدرالي على الذهب منذ الجلسة الآسيوية، ثم أشارت العناوين لاحقًا إلى قوة الدولار، قبل بيانات التضخم الأمريكية المقررة في 23 ديسمبر.",
+   "vi": "Kỳ vọng Fed tăng lãi suất gây sức ép lên vàng từ phiên Á, sau đó các tiêu đề nhắc thêm USD mạnh lên, trước số liệu lạm phát Mỹ công bố ngày 23/12.",
+   "zh": "聯準會升息預期自亞洲盤起便壓抑金價，其後標題亦提到美元走強，市場正等待12月23日公布的美國通膨數據。"
+  },
+  {
+   "en": "The sharpest hour went the other way: a rebound of about 21 USD from 21:00 Vietnam time, before the 22:00 US consumer confidence release. No headline we read explained that bounce.",
+   "ar": "جاءت أقوى ساعة في الاتجاه المعاكس: ارتداد بنحو 21 دولارًا بدءًا من 21:00 بتوقيت فيتنام، قبل صدور ثقة المستهلك الأمريكي عند 22:00. ولم نجد في العناوين التي قرأناها تفسيرًا لهذا الارتداد.",
+   "vi": "Giờ chạy mạnh nhất lại đi ngược chiều: từ 21:00 giờ VN giá bật lên khoảng 21 USD, trước khi Mỹ công bố niềm tin tiêu dùng lúc 22:00. Không tiêu đề nào chúng tôi đọc giải thích nhịp bật này.",
+   "zh": "波動最大的一小時方向相反：越南時間21:00起反彈約21美元，早於22:00公布的美國消費者信心指數。我們讀到的標題均未解釋這波反彈。"
+  }
+ ],
+ "sources": [
+  "ForexFactory calendar",
+  "TradingView news (Reuters)",
+  "TradingView news (dpa-AFX)"
+ ]
+}
