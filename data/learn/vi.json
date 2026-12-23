@@ -622,5 +622,96 @@
    "how-fomc-affects-gold",
    "gold-price-prediction-tomorrow"
   ]
+ },
+ {
+  "slug": "asian-session-gold",
+  "example": "session",
+  "publish": "2026-12-23",
+  "order": 0,
+  "q": "Phiên Á giao dịch vàng mấy giờ Việt Nam, và nên làm gì trong phiên này?",
+  "title": "Phiên Á giao dịch vàng 2026: mấy giờ, giá chạy ra sao",
+  "desc": "Phiên Á của vàng kéo dài khoảng 6:00 đến 15:00 giờ Việt Nam mùa đông. Giờ Tokyo, Thượng Hải, tin cần để ý và cách dùng biên độ phiên Á trước London.",
+  "answer": "Phiên Á của vàng kéo dài khoảng từ 6:00 đến 15:00 giờ Việt Nam vào mùa đông, và từ 5:00 đến 14:00 vào mùa hè. Đây thường là phiên êm nhất trong ngày, giá đi trong biên độ hẹp hơn phiên London và phiên Mỹ. Với người Việt, phiên này trùng giờ làm việc, và giá trị lớn nhất của nó là để lại mức cao nhất, thấp nhất làm mốc theo dõi khi London mở cửa.",
+  "sections": [
+   {
+    "h": "Phiên Á giao dịch vàng bắt đầu lúc mấy giờ Việt Nam?",
+    "p": [
+     "Vàng giao dịch trở lại lúc 6:00 sáng giờ Việt Nam vào mùa đông và 5:00 sáng vào mùa hè, sau khoảng một tiếng nghỉ giữa hai ngày. Phiên Á coi như kết thúc khi London mở cửa, lúc 15:00 mùa đông hoặc 14:00 mùa hè.",
+     "Thị trường không đông lên cùng một lúc mà theo từng nơi mở cửa. Nhật Bản và Trung Quốc không đổi giờ theo mùa, nên các mốc sau cố định quanh năm theo giờ Việt Nam:"
+    ],
+    "ul": [
+     "7:00: sàn chứng khoán Tokyo mở cửa.",
+     "8:00 đến 14:30: phiên ngày của Sàn vàng Thượng Hải (SGE).",
+     "9:15 và 13:15: hai lần đấu giá trong ngày để chốt giá vàng chuẩn Thượng Hải, tính bằng nhân dân tệ mỗi gram."
+    ]
+   },
+   {
+    "h": "Vì sao vàng phiên Á thường chạy chậm?",
+    "p": [
+     "Vì London và New York, hai trung tâm giao dịch vàng lớn nhất, đều đóng cửa trong phần lớn khung giờ này, còn tin lớn của Mỹ phải đến 20:30 giờ Việt Nam mùa đông mới ra. Ít người mua bán và ít tin thì biên độ thường hẹp.",
+     "Nhưng êm không phải là luật. Tin chiến sự lúc nửa đêm hoặc một cú chạy mạnh cuối phiên Mỹ có thể kéo sang sáng hôm sau. Khi đó thanh khoản mỏng lại khiến giá đi nhanh hơn và spread giãn rộng hơn bình thường."
+    ]
+   },
+   {
+    "h": "Tin gì làm giá vàng biến động trong phiên Á?",
+    "p": [
+     "Đáng để ý nhất là số liệu Trung Quốc lúc 8:00 đến 8:30 sáng và các ngày họp của Ngân hàng Trung ương Nhật Bản (BoJ). Ngoài ra còn vài yếu tố không có giờ cố định:"
+    ],
+    "ul": [
+     "Trung Quốc: chỉ số PMI chính thức thường ra lúc 8:30 giờ Việt Nam vào cuối tháng; lãi suất cho vay cơ bản LPR công bố lúc 8:00, thường vào ngày 20 hằng tháng.",
+     "Nhật Bản: BoJ thường công bố quyết định vào khoảng giữa trưa giờ Tokyo, tức khoảng 10:00 giờ Việt Nam. Cuộc họp kế tiếp là 21 và 22/1/2027. Đồng yên chạy mạnh thì USD và vàng dễ chạy theo.",
+     "Dư âm phiên Mỹ: giá đóng cửa đêm qua mạnh hay yếu thường ảnh hưởng tới vài giờ đầu buổi sáng.",
+     "Tin cuối tuần: vàng phản ứng ngay khi mở cửa sáng thứ Hai, có khi để lại một khoảng trống giá."
+    ]
+   },
+   {
+    "h": "Dùng biên độ phiên Á thế nào trước khi London mở cửa?",
+    "p": [
+     "Ghi lại giá cao nhất và thấp nhất từ 6:00 đến 15:00 giờ Việt Nam (mùa đông), đó là hai mốc nên nhìn đầu tiên khi London vào cuộc. Ví dụ minh hoạ: cao nhất 4.020 USD, thấp nhất 4.000 USD thì biên độ phiên Á là 20 USD.",
+     "Sau 15:00 hay gặp hai tình huống. Một là giá vượt ra ngoài rồi giữ được ở đó, hướng đi trong ngày bắt đầu rõ hơn. Hai là giá chỉ nhô qua một chút rồi quay vào trong, tức là cú phá vỡ giả. Không ai biết trước sẽ rơi vào trường hợp nào, nên hãy viết sẵn cách xử lý cho cả hai."
+    ]
+   },
+   {
+    "h": "Người bận đi làm nên lập plan phiên Á ra sao?",
+    "ol": [
+     "Trước giờ làm, xem giá đóng cửa phiên Mỹ và mức cao, thấp của ngày hôm trước.",
+     "Mở lịch kinh tế, kiểm tra Trung Quốc và Nhật Bản có tin trong buổi sáng không.",
+     "Chọn vùng giá đủ gần để một phiên êm vẫn chạm tới được, kèm mức giá cho biết ý tưởng đã sai.",
+     "Xem spread trên sàn của bạn, nhất là vài phút đầu sau giờ nghỉ lúc rạng sáng, khi spread hay giãn.",
+     "Đặt cảnh báo giá thay vì ngồi canh màn hình trong giờ làm, rồi xem lại toàn bộ trước 15:00."
+    ]
+   },
+   {
+    "h": "Xem plan vàng buổi sáng miễn phí ở đâu?",
+    "p": [
+     "NEXUS CORE đăng plan đầu tiên trong ngày vào khoảng 7:00 sáng giờ Việt Nam các ngày giao dịch, kịp xem trước giờ làm. Bạn có thể xem plan vàng miễn phí mỗi ngày trên web, gồm hướng nghiêng, các vùng giá gần, mức huỷ, và kết quả cũ cả thắng lẫn thua.",
+     "Giao dịch vàng có đòn bẩy rủi ro cao, kể cả trong phiên êm. Chỉ nên dùng số tiền bạn chịu được nếu mất."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Người mới có nên giao dịch vàng phiên Á không?",
+    "a": "Giá chậm cho bạn nhiều thời gian suy nghĩ hơn, nhưng biên độ hẹp khiến spread chiếm phần lớn hơn trong mỗi nhịp giá. Nhiều người chỉ dùng phiên này để quan sát và đánh dấu các mức giá trước khi London mở cửa."
+   },
+   {
+    "q": "Sáng thứ Hai vàng mở cửa lúc mấy giờ Việt Nam?",
+    "a": "Khoảng 6:00 sáng vào mùa đông và 5:00 sáng vào mùa hè, tương ứng 18:00 Chủ nhật ở New York. Giờ chính xác có thể lệch vài phút tuỳ sàn bạn dùng."
+   },
+   {
+    "q": "Sàn vàng Thượng Hải có phiên đêm không?",
+    "a": "Có. Phiên đêm chạy từ 19:00 đến 1:30 sáng hôm sau theo giờ Việt Nam, nên phần lớn trùng với phiên Mỹ chứ không thuộc phiên Á."
+   },
+   {
+    "q": "Giá vàng phiên Á có ảnh hưởng giá vàng trong nước không?",
+    "a": "Có thể có. Các tiệm vàng mở cửa đúng lúc phiên Á đang chạy, nên giá thế giới biến động mạnh buổi sáng có thể khiến bảng giá được điều chỉnh trong ngày. Mức thay đổi còn tuỳ tỷ giá USD/VND và cung cầu trong nước."
+   }
+  ],
+  "related": [
+   "gold-trading-plan-new-york-session",
+   "gold-price-prediction-tomorrow",
+   "central-bank-gold-buying",
+   "gold-safe-haven-geopolitics"
+  ]
  }
 ]
