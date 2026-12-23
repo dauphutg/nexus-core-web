@@ -2,21 +2,11 @@
  "v": 1,
  "rules": 5,
  "date": "2026-12-23",
- "edition": "0700",
- "updated_vn": "2026-12-23 06:22",
+ "edition": "1345",
+ "updated_vn": "2026-12-23 13:51",
  "daily_close_vn": "2026-12-24 05:00",
  "bias": "BUY",
  "zones": [
-  {
-   "side": "BUY",
-   "lo": 3595.0,
-   "hi": 3600.0,
-   "edge": 3600.0,
-   "void": 3594.0,
-   "t1": 3618.0,
-   "main": true,
-   "grade": "A"
-  },
   {
    "side": "BUY",
    "lo": 3565.0,
@@ -24,8 +14,8 @@
    "edge": 3573.0,
    "void": 3560.0,
    "t1": 3590.0,
-   "main": false,
-   "grade": "B"
+   "main": true,
+   "grade": "A"
   }
  ]
 }
