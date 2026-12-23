@@ -97,6 +97,7 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [How do US retail sales affect the gold price, and when is the next report?](https://nexuscore.trade/en/learn/how-retail-sales-affects-gold/): US retail sales measure what consumers spend in stores, restaurants and online, and the Census Bureau publishes them monthly at 08:30 New York time (13:30 in Lo
 - [How does US GDP affect the gold price, and when is the next GDP report?](https://nexuscore.trade/en/learn/how-gdp-affects-gold/): US GDP measures the total output of the economy, and the Bureau of Economic Analysis (BEA) publishes it at 08:30 New York time (13:30 in London). Stronger-than-
 - [Gold vs bitcoin: which is the better store of value and hedge?](https://nexuscore.trade/en/learn/gold-vs-bitcoin/): Gold and bitcoin are both scarce assets that pay no interest, but they behave differently. Gold has thousands of years of history, is held by central banks and 
+- [How do the FOMC minutes affect the gold price, and when are the next ones?](https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/): The FOMC minutes are the detailed record of a Federal Reserve meeting, published three weeks after the rate decision at 14:00 New York time (19:00 in London). T
 
 ## Why gold moved (recent days)
 

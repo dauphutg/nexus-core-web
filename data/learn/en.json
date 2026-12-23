@@ -3177,5 +3177,90 @@
    "central-bank-gold-buying",
    "gold-and-real-yields"
   ]
+ },
+ {
+  "slug": "how-fomc-minutes-affect-gold",
+  "example": "news",
+  "publish": "2026-12-23",
+  "order": 0,
+  "q": "How do the FOMC minutes affect the gold price, and when are the next ones?",
+  "title": "FOMC Minutes and Gold: Next Release and What to Watch",
+  "desc": "The minutes of the Fed's 8–9 December 2026 meeting are due Wed 30 Dec at 14:00 New York / 19:00 London. How they move gold and what to read first.",
+  "answer": "The FOMC minutes are the detailed record of a Federal Reserve meeting, published three weeks after the rate decision at 14:00 New York time (19:00 in London). They move gold when they change what markets expect the Fed to do next: a tougher tone on inflation tends to weigh on gold, while more worry about growth or jobs tends to support it. The minutes of the 8–9 December 2026 meeting are due on Wednesday, 30 December.",
+  "sections": [
+   {
+    "h": "When are the next FOMC minutes in New York and London time?",
+    "p": [
+     "The minutes of the 8–9 December 2026 meeting are due on Wednesday, 30 December 2026 at 14:00 New York time, which is 19:00 in London. The date follows the Fed's standing rule of publishing minutes three weeks after the policy decision; the October minutes came out the same way, on 18 November.",
+     "It is worth checking the Fed's calendar again on the day. The release falls between Christmas and New Year, when many desks are thinly staffed, so a modest surprise can push gold further than it would in a normal week."
+    ]
+   },
+   {
+    "h": "What did the Fed decide at the December 2026 meeting?",
+    "p": [
+     "On 9 December the Fed raised its target range by a quarter point to 4.00%–4.25%, with a 12–0 vote. The median projection from officials puts the rate at 4.6% at the end of 2027, which points to further increases rather than cuts.",
+     "In October the Fed had held rates at 3.75%–4.00%, and two members voted against because they wanted a hike. The December vote was unanimous, but a vote only shows where members ended up. The minutes show how much they disagreed on the way there."
+    ]
+   },
+   {
+    "h": "Why would three-week-old minutes move the gold price?",
+    "p": [
+     "The decision itself is old news by then, so gold only reacts to details that were not in the statement or the press conference. Hints about the timing or size of the next move feed into Treasury yields and the dollar, and gold, which pays no interest, usually moves the opposite way.",
+     "The reaction is often smaller than on decision day, and some releases barely register. Data published since the meeting can also make parts of the discussion out of date, and traders discount it accordingly."
+    ]
+   },
+   {
+    "h": "What should you look for in the December minutes?",
+    "ul": [
+     "Appetite for more hikes: how many participants saw further increases as likely, and whether any preferred to wait.",
+     "Inflation: whether officials describe price pressures as persistent or expect them to fade.",
+     "Jobs and growth: signs of concern here would soften the case for higher rates.",
+     "The counting words: \"a few\", \"several\", \"many\", \"most\" and \"almost all\" show how widely a view was shared.",
+     "Balance-sheet comments: any change in the Fed's bond holdings can move long-term yields, and gold with them."
+    ]
+   },
+   {
+    "h": "Do hawkish minutes always push gold lower?",
+    "p": [
+     "No. With a 4.6% median projection for the end of 2027 already public, a hawkish tone on 30 December would not be new in itself, and gold could hold steady or even rise if traders had braced for something tougher.",
+     "The gap between expectations and the text is what counts. Geopolitical headlines, central bank demand and year-end position changes can also outweigh the minutes on the day."
+    ]
+   },
+   {
+    "h": "How can gold traders prepare for the minutes?",
+    "ol": [
+     "Put 14:00 New York (19:00 London) on 30 December in your calendar, in your own time zone.",
+     "Mark the main levels above and below the price before the release.",
+     "Expect wider spreads and slippage in the first minutes, more so in holiday trading.",
+     "Watch the 2-year Treasury yield and the dollar index: if neither moves, a spike in gold is more likely to fade.",
+     "Check the free daily gold plan on this site for the session's levels and what would cancel each scenario.",
+     "Keep risk small. Leveraged trading can lose more than you expect, and staying out is a valid choice."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What time are the FOMC minutes released?",
+    "a": "At 14:00 New York time, which is normally 19:00 in London. For a few weeks in March and around the end of October, when the US and UK change their clocks on different dates, it is 18:00 in London."
+   },
+   {
+    "q": "What is the difference between the FOMC statement and the minutes?",
+    "a": "The statement is a short text published with the decision. The minutes come three weeks later and describe the discussion behind it, including the range of views among officials."
+   },
+   {
+    "q": "Is there a press conference with the minutes?",
+    "a": "No. The minutes are a written document only. The Chair speaks after the rate decision, not when the minutes are published."
+   },
+   {
+    "q": "When is the next Fed meeting after the December minutes?",
+    "a": "The next scheduled meeting is 26–27 January 2027, and its minutes are due on 17 February 2027."
+   }
+  ],
+  "related": [
+   "how-fomc-affects-gold",
+   "fed-rates-and-gold",
+   "gold-and-real-yields",
+   "trading-gold-on-holidays"
+  ]
  }
 ]
