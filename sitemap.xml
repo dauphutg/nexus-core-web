@@ -5685,6 +5685,9 @@
     <loc>https://nexuscore.trade/en/learn/gold-spread-and-trading-costs/</loc>
     <lastmod>2026-12-02T08:00:00+07:00</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-spread-and-trading-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-spread-and-trading-costs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-spread-and-trading-costs/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/en/learn/gold-monday-gap/</loc>
@@ -6037,6 +6040,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/asian-session-gold/"/>
   </url>
   <url>
+    <loc>https://nexuscore.trade/ar/learn/gold-spread-and-trading-costs/</loc>
+    <lastmod>2026-12-24T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-spread-and-trading-costs/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-spread-and-trading-costs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-spread-and-trading-costs/"/>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/vi/learn/</loc>
     <lastmod>2026-12-23T19:41:00+07:00</lastmod>
     <priority>0.7</priority>
@@ -6382,7 +6393,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/"/>
@@ -6392,7 +6403,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/tools/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/"/>
@@ -6402,7 +6413,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/tools/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/"/>
@@ -6412,7 +6423,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/tools/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/"/>
@@ -6422,7 +6433,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/gold-lot-size-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-lot-size-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-lot-size-calculator/"/>
@@ -6432,7 +6443,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/tools/gold-lot-size-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-lot-size-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-lot-size-calculator/"/>
@@ -6442,7 +6453,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/tools/gold-lot-size-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-lot-size-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-lot-size-calculator/"/>
@@ -6452,7 +6463,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/tools/gold-lot-size-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-lot-size-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-lot-size-calculator/"/>
@@ -6462,7 +6473,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/gold-risk-reward-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-risk-reward-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/"/>
@@ -6472,7 +6483,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-risk-reward-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/"/>
@@ -6482,7 +6493,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/tools/gold-risk-reward-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-risk-reward-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/"/>
@@ -6492,7 +6503,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/tools/gold-risk-reward-calculator/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-risk-reward-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/"/>
@@ -6502,7 +6513,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/gold-trading-sessions-clock/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-trading-sessions-clock/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/"/>
@@ -6512,7 +6523,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-trading-sessions-clock/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/"/>
@@ -6522,7 +6533,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/tools/gold-trading-sessions-clock/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-trading-sessions-clock/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/"/>
@@ -6532,7 +6543,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/tools/gold-trading-sessions-clock/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-trading-sessions-clock/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/"/>
