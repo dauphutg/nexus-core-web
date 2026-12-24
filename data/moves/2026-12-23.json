@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-23",
+ "open": 3603.78,
+ "close": 3625.64,
+ "high": 3626.43,
+ "low": 3567.98,
+ "change": 21.86,
+ "change_pct": 0.61,
+ "biggest_hour": {
+  "start_vn": "2026-12-23 20:00",
+  "move": -22.31
+ },
+ "candles": 92,
+ "tag": "geopolitics",
+ "headline": {
+  "en": "Gold rose 0.61%, erasing a PCE dip as oil slid and Trump softened on Iran",
+  "ar": "ارتفع الذهب 0.61% وعوّض هبوط بيانات PCE مع تراجع النفط وتليين ترامب موقفه من إيران",
+  "vi": "Vàng tăng 0,61%, xoá nhịp giảm sau PCE khi dầu lùi và Trump dịu giọng với Iran",
+  "zh": "黃金上漲0.61%，油價回落、川普對伊朗態度軟化，收復PCE後跌幅"
+ },
+ "reasons": [
+  {
+   "en": "The sharpest hour was a drop of about 22 USD from 20:00 Vietnam time, with US core PCE and final GDP due at 20:30. Dow Jones Newswires said PCE inflation landed above expectations, and Reuters said the data bolstered the case for Fed rate hikes.",
+   "ar": "كانت أقوى ساعة هبوطًا بنحو 22 دولارًا بدءًا من 20:00 بتوقيت فيتنام، مع موعد صدور مؤشر PCE الأساسي والقراءة النهائية للناتج المحلي الأمريكي عند 20:30. وذكرت داو جونز أن تضخم PCE جاء أعلى من التوقعات، وقالت رويترز إن البيانات عززت مبررات رفع الفائدة من الفيدرالي.",
+   "vi": "Giờ chạy mạnh nhất là nhịp giảm khoảng 22 USD từ 20:00 giờ VN, trong đó PCE lõi và GDP lần cuối của Mỹ có lịch công bố lúc 20:30. Dow Jones Newswires viết lạm phát PCE cao hơn dự báo, còn Reuters viết số liệu củng cố khả năng Fed tăng lãi suất.",
+   "zh": "波動最大的一小時是越南時間20:00起下跌約22美元，美國核心PCE與GDP終值訂於20:30公布。道瓊通訊社稱PCE通膨高於預期，路透社則稱數據強化聯準會升息的理由。"
+  },
+  {
+   "en": "Gold then turned from a low of 3567.98 and closed at 3625.64, almost 58 USD higher. During the rebound, dpa-AFX linked the gains to the inflation data and Trump softening his stance on Iran, and Invezz reported sliding oil prices.",
+   "ar": "ثم ارتد الذهب من قاع 3567.98 وأغلق عند 3625.64، أي أعلى بنحو 58 دولارًا. وخلال الارتداد ربطت dpa-AFX المكاسب ببيانات التضخم وتليين ترامب موقفه من إيران، وأفادت Invezz بتراجع أسعار النفط.",
+   "vi": "Sau đó vàng bật lên từ đáy 3567,98 và đóng cửa ở 3625,64, cao hơn gần 58 USD. Trong nhịp hồi, dpa-AFX gắn đà tăng với số liệu lạm phát và việc Trump dịu giọng với Iran, còn Invezz đưa tin giá dầu trượt giảm.",
+   "zh": "其後金價自低點3567.98反彈，收在3625.64，回升近58美元。反彈期間，dpa-AFX將漲勢與通膨數據及川普對伊朗態度軟化相連，Invezz則報導油價下滑。"
+  },
+  {
+   "en": "The headlines did not agree on the inflation report: later Reuters stories called the data soft while noting that Fed rate-hike bets persisted. The Iran and oil link to the rebound comes from headlines, not from a scheduled release.",
+   "ar": "لم تتفق العناوين على قراءة تقرير التضخم: فقد وصفت تقارير لاحقة من رويترز البيانات بأنها ضعيفة مع استمرار رهانات رفع الفائدة. أما ربط الارتداد بإيران والنفط فمصدره العناوين وليس بيانات مجدولة.",
+   "vi": "Các tiêu đề không thống nhất về báo cáo lạm phát: các tin Reuters sau đó gọi số liệu là yếu, nhưng vẫn nhắc kỳ vọng Fed tăng lãi suất còn nguyên. Mối liên hệ giữa nhịp hồi với Iran và giá dầu lấy từ tiêu đề tin, không phải từ số liệu theo lịch.",
+   "zh": "各標題對通膨報告的解讀不一：路透社其後的報導稱數據偏軟，但指出升息押注仍在。反彈與伊朗、油價的關聯來自新聞標題，而非排定公布的數據。"
+  }
+ ],
+ "sources": [
+  "ForexFactory calendar",
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)",
+  "TradingView news (dpa-AFX)",
+  "TradingView news (Invezz)"
+ ]
+}
