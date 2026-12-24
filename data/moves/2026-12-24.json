@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-24",
+ "open": 3622.03,
+ "close": 3637.03,
+ "high": 3662.57,
+ "low": 3606.64,
+ "change": 15.0,
+ "change_pct": 0.41,
+ "biggest_hour": {
+  "start_vn": "2026-12-24 09:00",
+  "move": 13.0
+ },
+ "candles": 79,
+ "tag": "dollar",
+ "headline": {
+  "en": "Gold rose 0.41% in thin Christmas Eve trade as the dollar and oil slipped",
+  "ar": "ارتفع الذهب 0.41% في تداولات هزيلة عشية عيد الميلاد مع تراجع الدولار والنفط",
+  "vi": "Vàng tăng 0,41% trong phiên mỏng trước Giáng sinh khi đồng USD và giá dầu giảm",
+  "zh": "平安夜交投清淡，美元與油價走低，黃金上漲0.41%"
+ },
+ "reasons": [
+  {
+   "en": "Gold rose from 3622.03 to 3637.03. Reuters tied the gains to a pause in the dollar rally and then an easing dollar, and Dow Jones Newswires said gold settled higher as oil prices and the dollar slipped.",
+   "ar": "ارتفع الذهب من 3622.03 إلى 3637.03. وربطت رويترز المكاسب بتوقف صعود الدولار ثم تراجعه، وذكرت داو جونز أن الذهب أنهى التسوية على ارتفاع مع انخفاض أسعار النفط والدولار.",
+   "vi": "Vàng đi từ 3622,03 lên 3637,03. Reuters gắn đà tăng với việc đồng USD ngừng tăng rồi yếu đi, còn Dow Jones Newswires viết vàng chốt phiên cao hơn khi giá dầu và đồng USD giảm.",
+   "zh": "金價由3622.03升至3637.03。路透社將漲勢歸因於美元漲勢暫歇、隨後走軟，道瓊通訊社則稱油價與美元下滑，黃金收高。"
+  },
+  {
+   "en": "The high was 3662.57, but gold gave back about 25 USD of it by the close. Reuters headlines through the day kept pointing to Fed rate-hike concerns, and said gold was heading for a third straight weekly loss.",
+   "ar": "بلغ أعلى سعر 3662.57، لكن الذهب تخلى عن نحو 25 دولارًا منه بحلول الإغلاق. وظلت عناوين رويترز خلال اليوم تشير إلى مخاوف رفع الفائدة من الفيدرالي، وذكرت أن الذهب يتجه إلى خسارة أسبوعية ثالثة على التوالي.",
+   "vi": "Giá cao nhất là 3662,57, nhưng tới lúc đóng cửa vàng đã trả lại khoảng 25 USD. Các tiêu đề Reuters trong ngày vẫn nhắc lo ngại Fed tăng lãi suất và cho biết vàng hướng tới tuần giảm thứ ba liên tiếp.",
+   "zh": "最高價為3662.57，但至收盤已回吐約25美元。路透社當日標題持續提到市場對聯準會升息的擔憂，並指黃金料連續第三週下跌。"
+  },
+  {
+   "en": "The ForexFactory calendar listed no US release for the day, and Dow Jones Newswires described pre-Christmas trade as thin. The strongest hour, a rise of 13 USD from 09:00 Vietnam time, had no clear headline behind it.",
+   "ar": "لم يتضمن تقويم ForexFactory أي بيانات أمريكية في هذا اليوم، ووصفت داو جونز تداولات ما قبل عيد الميلاد بأنها هزيلة. أما أقوى ساعة، وهي صعود بمقدار 13 دولارًا بدءًا من 09:00 بتوقيت فيتنام، فلم يظهر خلفها عنوان واضح.",
+   "vi": "Lịch ForexFactory không có số liệu Mỹ nào trong ngày, và Dow Jones Newswires mô tả giao dịch trước Giáng sinh là mỏng. Giờ chạy mạnh nhất, tăng 13 USD từ 09:00 giờ VN, không có tiêu đề nào giải thích rõ.",
+   "zh": "ForexFactory日曆當日沒有美國數據公布，道瓊通訊社形容聖誕節前交投清淡。波動最大的一小時是越南時間09:00起上漲13美元，並無明確的新聞標題可解釋。"
+  }
+ ],
+ "sources": [
+  "ForexFactory calendar",
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)"
+ ]
+}
