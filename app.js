@@ -856,14 +856,17 @@
       msg.textContent = st === 'ok' ? t('wl_ok') : st === 'bad' ? t('wl_bad') : st === 'err' ? t('wl_err') : '';
     });
   }
+  // people who came from the link under a plan (#vip-email) are stored as /…/signals-plan/, so /api/stats shows them on their own line
+  var FROM_PLAN = KIND === 'signals' && location.hash === '#vip-email';
   each('.js-wl', function (card) {
+    var page = FROM_PLAN && card.getAttribute('data-topic') === 'signals' ? PAGE.replace('/signals/', '/signals-plan/') : PAGE;
     card.querySelector('.wl-form').addEventListener('submit', function (e) {
       e.preventDefault();
       if (card._wl === 'busy') return;
       var email = card.querySelector('.wl-email').value.trim();
       if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,24}$/.test(email)) { card._wl = 'bad'; wlRender(); return; }
       card._wl = 'busy'; wlRender();
-      post('/waitlist', { email: email, lang: lang, src: SRC, page: PAGE, website: card.querySelector('.wl-hp').value })
+      post('/waitlist', { email: email, lang: lang, src: SRC, page: page, website: card.querySelector('.wl-hp').value })
         .then(function () { card._wl = 'ok'; }, function () { card._wl = 'err'; }).then(wlRender);
     });
   });

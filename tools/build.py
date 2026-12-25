@@ -520,6 +520,7 @@ def plan_html(doc, p, lang):
     nw = ''.join(f'<div class="row news-row"><span class="k"><span class="imp {esc(n.get("impact", "low"))}"></span><span>{esc(L(n["text"], lang))}</span></span>'
                  f'<span class="v">{esc(vn_news_time(n.get("time", ""), p["date"][:4], lang))}</span></div>' for n in p.get('news') or [])
     doc = fill(doc, 'news', nw)
+    doc = doc.replace('<!-- VIPMAIL -->', vip_mail(lang), 1)
     doc = fill(doc, 'next', f'<span><strong>{esc(t(lang, "next"))}:</strong> <span id="next-v">{esc(L(p.get("next_update"), lang))}</span></span>'
                             f'<a href="#cta">{esc(C(lang, "next_alert"))}</a>')
     return doc
@@ -1166,6 +1167,21 @@ def vip_strip(lang):
             f'<small>{esc(b)}</small></span><span class="go">{esc(c)}{ARROW}</span></a>\n')
 
 
+VIP_MAIL = {  # sends plan readers to the email form on the VIP page (approved 25/12/2026); the note repeats the eligibility limit of sg_note
+    'en': ('Want it narrower? The VIP Plan keeps one or two zones close to price.', 'Leave your email to hear when there is news for members. Not offered to residents of the United States, Canada or Vietnam.', 'Get VIP news by email'),
+    'ar': ('تريد خطة أكثر تركيزًا؟ خطة VIP تكتفي بمنطقة أو منطقتين قرب السعر.', 'اترك بريدك لتصلك أخبار الأعضاء. غير متاح للمقيمين في الولايات المتحدة وكندا وفيتنام.', 'أخبار VIP بالبريد'),
+    'vi': ('Muốn gọn hơn? VIP Plan chỉ giữ 1–2 vùng sát giá.', 'Để lại email để nhận tin khi có gì mới cho thành viên. Không bán cho người cư trú tại Mỹ, Canada và Việt Nam.', 'Nhận tin VIP qua email'),
+    'zh-hant': ('想要更精簡？VIP 計畫只保留一至兩個貼近價格的區域。', '留下信箱，有會員新消息時通知您。不向美國、加拿大及越南居民提供。', '以電子郵件接收 VIP 消息'),
+}
+
+
+def vip_mail(lang):
+    """Link between the plan summary and its tabs, straight to the email form on the VIP page (#vip-email)."""
+    a, b, c = VIP_MAIL[lang]
+    return (f'<a class="vip-strip vip-mail" href="{signals_path(lang)}#vip-email"><span class="vip-tag">VIP</span><span class="t">{esc(a)}'
+            f'<small>{esc(b)}</small></span><span class="go">{esc(c)}{ARROW}</span></a>')
+
+
 def ea_strip(lang):
     """One-line Gold EA link under the plan on /today/ and the dated plan pages."""
     c = EA[lang]; m = c['promo']
@@ -1441,7 +1457,7 @@ def signals_page(lang):
             f'        <div class="card sg-buy"><p class="sg-price num">{esc(t(lang, "sg_price"))}</p>'
             f'<a class="btn solid" href="{TG_SUPPORT}" target="_blank" rel="noopener noreferrer">{esc(t(lang, "sg_join"))}</a>'
             f'<p class="muted small"><a href="{legal_path(lang, "terms")}">{esc(t(lang, "sg_terms"))}</a> · <a href="{legal_path(lang, "risk")}">{esc(COPY[lang]["legal_names"]["risk"])}</a></p></div>\n'
-            f'        <div class="card wl js-wl sg-wl" data-topic="signals">\n'
+            f'        <div class="card wl js-wl sg-wl" id="vip-email" data-topic="signals">\n'
             f'          <div class="wl-t"><strong>{esc(t(lang, "sg_wl_title"))}</strong><span>{esc(t(lang, "sg_wl_sub"))}</span></div>\n'
             f'          <form class="wl-form" novalidate>\n'
             f'            <label class="sr" for="wl-email-s">{esc(t(lang, "wl_label"))}</label>\n'
