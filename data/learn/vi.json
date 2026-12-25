@@ -804,5 +804,104 @@
    "gold-price-prediction-tomorrow",
    "how-fomc-affects-gold"
   ]
+ },
+ {
+  "slug": "gold-lot-size-and-pip-value",
+  "example": "plan",
+  "publish": "2026-12-25",
+  "order": 0,
+  "q": "1 lot vàng bằng bao nhiêu ounce, và 1 giá vàng là bao nhiêu tiền?",
+  "title": "1 lot vàng bao nhiêu ounce, 1 giá bao nhiêu tiền? (2026)",
+  "desc": "1 lot vàng thường là 100 ounce, giá chạy 1 USD là 100 USD, khoảng 2,6 triệu đồng. Cách đổi giá, pip và lot 0,01, 0,10, 1 ra tiền Việt.",
+  "answer": "Ở phần lớn sàn, 1 lot vàng XAUUSD là 100 ounce, nên giá chạy 1 USD (dân giao dịch hay gọi là 1 giá) thì lãi hoặc lỗ thay đổi 100 USD, khoảng 2,6 triệu đồng. Với 0,10 lot là 10 USD, với 0,01 lot là 1 USD. Riêng “pip” thì mỗi nơi hiểu một kiểu, có nơi là 0,10 USD, có nơi là 0,01 USD, nên tính thẳng bằng USD là ít nhầm nhất, sau khi đã xem cỡ hợp đồng của sàn.",
+  "sections": [
+   {
+    "h": "1 lot vàng bằng bao nhiêu ounce, bao nhiêu lượng?",
+    "p": [
+     "1 lot tiêu chuẩn của XAUUSD thường là 100 ounce, tức khoảng 3,11 kg hay gần 83 lượng vàng. Một ounce vàng nặng 31,1035 gram, còn một lượng là 37,5 gram. Khi giao dịch XAUUSD ở sàn, bạn không nhận vàng thật mà chỉ tính phần chênh lệch giá trên khối lượng đó.",
+     "Phần lớn nền tảng cho chia nhỏ:"
+    ],
+    "ul": [
+     "1,00 lot = 100 ounce.",
+     "0,10 lot (lot mini) = 10 ounce.",
+     "0,01 lot (lot micro) = 1 ounce, mức nhỏ nhất ở nhiều tài khoản."
+    ]
+   },
+   {
+    "h": "Vàng chạy 1 giá thì lãi hay lỗ bao nhiêu tiền Việt?",
+    "p": [
+     "Lấy số USD giá chạy nhân với số ounce: 1 USD × 100 ounce = 100 USD cho 1 lot. Quy ra tiền Việt theo mức Vietcombank bán ra 26.150 đồng một USD sáng 25/12/2026:"
+    ],
+    "ul": [
+     "1,00 lot: 100 USD, khoảng 2.615.000 đồng.",
+     "0,10 lot: 10 USD, khoảng 261.500 đồng.",
+     "0,01 lot: 1 USD, khoảng 26.150 đồng.",
+     "Ví dụ: 0,10 lot gặp một nhịp chạy 20 giá là 200 USD, khoảng 5,2 triệu đồng, có thể là lãi mà cũng có thể là lỗ."
+    ]
+   },
+   {
+    "h": "1 pip vàng là 0,10 USD hay 0,01 USD?",
+    "p": [
+     "Cả hai cách gọi đều đang được dùng, không có chuẩn chung. Cùng nói “50 pip” mà người này hiểu là 5 USD, người kia hiểu là 0,50 USD, lệch nhau 10 lần. Trước khi đặt cắt lỗ theo con số của người khác, hãy hỏi họ tính pip kiểu nào.",
+     "NEXUS CORE tính 1 pip bằng 0,10 USD, nên 1 giá là 10 pip. Theo cách này, mỗi pip có giá trị:"
+    ],
+    "ul": [
+     "1,00 lot: 10 USD, khoảng 261.500 đồng.",
+     "0,10 lot: 1 USD, khoảng 26.150 đồng.",
+     "0,01 lot: 0,10 USD, khoảng 2.600 đồng."
+    ]
+   },
+   {
+    "h": "Vốn 10 triệu hay 50 triệu đồng thì đánh vàng bao nhiêu lot?",
+    "p": [
+     "Lấy số tiền chấp nhận mất chia cho khoảng cắt lỗ nhân 100 ounce. Ví dụ giả định với vốn 50 triệu đồng, khoảng 1.912 USD:"
+    ],
+    "ol": [
+     "Rủi ro 1% vốn là 500.000 đồng, khoảng 19,12 USD.",
+     "Cắt lỗ cách 6 giá, vậy 1 lot chạm cắt lỗ sẽ mất 600 USD.",
+     "19,12 ÷ 600 ≈ 0,032 lot, làm tròn xuống còn 0,03 lot.",
+     "0,03 lot là 3 ounce, chạm cắt lỗ mất 18 USD, khoảng 471.000 đồng, chưa tính spread và trượt giá.",
+     "Cũng cách tính đó, vốn 10 triệu đồng chỉ ra khoảng 0,006 lot, dưới mức nhỏ nhất 0,01. Nếu vẫn vào 0,01 lot, bạn đang chịu rủi ro gần 1,6% vốn chứ không còn là 1%, và bỏ qua lệnh đó là lựa chọn hợp lý."
+    ]
+   },
+   {
+    "h": "Đòn bẩy cao hơn có làm giá trị 1 pip thay đổi không?",
+    "p": [
+     "Không, đòn bẩy chỉ thay đổi số tiền ký quỹ. Giả sử giá vàng 4.000 USD, 0,10 lot có giá trị 40.000 USD. Đòn bẩy 1:100 cần ký quỹ 400 USD, còn 1:500 chỉ cần 80 USD.",
+     "Nhưng giá chạy 10 USD thì cả hai trường hợp đều lãi hoặc lỗ 100 USD. Ký quỹ ít không có nghĩa là rủi ro ít. Ai chọn lot theo mức ký quỹ tối đa có thể mất phần lớn tài khoản chỉ trong một ngày biến động bình thường."
+    ]
+   },
+   {
+    "h": "Xem cỡ hợp đồng vàng trên MT5 ở đâu?",
+    "p": [
+     "Trong cửa sổ Market Watch, bấm chuột phải vào mã vàng, chọn Specification (Thông số) rồi tìm dòng Contract size. Hiện 100 thì các con số trong bài dùng được ngay; hiện 10 hoặc 1 thì chia số tiền cho 10 hoặc 100.",
+     "Cũng ở đó có khối lượng nhỏ nhất và bước khối lượng, nên thử trước trên tài khoản demo. Khi xem plan vàng miễn phí mỗi ngày trên web NEXUS CORE, bạn hãy đổi khoảng cách từ vùng giá đến mốc sai ra tiền Việt để biết mình có chịu nổi không. Giao dịch vàng có đòn bẩy rủi ro cao, chỉ nên dùng số tiền bạn chịu được nếu mất."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "0,01 lot vàng là bao nhiêu tiền?",
+    "a": "Với hợp đồng 100 ounce, 0,01 lot là 1 ounce. Giá chạy 1 USD thì lãi hoặc lỗ thay đổi 1 USD, khoảng 26.150 đồng. Đây là mức lãi lỗ, không phải số tiền ký quỹ cần để mở lệnh."
+   },
+   {
+    "q": "100 pip vàng là bao nhiêu giá?",
+    "a": "Nếu 1 pip là 0,10 USD thì 100 pip là 10 giá, tức 100 USD với 0,10 lot. Nếu sàn tính 1 pip là 0,01 USD thì 100 pip chỉ là 1 giá, tức 10 USD với cùng khối lượng."
+   },
+   {
+    "q": "1 lot vàng có giống 1 lot ngoại tệ không?",
+    "a": "Không. 1 lot ngoại tệ tiêu chuẩn là 100.000 đơn vị đồng tiền cơ sở, còn 1 lot vàng thường là 100 ounce. Đừng bê nguyên số lot quen dùng ở cặp tiền sang vàng khi chưa tính lại."
+   },
+   {
+    "q": "Giá vàng thế giới tăng 10 USD thì một lượng tăng bao nhiêu?",
+    "a": "Chỉ tính quy đổi, mỗi ounce tăng 10 USD tương đương khoảng 315.000 đồng một lượng, hay 31.500 đồng một chỉ, với tỷ giá 26.150 đồng. Giá vàng miếng và vàng nhẫn trong nước còn có mức chênh riêng nên thường không chạy khớp con số này."
+   }
+  ],
+  "related": [
+   "gold-spread-and-trading-costs",
+   "gold-trading-plan-new-york-session",
+   "asian-session-gold",
+   "gold-price-prediction-tomorrow"
+  ]
  }
 ]
