@@ -3262,5 +3262,89 @@
    "gold-and-real-yields",
    "trading-gold-on-holidays"
   ]
+ },
+ {
+  "slug": "gold-vs-sp-500",
+  "example": "context",
+  "publish": "2026-12-25",
+  "order": 0,
+  "q": "Gold vs the S&P 500: which has been the better investment?",
+  "title": "Gold vs S&P 500: Returns, Risk and Role Compared (2026)",
+  "desc": "Gold vs the S&P 500 in real numbers: 2026 so far, the years since 1999, the worst falls, and why the starting date changes the answer.",
+  "answer": "It depends on the starting date. From the end of 1999 to 24 December 2026, gold rose about 12.6 times while the S&P 500 with dividends reinvested grew about 8.3 times. Start at the end of 1979 instead and stocks win by a wide margin. In 2026 the S&P 500 is ahead: up about 10% including dividends, while gold is down about 16% after a very strong 2025.",
+  "sections": [
+   {
+    "h": "Is gold or the S&P 500 up more in 2026?",
+    "p": [
+     "The S&P 500 is ahead. By the close on 24 December 2026 it had returned about 9.8% for the year with dividends included, while spot gold had fallen about 15.8%, from roughly $4,318 to $3,636 an ounce.",
+     "That follows the opposite result in 2025, when gold gained about 65% and the S&P 500 returned about 18%. Gold also set a record near $5,600 in January 2026 before turning lower, so two people who bought a few months apart can have very different views of the same metal."
+    ]
+   },
+   {
+    "h": "Has gold beaten the S&P 500 over the long run?",
+    "p": [
+     "Over the 27 years since the end of 1999, yes: gold has averaged about 9.9% a year against about 8.1% for the S&P 500 with dividends reinvested. But that window opens near the top of the dot-com boom and close to a long-term low for gold, which flatters the metal.",
+     "Move the start to the end of 1979 and the picture flips. Gold has gone up roughly 7 times since then, while the S&P 500 index has gone up roughly 69 times before counting any dividends. When someone says one of them always wins, ask which year the chart begins."
+    ]
+   },
+   {
+    "h": "How did gold and stocks do in good and bad years?",
+    "p": [
+     "They often take turns. These are calendar-year results in US dollars, with S&P 500 dividends included:"
+    ],
+    "ul": [
+     "2008, financial crisis: gold +5.6%, S&P 500 -37.0%.",
+     "2013, strong stock market: gold -28.0%, S&P 500 +32.4%.",
+     "2022, fast rate hikes: gold -0.4%, S&P 500 -18.1%.",
+     "2024, both strong: gold +27.2%, S&P 500 +25.0%.",
+     "2025, a record run for gold: gold +64.5%, S&P 500 +17.9%."
+    ]
+   },
+   {
+    "h": "Which is riskier, gold or the S&P 500?",
+    "p": [
+     "Both have halved, or come close. The S&P 500 fell about 58% from its October 2007 high to its March 2009 low and did not pass the old high until April 2013. Gold fell about 46% from its September 2011 high to December 2015, and needed until July 2020 to get back.",
+     "The latest gold drop has been quick as well: about 39% from the January 2026 record to this year's low. Gold's reputation for safety is about how it behaves in some crises, not a promise that the price holds steady."
+    ]
+   },
+   {
+    "h": "Why do gold and the S&P 500 move differently?",
+    "p": [
+     "A share is a claim on company profits, and the 500 companies in the index can grow earnings and pay dividends. An ounce of gold stays an ounce: it pays nothing, so its return comes only from a change in price.",
+     "That is why gold is more sensitive to real interest rates, the US dollar, central bank buying and fear, while stocks lean on earnings and growth. The two can still fall together. In March 2020 both dropped sharply in the same two weeks as investors rushed to raise cash."
+    ]
+   },
+   {
+    "h": "Should you hold gold, the S&P 500 or both?",
+    "p": [
+     "There is no single right mix. Many long-term investors use stocks for growth and a smaller gold holding to spread risk, because the two have often had their bad years at different times. How long you can leave the money alone, and how large a fall you could sit through, matter more than last year's winner.",
+     "This is general information, not personal advice, and past returns do not tell you what comes next. Trading gold with leverage is a different activity from holding it, and losses can build quickly. If you follow gold day to day, the free daily gold plan on this site sets out the levels and scenarios to watch."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Did gold beat the S&P 500 in 2025?",
+    "a": "Yes. Gold rose about 65% in 2025, while the S&P 500 returned about 18% including dividends."
+   },
+   {
+    "q": "Does gold go up when the stock market crashes?",
+    "a": "Sometimes. Gold gained about 5.6% in 2008 while the S&P 500 lost 37%. But it can fall in the first days of a panic, as it did in March 2020, when investors sell whatever they can to raise cash."
+   },
+   {
+    "q": "Does gold pay dividends like S&P 500 stocks?",
+    "a": "No. Physical gold pays no income, and storage or fund fees reduce the return slightly. A fair comparison uses the S&P 500 with dividends reinvested, not only the index level."
+   },
+   {
+    "q": "Is it better to compare gold and stocks in dollars or in my own currency?",
+    "a": "Use the currency you spend. Both are quoted here in US dollars; for someone in the UK, Canada, Australia or Singapore, exchange-rate moves can add to or reduce the result."
+   }
+  ],
+  "related": [
+   "gold-vs-bitcoin",
+   "gold-safe-haven-geopolitics",
+   "gold-and-real-yields",
+   "what-moves-the-gold-price"
+  ]
  }
 ]
