@@ -1722,7 +1722,7 @@
  {
   "slug": "gold-weekly-outlook",
   "example": "scenarios",
-  "publish": "2026-12-27",
+  "publish": "2026-12-28",
   "order": 0,
   "q": "What is the gold price outlook for this week (28 December 2026 – 1 January 2027)?",
   "title": "Gold weekly outlook, 28 December 2026 – 1 January 2027: last week's numbers, the events ahead and the levels to watch",
@@ -1752,9 +1752,9 @@
    {
     "h": "Which gold price levels matter this week?",
     "p": [
-     "Thursday's close of 3637.03 sits between two areas in our latest public plan (24 December, New York session): resistance at 3645–3652 above and support at 3622–3630 below.",
-     "Higher up, the plan marks a large resistance cluster at 3660–3671. Only a 15-minute close above 3671.9 that the next candle does not reverse would count as a break, and the next area after that is 3678–3690. On the downside, a 15-minute close below 3618.7 that is not reversed would break the support, with Thursday's low of 3606.6 next. The plan's working range was 3604–3678.",
-     "These levels were set before the Christmas break. Monday's morning plan will update them, so treat this list as a starting map, not as fixed lines."
+     "Our public plan for Monday 28 December (Asian session) puts support at 3621–3628 and resistance at 3646–3652. Last week's close of 3637.03 sits between the two.",
+     "Higher up, the plan marks large resistance at 3660–3668. A 15-minute close above 3652.6 that the next candle does not reverse would count as a break of the first resistance. On the downside, a 15-minute close below 3618.7 that is not reversed would break the support, with the 24 December low of 3606.6 next. The plan's working range is 3607–3660.",
+     "These levels belong to Monday's morning plan, and each new session plan updates them. Treat this list as a starting map for the week, not as fixed lines."
     ]
    },
    {
@@ -1769,7 +1769,7 @@
    {
     "h": "From this weekly view to the daily plan",
     "p": [
-     "A weekly outlook is a frame; decisions are made day by day. NEXUS CORE publishes a plan before each session, with the next one due on Monday morning (Asian session), and every plan is graded in public on the Track Record page. The box on this page shows the scenarios of the latest plan."
+     "A weekly outlook is a frame; decisions are made day by day. NEXUS CORE publishes a plan before each session, and every plan is graded in public on the Track Record page. The box on this page shows the scenarios of the latest plan."
     ]
    }
   ],
