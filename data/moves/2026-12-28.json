@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-28",
+ "open": 3636.18,
+ "close": 3594.39,
+ "high": 3643.41,
+ "low": 3581.68,
+ "change": -41.79,
+ "change_pct": -1.15,
+ "biggest_hour": {
+  "start_vn": "2026-12-28 11:00",
+  "move": 29.68
+ },
+ "candles": 92,
+ "tag": "dollar",
+ "headline": {
+  "en": "Gold fell 1.15% as a firm dollar and Fed rate-hike bets weighed",
+  "ar": "تراجع الذهب 1.15% تحت ضغط قوة الدولار ورهانات رفع الفائدة من الفيدرالي",
+  "vi": "Vàng giảm 1,15% khi đồng USD mạnh và kỳ vọng Fed tăng lãi suất gây áp lực",
+  "zh": "美元走強、市場押注聯準會升息，黃金下跌1.15%"
+ },
+ "reasons": [
+  {
+   "en": "Gold fell from 3636.18 to 3594.39. From the Asian morning to the end of the US session, Reuters headlines gave the same two reasons: a firm dollar and bets that the Fed will raise rates. dpa-AFX also tied the slump to a stronger dollar.",
+   "ar": "هبط الذهب من 3636.18 إلى 3594.39. ومن صباح آسيا حتى نهاية الجلسة الأمريكية، ذكرت عناوين رويترز السببين نفسيهما: قوة الدولار والرهانات على رفع الفيدرالي للفائدة. كما ربطت dpa-AFX الهبوط بارتفاع الدولار.",
+   "vi": "Vàng giảm từ 3636,18 xuống 3594,39. Từ sáng châu Á tới cuối phiên Mỹ, các tiêu đề Reuters nêu cùng hai lý do: đồng USD mạnh và kỳ vọng Fed tăng lãi suất. dpa-AFX cũng gắn đà giảm với đồng USD tăng giá.",
+   "zh": "金價由3636.18跌至3594.39。從亞洲早盤到美國時段尾聲，路透社標題始終提到相同的兩個原因：美元堅挺，以及市場押注聯準會升息。dpa-AFX亦將跌勢歸因於美元升值。"
+  },
+  {
+   "en": "Most of the drop came in Asian trade: gold lost about 25 USD in the hour from 09:00 Vietnam time, when Reuters and Dow Jones Newswires both cited rate-hike expectations. The largest hourly move was a rebound of 29.68 USD from 11:00, with no clear headline behind it, and it did not last.",
+   "ar": "جاء معظم الهبوط في التداولات الآسيوية، إذ خسر الذهب نحو 25 دولارًا في الساعة التي بدأت عند 09:00 بتوقيت فيتنام، حين أشارت رويترز وداو جونز إلى توقعات رفع الفائدة. أما أكبر حركة في ساعة واحدة فكانت ارتدادًا بمقدار 29.68 دولارًا بدءًا من 11:00 دون عنوان واضح يفسره، ولم يستمر.",
+   "vi": "Phần lớn đà giảm diễn ra trong phiên Á: vàng mất khoảng 25 USD trong giờ bắt đầu lúc 09:00 giờ VN, khi Reuters và Dow Jones Newswires cùng nhắc kỳ vọng tăng lãi suất. Giờ chạy mạnh nhất lại là nhịp hồi 29,68 USD từ 11:00, không có tiêu đề nào giải thích rõ và không giữ được.",
+   "zh": "跌勢主要出現在亞洲時段：越南時間09:00起的一小時內，金價下跌約25美元，路透社與道瓊通訊社當時均提到升息預期。波動最大的一小時則是11:00起反彈29.68美元，並無明確的新聞標題可解釋，且漲勢未能延續。"
+  },
+  {
+   "en": "The ForexFactory calendar had no high-impact US release for the day, only low-impact trade and inventory data and a scheduled speech by President Trump. After the evening low of 3581.68, gold closed about 13 USD higher.",
+   "ar": "لم يتضمن تقويم ForexFactory أي بيانات أمريكية عالية التأثير في هذا اليوم، بل بيانات منخفضة التأثير عن التجارة والمخزونات وكلمة مقررة للرئيس ترامب. وبعد أدنى سعر مساءً عند 3581.68، أغلق الذهب أعلى منه بنحو 13 دولارًا.",
+   "vi": "Lịch ForexFactory không có số liệu Mỹ tác động cao trong ngày, chỉ có số liệu thương mại và tồn kho tác động thấp cùng một bài phát biểu theo lịch của Tổng thống Trump. Sau đáy buổi tối 3581,68, vàng đóng cửa cao hơn khoảng 13 USD.",
+   "zh": "ForexFactory日曆當日沒有高影響力的美國數據，僅有低影響力的貿易與庫存數據，以及川普總統的預定談話。金價晚間觸及3581.68的低點後，收盤回升約13美元。"
+  }
+ ],
+ "sources": [
+  "ForexFactory calendar",
+  "TradingView news (Reuters)",
+  "TradingView news (dpa-AFX)",
+  "TradingView news (newswires)"
+ ]
+}
