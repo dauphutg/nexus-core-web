@@ -6087,6 +6087,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
   </url>
@@ -6410,6 +6411,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
   </url>
@@ -6532,6 +6534,16 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/gold-lot-size-and-pip-value/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-lot-size-and-pip-value/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-lot-size-and-pip-value/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/</loc>
+    <lastmod>2026-12-28T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/learn/</loc>
@@ -6803,6 +6815,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
   </url>
