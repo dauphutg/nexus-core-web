@@ -2,11 +2,21 @@
  "v": 1,
  "rules": 5,
  "date": "2026-12-28",
- "edition": "1345",
- "updated_vn": "2026-12-28 13:52",
+ "edition": "1930",
+ "updated_vn": "2026-12-28 19:41",
  "daily_close_vn": "2026-12-29 05:00",
  "bias": "SELL",
  "zones": [
+  {
+   "side": "SELL",
+   "lo": 3605.0,
+   "hi": 3611.0,
+   "edge": 3605.0,
+   "void": 3612.0,
+   "t1": 3594.0,
+   "main": true,
+   "grade": "A"
+  },
   {
    "side": "SELL",
    "lo": 3620.0,
@@ -14,8 +24,8 @@
    "edge": 3620.0,
    "void": 3631.0,
    "t1": 3601.0,
-   "main": true,
-   "grade": "A"
+   "main": false,
+   "grade": "B"
   }
  ]
 }
