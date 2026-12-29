@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nexuscore.trade/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/"/>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/"/>
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/"/>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/today/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/today/"/>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/today/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/today/"/>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/today/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/today/"/>
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/today/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/today/"/>
@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/track-record/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/"/>
@@ -101,7 +101,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/track-record/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/"/>
@@ -112,7 +112,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/track-record/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/"/>
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/track-record/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/"/>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/track-record/2026-w53/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/2026-w53/"/>
@@ -145,7 +145,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/track-record/2026-w53/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/2026-w53/"/>
@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/track-record/2026-w53/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/2026-w53/"/>
@@ -167,7 +167,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/track-record/2026-w53/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/2026-w53/"/>
@@ -486,7 +486,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/track-record/2026-12/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/2026-12/"/>
@@ -497,7 +497,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/track-record/2026-12/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/2026-12/"/>
@@ -508,7 +508,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/track-record/2026-12/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/2026-12/"/>
@@ -519,7 +519,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/track-record/2026-12/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/track-record/2026-12/"/>
@@ -813,8 +813,128 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/ea/terms/"/>
   </url>
   <url>
+    <loc>https://nexuscore.trade/en/plan/2026-12-29-london/</loc>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-29-london/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/ar/plan/2026-12-29-london/</loc>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-29-london/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/vi/plan/2026-12-29-london/</loc>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-29-london/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/plan/2026-12-29-london/</loc>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-29-london/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-29-london/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/en/plan/2026-12-29-asia/</loc>
+    <lastmod>2026-12-29T07:16:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-29-asia/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/ar/plan/2026-12-29-asia/</loc>
+    <lastmod>2026-12-29T07:16:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-29-asia/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/vi/plan/2026-12-29-asia/</loc>
+    <lastmod>2026-12-29T07:16:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-29-asia/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/plan/2026-12-29-asia/</loc>
+    <lastmod>2026-12-29T07:16:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-29-asia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-29-asia/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/en/plan/2026-12-28-newyork/</loc>
+    <lastmod>2026-12-28T23:16:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-28-newyork/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/ar/plan/2026-12-28-newyork/</loc>
+    <lastmod>2026-12-28T23:16:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-28-newyork/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/vi/plan/2026-12-28-newyork/</loc>
+    <lastmod>2026-12-28T23:16:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-28-newyork/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/plan/2026-12-28-newyork/</loc>
+    <lastmod>2026-12-28T23:16:00+00:00</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/plan/2026-12-28-newyork/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-12-28-newyork/"/>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/en/plan/2026-12-28-london/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-28T13:16:00+00:00</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-28-london/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-28-london/"/>
@@ -824,7 +944,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/plan/2026-12-28-london/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-28T13:16:00+00:00</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-28-london/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-28-london/"/>
@@ -834,7 +954,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/plan/2026-12-28-london/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-28T13:16:00+00:00</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-28-london/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-28-london/"/>
@@ -844,7 +964,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/plan/2026-12-28-london/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-28T13:16:00+00:00</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/plan/2026-12-28-london/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/plan/2026-12-28-london/"/>
@@ -4373,6 +4493,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/plan/2026-11-11-newyork/"/>
   </url>
   <url>
+    <loc>https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/</loc>
+    <lastmod>2026-12-28T17:00:00-05:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/ar/why-gold-moved/2026-12-28-dollar/</loc>
+    <lastmod>2026-12-28T17:00:00-05:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/vi/why-gold-moved/2026-12-28-dollar/</loc>
+    <lastmod>2026-12-28T17:00:00-05:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/why-gold-moved/2026-12-28-dollar/</loc>
+    <lastmod>2026-12-28T17:00:00-05:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/why-gold-moved/2026-12-28-dollar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/"/>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/en/why-gold-moved/2026-12-24-dollar/</loc>
     <lastmod>2026-12-24T17:00:00-05:00</lastmod>
     <priority>0.6</priority>
@@ -5614,7 +5774,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/learn/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/"/>
@@ -5989,6 +6149,10 @@
     <loc>https://nexuscore.trade/en/learn/risk-reward-ratio-gold/</loc>
     <lastmod>2026-12-03T08:00:00+07:00</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/risk-reward-ratio-gold/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/</loc>
@@ -6047,6 +6211,8 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
   </url>
   <url>
@@ -6055,8 +6221,13 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://nexuscore.trade/en/learn/best-month-to-buy-gold/</loc>
+    <lastmod>2026-12-28T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/ar/learn/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/"/>
@@ -6364,11 +6535,22 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
   </url>
   <url>
+    <loc>https://nexuscore.trade/ar/learn/risk-reward-ratio-gold/</loc>
+    <lastmod>2026-12-29T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/risk-reward-ratio-gold/"/>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/vi/learn/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/"/>
@@ -6487,8 +6669,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-lot-size-and-pip-value/"/>
   </url>
   <url>
+    <loc>https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/</loc>
+    <lastmod>2026-12-28T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/zh-hant/learn/</loc>
-    <lastmod>2026-12-28T13:52:00+07:00</lastmod>
+    <lastmod>2026-12-29T13:52:00+07:00</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/"/>
@@ -6751,8 +6943,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-lot-size-and-pip-value/"/>
   </url>
   <url>
+    <loc>https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/</loc>
+    <lastmod>2026-12-28T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/how-fomc-minutes-affect-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/how-fomc-minutes-affect-gold/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/learn/risk-reward-ratio-gold/</loc>
+    <lastmod>2026-12-29T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/risk-reward-ratio-gold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/risk-reward-ratio-gold/"/>
+  </url>
+  <url>
     <loc>https://nexuscore.trade/en/tools/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/"/>
@@ -6762,7 +6973,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/tools/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/"/>
@@ -6772,7 +6983,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/tools/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/"/>
@@ -6782,7 +6993,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/tools/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/"/>
@@ -6792,7 +7003,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/gold-lot-size-calculator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-lot-size-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-lot-size-calculator/"/>
@@ -6802,7 +7013,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/tools/gold-lot-size-calculator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-lot-size-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-lot-size-calculator/"/>
@@ -6812,7 +7023,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/tools/gold-lot-size-calculator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-lot-size-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-lot-size-calculator/"/>
@@ -6822,7 +7033,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/tools/gold-lot-size-calculator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-lot-size-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-lot-size-calculator/"/>
@@ -6832,7 +7043,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/gold-risk-reward-calculator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-risk-reward-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/"/>
@@ -6842,7 +7053,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-risk-reward-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/"/>
@@ -6852,7 +7063,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/tools/gold-risk-reward-calculator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-risk-reward-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/"/>
@@ -6862,7 +7073,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/tools/gold-risk-reward-calculator/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-risk-reward-calculator/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-risk-reward-calculator/"/>
@@ -6872,7 +7083,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/gold-trading-sessions-clock/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-trading-sessions-clock/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/"/>
@@ -6882,7 +7093,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-trading-sessions-clock/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/"/>
@@ -6892,7 +7103,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/vi/tools/gold-trading-sessions-clock/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-trading-sessions-clock/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/"/>
@@ -6902,7 +7113,7 @@
   </url>
   <url>
     <loc>https://nexuscore.trade/zh-hant/tools/gold-trading-sessions-clock/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/tools/gold-trading-sessions-clock/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/tools/gold-trading-sessions-clock/"/>
