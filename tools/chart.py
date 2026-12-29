@@ -161,14 +161,17 @@ def render(outf, mob):
             a, b = min(block) if up else max(block)
             foot = b if up else a
         return dict(gia=gia, foot=foot, col=col, dut=not main, nhan=lab)
-    # The alternate becomes the main scenario (solid) once a CLOSED H1 candle after the plan time has closed
-    # beyond its break level (path[0]); the old main is then drawn dashed.
-    promoted = False
-    if len(sc) > 1 and sc[1].get('path'):
-        brk = float(sc[1]['path'][0]); sg = -1 if sc[1]['side'] == 'SELL' else 1
-        t0 = dt.datetime.fromisoformat(P['updated_vn']).replace(tzinfo=dt.timezone(dt.timedelta(hours=7))).timestamp()
-        promoted = any((c[i] - brk) * sg > 0 for i in range(n) if t[i] >= t0 - 3600)
-    order = [(sc[1], True, 1), (sc[0], False, 0)] if promoted else [(s_, k == 0, k) for k, s_ in enumerate(sc[:2])]
+    # An alternate becomes the main scenario (solid) once a CLOSED H1 candle after the plan time has closed
+    # beyond its break level (path[0]); the old main is then drawn dashed. Every alternate is checked, not only
+    # the first; if more than one has broken, the one with the most recent close beyond its level wins.
+    promoted, hit, last = False, 0, -1
+    t0 = dt.datetime.fromisoformat(P['updated_vn']).replace(tzinfo=dt.timezone(dt.timedelta(hours=7))).timestamp()
+    for k in range(1, len(sc)):
+        if not sc[k].get('path'): continue
+        brk = float(sc[k]['path'][0]); sg = -1 if sc[k]['side'] == 'SELL' else 1
+        i_ = max((i for i in range(n) if t[i] >= t0 - 3600 and (c[i] - brk) * sg > 0), default=-1)
+        if i_ > last: promoted, hit, last = True, k, i_
+    order = [(sc[hit], True, hit), (sc[0], False, 0)] if promoted else [(s_, k == 0, k) for k, s_ in enumerate(sc[:2])]
     for s_, mn, k in order:
         q = path_for(s_, mn); q['k'] = k; q['s'] = s_; paths.append(q)
 
@@ -262,7 +265,7 @@ def render(outf, mob):
         lax = fig.add_axes([0.025, BY + BH * (0.25 if mob else 0.19), wpx / fw, hpx / fh]); lax.set_axis_off()
         lax.imshow(lg);
     plt.savefig(outf, facecolor='white'); plt.close(fig)
-    print(f'chart: {outf} | {n} bars | price {px:.1f} | promoted: {"yes" if promoted else "no"}')
+    print(f'chart: {outf} | {n} bars | price {px:.1f} | promoted: {"yes" if promoted else "no"}' + (f' | scenario {hit}' if promoted else ''))
 
 
 render(outf, False)
