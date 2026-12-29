@@ -997,5 +997,102 @@
    "gold-trading-plan-new-york-session",
    "how-gdp-affects-gold"
   ]
+ },
+ {
+  "slug": "risk-reward-ratio-gold",
+  "example": "invalidation",
+  "publish": "2026-12-29",
+  "order": 0,
+  "q": "Giao dịch vàng nên để tỷ lệ R:R (risk reward) bao nhiêu là hợp lý?",
+  "title": "Tỷ lệ R:R khi giao dịch vàng: 1:2 hay 1:3 tốt hơn?",
+  "desc": "R:R 1:2 thì thắng khoảng 1 trên 3 lệnh là hoà vốn. Cách tính ra tiền Việt, spread ăn mất bao nhiêu và mục tiêu nào vừa sức vàng trong một ngày.",
+  "answer": "Không có một tỷ lệ R:R đúng cho mọi lệnh, nhưng nhiều người giao dịch vàng trong ngày chọn khoảng 1:1,5 đến 1:3. Với R:R 1:2, bạn chịu rủi ro 10 giá (10 USD mỗi ounce) để nhắm 20 giá, và chỉ cần thắng khoảng 33% số lệnh là hoà vốn, chưa tính phí. Quan trọng hơn con số là cắt lỗ và mục tiêu phải đặt theo vùng giá thật trên biểu đồ, và mục tiêu phải vừa với quãng đường vàng thường chạy trong ngày.",
+  "sections": [
+   {
+    "h": "Tỷ lệ R:R là gì, tính thế nào cho một lệnh vàng?",
+    "p": [
+     "R:R so số tiền có thể mất với số tiền có thể được: lấy khoảng cách từ điểm vào đến mục tiêu, chia cho khoảng cách từ điểm vào đến cắt lỗ. Ví dụ giả định một lệnh mua 0,01 lot (thường là 1 ounce), tỷ giá làm tròn 26.150 đồng một USD:"
+    ],
+    "ul": [
+     "Vào ở 3.600, cắt lỗ ở 3.590: rủi ro 10 giá, tức 10 USD, khoảng 261.500 đồng.",
+     "Mục tiêu ở 3.620: phần thưởng 20 giá, tức 20 USD, khoảng 523.000 đồng.",
+     "20 ÷ 10 = 2, viết là R:R 1:2.",
+     "Vào 0,02 lot thì cả hai số tiền cùng gấp đôi, còn R:R vẫn là 1:2."
+    ]
+   },
+   {
+    "h": "R:R 1:2 thì cần thắng bao nhiêu phần trăm mới hoà vốn?",
+    "p": [
+     "Khoảng 33%, tức cứ 3 lệnh thắng 1 là hoà. Công thức là 1 ÷ (1 + phần thưởng chia rủi ro), chưa tính spread và hoa hồng:"
+    ],
+    "ul": [
+     "R:R 1:1 cần thắng 50%.",
+     "R:R 1:1,5 cần thắng 40%.",
+     "R:R 1:2 cần thắng khoảng 33%.",
+     "R:R 1:3 cần thắng 25%."
+    ]
+   },
+   {
+    "h": "R:R 1:3 có tốt hơn 1:2 không?",
+    "p": [
+     "Chưa hẳn, vì mục tiêu càng xa thì giá càng ít khi chạy tới. Thắng 4 trên 10 lệnh với R:R 1:2 thì được 8 phần, mất 6 phần, còn dư 2. Thắng 3 trên 10 lệnh với R:R 1:3 thì được 9, mất 7, cũng còn dư 2.",
+     "Khác nhau ở chỗ chịu đựng. Nếu tỷ lệ thắng là 33% và các lệnh độc lập với nhau, khả năng 5 lệnh liền nhau đều thua là khoảng 13%, không hề hiếm. Mỗi lệnh rủi ro 1% vốn thì chuỗi đó lấy đi khoảng 5% tài khoản; mỗi lệnh 10% thì mất khoảng 41%."
+    ]
+   },
+   {
+    "h": "Trong một ngày, đặt mục tiêu vàng bao nhiêu giá là vừa?",
+    "p": [
+     "Nên so mục tiêu với biên độ ngày. Trong 10 phiên từ 14 đến 28/12/2026, theo giá OANDA, vàng chạy trung bình khoảng 73 giá từ đáy lên đỉnh mỗi ngày. Ngày hẹp nhất khoảng 56 giá, ngày rộng nhất khoảng 93 giá.",
+     "Vậy nếu cắt lỗ 30 giá mà muốn R:R 1:3, bạn đang chờ vàng đi 90 giá về một phía, nhiều hơn cả một ngày trung bình. Mục tiêu đó không phải không tới được, nhưng thường phải giữ lệnh qua đêm và chịu thêm phí. Biên độ thay đổi theo thị trường nên mỗi tuần hãy đo lại.",
+     "Muốn tập, hãy mở plan vàng miễn phí mỗi ngày trên web NEXUS CORE rồi tự tính R:R từ vùng giá, mục tiêu và mốc sai. Giao dịch vàng có đòn bẩy rủi ro cao, R:R đẹp không ngăn được thua lỗ, chỉ nên dùng số tiền bạn chịu được nếu mất."
+    ]
+   },
+   {
+    "h": "Spread làm R:R thực tế giảm đi bao nhiêu?",
+    "p": [
+     "Spread vừa bớt phần thưởng vừa thêm vào rủi ro, và lệnh càng ngắn thì càng thiệt. Giả sử tổng phí là 0,50 USD mỗi ounce, cùng là R:R 1:2 trên giấy:"
+    ],
+    "ul": [
+     "Cắt lỗ 10 giá, mục tiêu 20 giá: thực tế còn khoảng 1:1,86, cần thắng 35% để hoà vốn.",
+     "Cắt lỗ 3 giá, mục tiêu 6 giá: thực tế còn khoảng 1:1,57, cần thắng gần 39%."
+    ]
+   },
+   {
+    "h": "Đặt cắt lỗ và chốt lời thế nào để R:R không phải con số đẹp trên giấy?",
+    "p": [
+     "Tìm mốc giá trước rồi mới tính tỷ lệ, theo đúng 4 bước dưới đây. Một lỗi hay gặp là làm ngược lại: chọn sẵn 1:3 rồi kéo cắt lỗ lại gần cho khớp."
+    ],
+    "ol": [
+     "Tìm mức giá cho thấy ý tưởng đã sai, đặt cắt lỗ ở đó hoặc xa hơn một chút.",
+     "Tìm vùng gần nhất giá có thể dừng lại, lấy làm mục tiêu đầu tiên.",
+     "Lúc này mới tính R:R. Thấp hơn mức bạn chấp nhận thì bỏ qua lệnh.",
+     "Vào lệnh rồi thì không nới cắt lỗ, cũng đừng thấy lãi chút là đóng ngay, vì cả hai đều làm hỏng tỷ lệ đã tính."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "1R, 2R trong giao dịch nghĩa là gì?",
+    "a": "R là số tiền bạn chấp nhận mất ở một lệnh. Rủi ro 500.000 đồng mà lãi 1.000.000 đồng thì kết quả là +2R, còn chạm cắt lỗ là −1R. Trang kết quả của NEXUS CORE cũng ghi theo R; đó là kết quả giả định, chưa trừ spread và trượt giá."
+   },
+   {
+    "q": "R:R 1:1 có lãi được không?",
+    "a": "Về mặt tính toán là được, nếu thắng đủ nhiều hơn 50% để bù spread và hoa hồng. Ví dụ thắng 6 trên 10 lệnh thì còn dư 2R trước phí."
+   },
+   {
+    "q": "R:R có quyết định vào bao nhiêu lot không?",
+    "a": "Không. Số lot tính từ số tiền chấp nhận mất và khoảng cắt lỗ. R:R chỉ so mục tiêu với cắt lỗ, nên cần tính cả hai trước khi vào lệnh."
+   },
+   {
+    "q": "Viết R:R 1:2 hay 2:1 mới đúng?",
+    "a": "Cả hai cách đều có người dùng. Bài này viết rủi ro trước, phần thưởng sau, nên 1:2 là rủi ro 1 để nhắm 2. Khi đọc bài của người khác, hãy xem họ đặt số nào trước."
+   }
+  ],
+  "related": [
+   "gold-lot-size-and-pip-value",
+   "gold-spread-and-trading-costs",
+   "gold-price-prediction-tomorrow",
+   "gold-trading-plan-new-york-session"
+  ]
  }
 ]
