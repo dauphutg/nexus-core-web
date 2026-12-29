@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-29",
+ "open": 3591.8,
+ "close": 3542.93,
+ "high": 3624.19,
+ "low": 3537.45,
+ "change": -48.87,
+ "change_pct": -1.36,
+ "biggest_hour": {
+  "start_vn": "2026-12-29 17:00",
+  "move": -16.89
+ },
+ "candles": 92,
+ "tag": "dollar",
+ "headline": {
+  "en": "Gold fell 1.36% as the dollar firmed and traders waited for Fed minutes",
+  "ar": "تراجع الذهب 1.36% مع قوة الدولار وترقب محضر اجتماع الفيدرالي",
+  "vi": "Vàng giảm 1,36% khi đồng USD mạnh lên và thị trường chờ biên bản họp Fed",
+  "zh": "美元走強、市場靜待聯準會會議紀錄，黃金下跌1.36%"
+ },
+ "reasons": [
+  {
+   "en": "Gold fell from 3591.80 to 3542.93. Reuters ended the day with gold falling as the dollar firmed and traders eyed the Fed minutes, and Dow Jones Newswires had earlier linked lower gold futures to a slight rise in yields and the dollar.",
+   "ar": "هبط الذهب من 3591.80 إلى 3542.93. وفي نهاية اليوم ذكرت رويترز أن الذهب تراجع مع قوة الدولار وترقب المتعاملين لمحضر الفيدرالي، وكانت داو جونز قد ربطت قبل ذلك انخفاض عقود الذهب بارتفاع طفيف في العوائد والدولار.",
+   "vi": "Vàng giảm từ 3591,80 xuống 3542,93. Cuối ngày, Reuters đưa tin vàng giảm khi đồng USD mạnh lên và giới giao dịch chờ biên bản họp Fed; trước đó Dow Jones Newswires gắn đà giảm của vàng tương lai với lợi suất và đồng USD nhích lên.",
+   "zh": "金價由3591.80跌至3542.93。路透社在當日尾聲報導，美元走強、交易員關注聯準會會議紀錄，黃金下跌；道瓊通訊社稍早則將黃金期貨走低歸因於殖利率與美元小幅上升。"
+  },
+  {
+   "en": "The day began with a rebound: Reuters cited a pause in the dollar rally and then bargain-hunting, and gold reached 3624.19. The largest hourly move was a drop of 16.89 USD from 17:00 Vietnam time, with no clear headline behind it. The slide resumed in US trade, with about 35 USD lost between 21:00 and midnight.",
+   "ar": "بدأ اليوم بارتداد صاعد، إذ أشارت رويترز إلى توقف صعود الدولار ثم إلى عمليات شراء عند الأسعار المنخفضة، وبلغ الذهب 3624.19. وكانت أكبر حركة في ساعة واحدة هبوطًا بمقدار 16.89 دولارًا بدءًا من 17:00 بتوقيت فيتنام دون عنوان واضح يفسره. ثم استؤنف الهبوط في التداولات الأمريكية بخسارة نحو 35 دولارًا بين 21:00 ومنتصف الليل.",
+   "vi": "Đầu ngày vàng hồi lên: Reuters nhắc tới việc đà tăng của đồng USD tạm nghỉ, rồi lực mua giá thấp, và giá lên tới 3624,19. Giờ chạy mạnh nhất là cú giảm 16,89 USD từ 17:00 giờ VN, không có tiêu đề nào giải thích rõ. Đà giảm nối lại trong phiên Mỹ, mất khoảng 35 USD từ 21:00 tới nửa đêm.",
+   "zh": "金價早盤反彈：路透社先後提到美元漲勢暫歇與逢低買盤，最高觸及3624.19。波動最大的一小時是越南時間17:00起下跌16.89美元，並無明確的新聞標題可解釋。美國時段跌勢再起，21:00至午夜約下跌35美元。"
+  },
+  {
+   "en": "The ForexFactory calendar listed only low-impact US data for the day, mainly house prices. The Fed minutes, rated high impact, were due the next day, at 14:00 New York time on 30 December.",
+   "ar": "لم يتضمن تقويم ForexFactory في هذا اليوم سوى بيانات أمريكية منخفضة التأثير، أبرزها أسعار المنازل. أما محضر الفيدرالي، المصنف عالي التأثير، فكان مقررًا في اليوم التالي عند 14:00 بتوقيت نيويورك في 30 ديسمبر.",
+   "vi": "Lịch ForexFactory trong ngày chỉ có số liệu Mỹ tác động thấp, chủ yếu là giá nhà. Biên bản họp Fed, xếp loại tác động cao, được lên lịch vào hôm sau, 14:00 giờ New York ngày 30/12.",
+   "zh": "ForexFactory日曆當日僅列出低影響力的美國數據，以房價為主。列為高影響力的聯準會會議紀錄，預定於次日（12月30日）紐約時間14:00公布。"
+  }
+ ],
+ "sources": [
+  "ForexFactory calendar",
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)"
+ ]
+}
