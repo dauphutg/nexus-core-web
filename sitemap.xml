@@ -6321,6 +6321,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-trading-mistakes-beginners/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-trading-mistakes-beginners/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/"/>
   </url>
   <url>
@@ -6719,6 +6720,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-trading-mistakes-beginners/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-trading-mistakes-beginners/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/"/>
   </url>
   <url>
@@ -7144,6 +7146,15 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://nexuscore.trade/vi/learn/risk-reward-ratio-gold/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/risk-reward-ratio-gold/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/risk-reward-ratio-gold/"/>
+  </url>
+  <url>
+    <loc>https://nexuscore.trade/zh-hant/learn/gold-trading-mistakes-beginners/</loc>
+    <lastmod>2026-12-30T08:00:00+07:00</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nexuscore.trade/ar/learn/gold-trading-mistakes-beginners/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nexuscore.trade/zh-hant/learn/gold-trading-mistakes-beginners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexuscore.trade/en/learn/gold-trading-mistakes-beginners/"/>
   </url>
   <url>
     <loc>https://nexuscore.trade/en/tools/</loc>
