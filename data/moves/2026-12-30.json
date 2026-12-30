@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-30",
+ "open": 3548.2,
+ "close": 3526.64,
+ "high": 3572.89,
+ "low": 3513.67,
+ "change": -21.56,
+ "change_pct": -0.61,
+ "biggest_hour": {
+  "start_vn": "2026-12-30 22:00",
+  "move": -19.21
+ },
+ "candles": 92,
+ "tag": "dollar",
+ "headline": {
+  "en": "Gold slipped 0.61% to a five-week low as the dollar firmed around the Fed minutes",
+  "ar": "تراجع الذهب 0.61% إلى أدنى مستوى في خمسة أسابيع مع قوة الدولار ومحضر الفيدرالي",
+  "vi": "Vàng giảm 0,61% xuống đáy 5 tuần khi đồng USD mạnh lên quanh biên bản họp Fed",
+  "zh": "美元走強、聯準會公布會議紀錄，黃金下跌0.61%，觸及五週低點"
+ },
+ "reasons": [
+  {
+   "en": "Gold fell from 3548.20 to 3526.64, with a low of 3513.67. Reuters ended the day with gold at a five-week low on the Fed's hawkish tilt and dollar strength, and Dow Jones Newswires said gold futures settled lower as the dollar gained.",
+   "ar": "هبط الذهب من 3548.20 إلى 3526.64، وسجل أدنى سعر عند 3513.67. وفي نهاية اليوم ذكرت رويترز أن الذهب عند أدنى مستوى في خمسة أسابيع بفعل ميل الفيدرالي إلى التشدد وقوة الدولار، وذكرت داو جونز أن عقود الذهب أغلقت على انخفاض مع صعود الدولار.",
+   "vi": "Vàng giảm từ 3548,20 xuống 3526,64, thấp nhất 3513,67. Cuối ngày, Reuters đưa tin vàng ở đáy 5 tuần do Fed nghiêng về hướng cứng rắn và đồng USD mạnh; Dow Jones Newswires ghi nhận vàng tương lai chốt phiên giảm khi đồng USD tăng.",
+   "zh": "金價由3548.20跌至3526.64，最低3513.67。路透社在當日尾聲報導，聯準會立場偏鷹、美元走強，黃金徘徊於五週低點；道瓊通訊社亦指美元上漲，黃金期貨收低。"
+  },
+  {
+   "en": "The largest hourly move was a drop of 19.21 USD from 22:00 Vietnam time, four hours before the Fed minutes. During that hour Reuters reported gold nearing a one-month low as the dollar firmed ahead of the minutes. Earlier, bargain-hunting had helped lift gold to 3572.89.",
+   "ar": "كانت أكبر حركة في ساعة واحدة هبوطًا بمقدار 19.21 دولارًا بدءًا من 22:00 بتوقيت فيتنام، أي قبل محضر الفيدرالي بأربع ساعات. وخلال تلك الساعة ذكرت رويترز أن الذهب يقترب من أدنى مستوى في شهر مع قوة الدولار قبل صدور المحضر. وقبل ذلك ساعدت عمليات الشراء عند الأسعار المنخفضة على رفع الذهب إلى 3572.89.",
+   "vi": "Giờ chạy mạnh nhất là cú giảm 19,21 USD từ 22:00 giờ VN, bốn giờ trước khi có biên bản họp Fed. Trong giờ đó Reuters đưa tin vàng tiến gần đáy một tháng khi đồng USD mạnh lên trước biên bản. Trước đó, lực mua giá thấp đã góp phần đưa vàng lên 3572,89.",
+   "zh": "波動最大的一小時是越南時間22:00起下跌19.21美元，早於聯準會會議紀錄公布四小時。路透社在該小時內報導，美元於紀錄公布前走強，黃金逼近一個月低點。稍早逢低買盤曾協助金價升至3572.89。"
+  },
+  {
+   "en": "The Fed minutes, rated high impact on the ForexFactory calendar, came out at 14:00 New York time. Gold moved both ways in the first hour, up to 3537.25 and back to 3520.28, and ended the day close to its level before the release.",
+   "ar": "صدر محضر الفيدرالي، المصنف عالي التأثير في تقويم ForexFactory، عند 14:00 بتوقيت نيويورك. وتحرك الذهب في الاتجاهين خلال الساعة الأولى، فصعد إلى 3537.25 ثم عاد إلى 3520.28، وأنهى اليوم قرب مستواه قبل صدور المحضر.",
+   "vi": "Biên bản họp Fed, xếp loại tác động cao trên lịch ForexFactory, công bố lúc 14:00 giờ New York. Trong giờ đầu vàng chạy hai chiều, lên 3537,25 rồi về 3520,28, và kết ngày gần mức trước khi ra tin.",
+   "zh": "ForexFactory日曆列為高影響力的聯準會會議紀錄，於紐約時間14:00公布。公布後首小時金價雙向波動，先升至3537.25，再回落至3520.28，收盤接近公布前水準。"
+  }
+ ],
+ "sources": [
+  "ForexFactory calendar",
+  "TradingView news (Reuters)",
+  "TradingView news (newswires)"
+ ]
+}
