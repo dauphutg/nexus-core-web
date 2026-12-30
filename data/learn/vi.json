@@ -1094,5 +1094,105 @@
    "gold-price-prediction-tomorrow",
    "gold-trading-plan-new-york-session"
   ]
+ },
+ {
+  "slug": "gold-trading-mistakes-beginners",
+  "example": "plan",
+  "publish": "2026-12-30",
+  "order": 0,
+  "q": "Người mới giao dịch vàng hay mắc những sai lầm nào?",
+  "title": "Sai lầm khi giao dịch vàng: 7 lỗi người mới hay mắc",
+  "desc": "Vào lot quá lớn, không có mốc sai, đuổi theo tin: 7 lỗi khiến người mới chơi vàng mất tiền, tính ra tiền Việt, kèm 5 câu tự hỏi trước mỗi lệnh.",
+  "answer": "Sai lầm hay gặp nhất của người mới giao dịch vàng là vào lot quá lớn. Nửa cuối tháng 12/2026, XAUUSD chạy trung bình khoảng 72 giá mỗi ngày, nên một lệnh 0,10 lot đi ngược từng đó sẽ lỗ 720 USD, gần 19 triệu đồng. Các lỗi tiếp theo là vào lệnh mà không biết giá nào chứng tỏ mình sai, đuổi giá lúc ra tin, nới cắt lỗ và vội gỡ sau khi thua. Phần lớn sửa được bằng hai việc: viết plan trước phiên và tính số lot từ khoảng cắt lỗ.",
+  "sections": [
+   {
+    "h": "Vì sao đa số người mới giao dịch vàng bị thua lỗ?",
+    "p": [
+     "Lý do lớn nhất là dùng đòn bẩy với số lot không hợp với tốc độ chạy của vàng. Năm 2018, cơ quan quản lý chứng khoán châu Âu ESMA cho biết 74% đến 89% tài khoản cá nhân giao dịch CFD thường bị lỗ. Nhiều sàn quốc tế cung cấp vàng XAUUSD dưới dạng này.",
+     "Con số này gộp mọi loại CFD chứ không riêng vàng, và cũng đã cũ. Nhưng nó cho thấy thua lỗ là chuyện thường gặp, không phải do bạn kém may mắn. Vì vậy mấy tháng đầu nên đặt mục tiêu giữ được vốn và quen quy trình, đừng nghĩ đến chuyện nhân đôi tài khoản."
+    ]
+   },
+   {
+    "h": "Vào bao nhiêu lot vàng thì gọi là quá lớn?",
+    "p": [
+     "Với tài khoản 1.000 USD (khoảng 26 triệu đồng), 0,10 lot đã là quá lớn: vàng đi ngược 72 giá là mất 72% tài khoản. 72 giá là biên độ trung bình một ngày trong 10 phiên từ 15 đến 29/12/2026 theo giá OANDA, còn ngày rộng nhất khoảng 91 giá. Dưới đây tính với 1 lot bằng 100 ounce, tỷ giá làm tròn 26.150 đồng một USD:"
+    ],
+    "ul": [
+     "0,01 lot (1 ounce): vàng chạy 72 giá là 72 USD, khoảng 1,9 triệu đồng.",
+     "0,10 lot (10 ounce): cùng quãng đường đó là 720 USD, khoảng 18,8 triệu đồng.",
+     "1 lot (100 ounce): cùng quãng đường đó là 7.200 USD, khoảng 188 triệu đồng."
+    ]
+   },
+   {
+    "h": "7 lỗi người mới hay mắc khi giao dịch vàng là gì?",
+    "p": [
+     "Có 7 lỗi lặp đi lặp lại, và phần lớn xảy ra trước khi bấm vào lệnh. Mỗi lỗi có một cách sửa làm được ngay:"
+    ],
+    "ol": [
+     "Lệnh nào cũng một cỡ lot. Hãy chọn trước số tiền chấp nhận mất, ví dụ 0,5% đến 1% tài khoản, rồi chia cho khoảng cắt lỗ để ra số lot.",
+     "Vào lệnh mà không có mốc sai. Viết ra mức giá cho thấy ý tưởng đã hỏng; không viết được thì chưa vào.",
+     "Cắt lỗ quá sát. Cắt lỗ 3 giá có thể bị quét chỉ vì dao động bình thường. Đặt nó ngoài một mốc giá có ý nghĩa rồi giảm số lot lại.",
+     "Giá gần chạm cắt lỗ thì nới ra. Khoản lỗ đã tính trước biến thành khoản lỗ không biết điểm dừng.",
+     "Thấy nến dài là đuổi theo. Chờ nến đóng, rồi xem giá có còn gần vùng mình đã chọn không.",
+     "Vào lệnh vì buồn tay. Một ngày không có lệnh nào vẫn là một ngày ổn.",
+     "Quên xem lịch tin. Mỗi sáng dành một phút xem tối nay Mỹ có công bố số liệu quan trọng không."
+    ]
+   },
+   {
+    "h": "Vì sao giao dịch vàng lúc ra tin hay bị lỗ?",
+    "p": [
+     "Vì trong vài phút đầu spread giãn rộng, giá có thể giật cả hai chiều và lệnh cắt lỗ đôi khi khớp ở giá xấu hơn mức đã đặt. Ví dụ gần nhất là biên bản họp Fed, theo lịch ra lúc 2:00 sáng thứ Năm 31/12/2026 giờ Việt Nam, đúng lúc thị trường vắng người trước Tết Dương lịch.",
+     "Cách đơn giản cho người mới là đứng ngoài từ khoảng 15 phút trước tin cho đến khi cây nến 15 phút đầu tiên sau tin đóng lại. Tin Mỹ thường ra vào buổi tối hoặc nửa đêm ở Việt Nam. Nếu đang giữ lệnh, hãy quyết định giữ, giảm hay đóng trước khi đi ngủ, đừng đợi giá giật mới tính."
+    ]
+   },
+   {
+    "h": "Thua rồi muốn gỡ ngay, làm sao để dừng lại?",
+    "p": [
+     "Đặt giới hạn cho cả ngày trước khi bắt đầu, chẳng hạn nghỉ sau 2 lệnh thua hoặc khi đã mất 2% tài khoản. Gấp đôi lot sau mỗi lần thua làm khoản lỗ phình rất nhanh: bắt đầu với rủi ro 1% rồi cứ gấp đôi, 5 lệnh thua liên tiếp lấy đi 31% vốn ban đầu. Giữ nguyên 1% thì chỉ mất khoảng 5%.",
+     "Lỗ càng sâu càng khó về lại điểm xuất phát. Mất 20% thì cần lãi 25% mới hoà, còn mất 50% thì phải lãi 100%."
+    ]
+   },
+   {
+    "h": "Trước khi vào một lệnh vàng cần kiểm tra những gì?",
+    "p": [
+     "Trả lời 5 câu dưới đây, tốt nhất là viết ra giấy. Thiếu câu trả lời cho một câu thì bỏ qua lệnh đó:"
+    ],
+    "ol": [
+     "Mình đang chờ giá về vùng nào?",
+     "Giá đi đến đâu thì mình sai?",
+     "Nếu sai, mình mất bao nhiêu tiền Việt?",
+     "Mục tiêu đầu tiên ở đâu, có đáng với rủi ro không?",
+     "Trong một giờ tới có tin Mỹ quan trọng nào không?"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Người mới nên rủi ro bao nhiêu phần trăm cho một lệnh vàng?",
+    "a": "Nhiều người dùng mức 0,5% đến 1% tài khoản. Với tài khoản 1.000 USD, đó là 5 đến 10 USD, tức khoảng 130.000 đến 260.000 đồng mỗi lệnh."
+   },
+   {
+    "q": "Có 100 USD thì giao dịch vàng được không?",
+    "a": "Một số sàn cho phép, nhưng rất dễ quá sức. Cỡ nhỏ thường gặp là 0,01 lot, mỗi giá vàng chạy là 1 USD, nên cắt lỗ 10 giá đã bằng 10% tài khoản."
+   },
+   {
+    "q": "Giao dịch vàng không đặt cắt lỗ có sao không?",
+    "a": "Rất rủi ro. Có ngày vàng chạy hơn 90 giá, và khi ký quỹ xuống quá thấp, sàn có thể tự đóng lệnh của bạn ở mức giá bạn không chọn."
+   },
+   {
+    "q": "Làm sao tập đọc plan vàng mà chưa cần bỏ tiền?",
+    "a": "Mở plan vàng miễn phí mỗi ngày trên web NEXUS CORE trước phiên, ghi lại vùng giá, mốc sai và mục tiêu, rồi cuối ngày so với giá thật. Trang kết quả công khai cả lần đúng lẫn lần sai."
+   },
+   {
+    "q": "Khi nào nên chuyển từ tài khoản demo sang tiền thật?",
+    "a": "Không có mốc thời gian chung. Một dấu hiệu tốt là bạn làm đúng plan đã viết trong ít nhất 30 lệnh liên tiếp, sau đó bắt đầu với cỡ lot nhỏ nhất. Giao dịch vàng có đòn bẩy rủi ro cao, chỉ dùng số tiền bạn chịu được nếu mất."
+   }
+  ],
+  "related": [
+   "gold-lot-size-and-pip-value",
+   "risk-reward-ratio-gold",
+   "gold-spread-and-trading-costs",
+   "how-fomc-minutes-affect-gold"
+  ]
  }
 ]
