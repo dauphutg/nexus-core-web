@@ -100,6 +100,7 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [Gold vs the S&P 500: which has been the better investment?](https://nexuscore.trade/en/learn/gold-vs-sp-500/): It depends on the starting date. From the end of 1999 to 24 December 2026, gold rose about 12.6 times while the S&P 500 with dividends reinvested grew about 8.3
 - [What is the best month to buy gold? Seasonality by month](https://nexuscore.trade/en/learn/best-month-to-buy-gold/): There is no month that works every year. Since 2000, January has been gold's strongest month, with an average gain of about 3.0% and 17 rises in 27 years, follo
 - [What is the gold price outlook for this week (28 December 2026⁠–⁠1 January 2027)?](https://nexuscore.trade/en/learn/gold-weekly-outlook/): Gold (XAUUSD) closed the Christmas week at 3637.03 on Thursday 24 December, down 25.55 dollars (0.70%) from the 3662.58 weekly open, after a 122.38-dollar range
+- [How does the ISM PMI affect the gold price, and when is the next report?](https://nexuscore.trade/en/learn/how-ism-affects-gold/): The ISM PMI is a monthly survey of US purchasing managers, and a reading above 50 means the sector is growing. A stronger report than forecast, especially with 
 
 ## Why gold moved (recent days)
 
