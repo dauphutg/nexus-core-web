@@ -4,27 +4,28 @@
 
 NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three times each trading day: before the Asia session (07:00 GMT+7), before London (13:45 GMT+7) and before New York (19:30 GMT+7). Each plan gives the bias, the main zone, targets, the level that invalidates the view, scenarios with rough probabilities, and the economic calendar. Every plan is graded in public on 15-minute candles after it expires: wins, losses and misses all stay on the record. Analysis only, not financial advice.
 
-## Latest plan (2026-12-31, Pre-London update, updated 2026-12-31 13:51 GMT+7)
+## Latest plan (2026-12-31, Pre-New York plan, updated 2026-12-31 19:41 GMT+7)
 
-- Permanent page: https://nexuscore.trade/en/plan/2026-12-31-london/
+- Permanent page: https://nexuscore.trade/en/plan/2026-12-31-newyork/
 - Bias: BUY
-- Summary: Bias turns to the buy side: buy zone at 3549⁠–⁠3557, targets 3569 then 3579
-- Main zone: BUY 3549–3557
-- Target T1: 3569
-- Target T2: 3579
+- Summary: Buy side holds: main buy zone at 3545⁠–⁠3551, targets 3563 then 3572
+- Main zone: BUY 3545–3551
+- Target T1: 3563
+- Target T2: 3572
 - Expected range: 3510–3591
-- View is wrong if: An M15 close below 3545 not reversed by the next candle → the 3549⁠–⁠3557 buy zone is void. An M15 close below 3508 not reversed → the bias turns to the sell side, drop the buy; wait for a sell on a bounce to 3537⁠–⁠3545. An M15 close above 3584 not reversed → the buy side continues; wait for a buy on a retest of 3573⁠–⁠3580. An H1 close below the short H1 average → existing buys are paused, not yet a switch to selling.
-- Main scenario (BUY): Main: stay on the buy side → if price pulls back to 3549⁠–⁠3557 without an M15 close below 3545, buy there once price reacts → targets 3569 then 3579; on a deeper pullback, buy at 3537⁠–⁠3545 → targets 3557 then 3569.
-- Alternate scenario (BUY): Alternate: an M15 close above 3584 not reversed by the next candle (major H4 resistance breaks) → the buy side continues → wait for a buy on a retest of 3573⁠–⁠3580 → target 3591. If it does not break but sweeps 3579.6 and M15 closes back below 3573 with buyers exhausted → a counter-sell within 3573⁠–⁠3583 is considered → target 3566.
-- Alternate scenario (SELL): Alternate: an M15 close below 3508 not reversed by the next candle (the H1 structure level breaks) → sell side, drop the buy → wait for a sell on a bounce to 3537⁠–⁠3545 → targets 3525 then 3510.
+- View is wrong if: An M15 close below 3542 not reversed by the next candle → the 3545⁠–⁠3551 buy zone is void. An M15 close below 3531 not reversed → drop both buy zones and wait for 3508 or the next plan; not yet a switch to selling. An M15 close below 3508 not reversed → the bias turns to the sell side; wait for a sell on a bounce to 3536⁠–⁠3542. An M15 close above 3584 not reversed → the buy side continues; wait for a buy on a retest of 3573⁠–⁠3580.
+- Main scenario (BUY): Main: stay on the buy side → if price pulls back to 3545⁠–⁠3551 without an M15 close below 3542, buy there once price reacts → targets 3563 then 3572; on a deeper pullback, buy at 3536⁠–⁠3542 → targets 3555 then 3571. An M15 close below 3531 not reversed by the next candle voids both buy zones.
+- Alternate scenario (BUY): Alternate: an M15 close above 3584 not reversed by the next candle (major H4 resistance breaks) → the buy side continues → wait for a buy on a retest of 3573⁠–⁠3580 → target 3591. If it does not break but sweeps 3574.1 and M15 closes back below 3573 with buyers exhausted → a counter-sell within 3569⁠–⁠3575 is considered → target 3562.
+- Alternate scenario (SELL): Alternate: an M15 close below 3508 not reversed by the next candle (the H1 structure level breaks) → sell side, drop the buy → wait for a sell on a bounce to 3536⁠–⁠3542 → targets 3523 then 3510.
 
 ## Track record (December 2026)
 
-- Plans published: 58; graded: 57; zone reached: 58; Target 1 reached: 13; invalidated: 32; total: -10.9R
+- Plans published: 59; graded: 57; zone reached: 58; Target 1 reached: 13; invalidated: 32; total: -10.9R
 - Full list and grading rules: https://nexuscore.trade/en/track-record/
 
 ## Recent plans
 
+- [2026-12-31 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-31-newyork/): BUY, main zone 3545–3551: Pending
 - [2026-12-31 Pre-London update](https://nexuscore.trade/en/plan/2026-12-31-london/): BUY, main zone 3549–3557: Pending
 - [2026-12-31 Asia plan](https://nexuscore.trade/en/plan/2026-12-31-asia/): SELL, main zone 3535–3541: Invalidated -2R
 - [2026-12-30 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-30-newyork/): SELL, main zone 3542–3548: Mixed +0.18R
@@ -36,7 +37,6 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [2026-12-28 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-28-newyork/): SELL, main zone 3605–3611: Zone not reached 0R
 - [2026-12-28 Pre-London update](https://nexuscore.trade/en/plan/2026-12-28-london/): SELL, main zone 3620–3628: Zone not reached 0R
 - [2026-12-28 Asia plan](https://nexuscore.trade/en/plan/2026-12-28-asia/): BUY, main zone 3621–3628: Invalidated -1R
-- [2026-12-24 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-24-newyork/): SELL, main zone 3645–3652: Target 1 reached +1.08R
 
 ## Gold trading Q&A
 
