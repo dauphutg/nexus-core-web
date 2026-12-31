@@ -20,12 +20,12 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 
 ## Track record (December 2026)
 
-- Plans published: 59; graded: 58; zone reached: 59; Target 1 reached: 14; invalidated: 32; total: -9.9R
+- Plans published: 59; graded: 59; zone reached: 60; Target 1 reached: 15; invalidated: 32; total: -8.6R
 - Full list and grading rules: https://nexuscore.trade/en/track-record/
 
 ## Recent plans
 
-- [2026-12-31 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-31-newyork/): BUY, main zone 3545–3551: Pending
+- [2026-12-31 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-31-newyork/): BUY, main zone 3545–3551: Target 1 reached +1.33R
 - [2026-12-31 Pre-London update](https://nexuscore.trade/en/plan/2026-12-31-london/): BUY, main zone 3549–3557: Target 1 reached +1R
 - [2026-12-31 Asia plan](https://nexuscore.trade/en/plan/2026-12-31-asia/): SELL, main zone 3535–3541: Invalidated -2R
 - [2026-12-30 Pre-New York plan](https://nexuscore.trade/en/plan/2026-12-30-newyork/): SELL, main zone 3542–3548: Mixed +0.18R
