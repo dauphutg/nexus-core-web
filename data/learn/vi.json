@@ -1306,5 +1306,110 @@
    "gold-spread-and-trading-costs",
    "how-fomc-minutes-affect-gold"
   ]
+ },
+ {
+  "slug": "how-to-use-economic-calendar-gold",
+  "example": "news",
+  "publish": "2027-01-01",
+  "order": 0,
+  "q": "Cách xem lịch kinh tế khi giao dịch vàng như thế nào?",
+  "title": "Lịch kinh tế và giá vàng 2027: cách đọc đúng giờ Việt",
+  "desc": "Cách xem lịch kinh tế khi giao dịch vàng: lọc tin nào, dự báo khác kỳ trước ra sao, đổi giờ Mỹ sang giờ Việt Nam và lịch nửa đầu tháng 1/2027.",
+  "answer": "Chỉnh lịch kinh tế về múi giờ GMT+7, chỉ giữ lại tin quan trọng của đồng USD, rồi ghi ra giờ công bố, con số dự báo và con số kỳ trước. Khi tin ra, so số thực tế với dự báo trước, vì thị trường thường đã tính sẵn phần dự báo vào giá. Lịch kinh tế cho biết lúc nào vàng có thể chạy mạnh, không cho biết vàng sẽ tăng hay giảm.",
+  "sections": [
+   {
+    "h": "Giao dịch vàng cần xem những tin nào trên lịch kinh tế?",
+    "p": [
+     "Bắt đầu với 4 tin của Mỹ: bảng lương Nonfarm (NFP), lạm phát CPI, lạm phát PCE và quyết định lãi suất của Fed. Vàng thế giới tính bằng USD và rất nhạy với kỳ vọng lãi suất Mỹ, nên tin của phần lớn nước khác có thể ẩn đi cho đỡ rối. Các tin còn lại xếp như sau:"
+    ],
+    "ul": [
+     "Quan trọng hàng đầu: Nonfarm, CPI, PCE, lãi suất Fed và buổi họp báo sau đó.",
+     "Tuỳ từng tháng: ISM sản xuất và dịch vụ, doanh số bán lẻ, giá sản xuất PPI, GDP, số việc làm cần tuyển JOLTS.",
+     "Thường nhẹ hơn: đơn xin trợ cấp thất nghiệp hằng tuần, việc làm ADP.",
+     "Ngày nghỉ của Mỹ: không có số liệu nhưng thị trường vắng, giờ đóng cửa có thể đổi. Ví dụ hôm nay 1/1/2027 và ngày lễ Martin Luther King 18/1."
+    ]
+   },
+   {
+    "h": "Kỳ trước, dự báo và thực tế trên lịch kinh tế nghĩa là gì?",
+    "p": [
+     "Kỳ trước là số của lần công bố gần nhất, dự báo là ước tính của giới phân tích, còn thực tế là số vừa ra. Lấy Nonfarm ngày 8/1/2027 làm ví dụ: tính đến 1/1, dự báo là tăng 67.000 việc làm, kỳ trước là giảm 6.000.",
+     "Giả sử số thực tế là tăng 40.000. So với tháng trước thì khá hơn, nhưng vẫn thấp hơn dự báo, nên thị trường thường coi đó là số yếu. Cũng nên nhớ hai điều: mỗi trang có thể ghi dự báo hơi khác nhau, và số kỳ trước có thể bị sửa ngay lúc tin mới ra."
+    ]
+   },
+   {
+    "h": "Tin ra rồi, nên so số thực tế với dự báo hay với kỳ trước?",
+    "p": [
+     "So với dự báo trước, sau đó mới nhìn kỳ trước để biết xu hướng. Ba ví dụ tháng 12/2026 dưới đây dùng giá OANDA, 1 giá bằng 1 USD một ounce, giờ Việt Nam:"
+    ],
+    "ul": [
+     "Nonfarm, 20:30 ngày 4/12: dự báo tăng 90.000, thực tế giảm 6.000. Lệch rất xa, và vàng tăng khoảng 71 giá trong 15 phút.",
+     "CPI lõi so với cùng kỳ, 20:30 ngày 10/12: kỳ trước 2,6%, dự báo 2,9%, thực tế 2,9%. Cao hơn kỳ trước nhưng không bất ngờ. Dù vậy vàng vẫn dao động khoảng 65 giá, và sau 15 phút thấp hơn trước tin chừng 17 giá.",
+     "ISM dịch vụ, 22:00 ngày 3/12: dự báo 54,5, thực tế 55,8, tức là tốt hơn dự báo. Vàng lại nhích lên khoảng 6 giá trong 15 phút đầu, rồi sau 2 giờ mới thấp hơn trước tin khoảng 23 giá."
+    ]
+   },
+   {
+    "h": "Đổi giờ trên lịch kinh tế sang giờ Việt Nam thế nào?",
+    "p": [
+     "Chọn GMT+7 (Hà Nội hoặc Bangkok) trong phần cài đặt, rồi thử lại bằng một tin đã biết giờ. Nonfarm ra lúc 8:30 sáng ở New York, mùa đông là 20:30 ở Việt Nam, nên ngày 8/1 lịch phải hiện 20:30. Hiện giờ khác là múi giờ đang sai.",
+     "Mỹ chuyển sang giờ mùa hè từ ngày 14/3/2027, còn Việt Nam không đổi giờ. Từ hôm đó tin Mỹ đến sớm hơn một tiếng: Nonfarm và CPI thành 19:30, ISM từ 22:00 thành 21:00. Với lãi suất Fed, hãy để ý cả ngày: ở Mỹ là chiều thứ Tư thì ở Việt Nam đã là rạng sáng thứ Năm."
+    ]
+   },
+   {
+    "h": "Nửa đầu tháng 1/2027 có tin Mỹ nào ảnh hưởng đến vàng?",
+    "p": [
+     "Có 6 ngày nên ghi lại, sớm nhất là tối thứ Ba 5/1. Giờ dưới đây là giờ Việt Nam. Số dự báo lấy vào ngày 1/1 và có thể thay đổi, nên hãy xem lại vào đúng ngày ra tin:"
+    ],
+    "ul": [
+     "Thứ Ba 5/1, 22:00: ISM sản xuất (dự báo 55, kỳ trước 55,4), cùng lúc với JOLTS.",
+     "Thứ Năm 7/1, 22:00: ISM dịch vụ (dự báo 55, kỳ trước 55,8).",
+     "Thứ Sáu 8/1, 20:30: Nonfarm (dự báo tăng 67.000, kỳ trước giảm 6.000).",
+     "Thứ Tư 13/1, 20:30: CPI (kỳ trước tăng 3,7% so với cùng kỳ, lõi 2,9%).",
+     "Thứ Năm 14/1, 20:30: giá sản xuất PPI.",
+     "Thứ Sáu 15/1, 20:30: doanh số bán lẻ."
+    ]
+   },
+   {
+    "h": "Kết hợp lịch kinh tế với plan vàng mỗi ngày ra sao?",
+    "p": [
+     "Mỗi sáng khoảng 5 phút là đủ: lịch cho bạn giờ, plan cho bạn giá, gồm vùng cần chờ và mốc cho thấy ý tưởng đã sai. Plan vàng miễn phí hằng ngày trên web NEXUS CORE ghi tin Mỹ cần chú ý ngay cạnh các vùng giá, nên bạn đối chiếu được cả hai ở một chỗ.",
+     "Giao dịch vàng có đòn bẩy rủi ro cao, và spread có thể giãn lúc ra tin. Biết trước giờ giúp bớt bất ngờ chứ không ngăn được thua lỗ. Thứ tự làm như sau:"
+    ],
+    "ol": [
+     "Mở lịch hôm nay và ngày mai, chỉ để USD với mức quan trọng trung bình và cao.",
+     "Chép giờ Việt Nam, số dự báo và số kỳ trước vào cạnh plan.",
+     "Chọn khoảng thời gian không mở lệnh mới, ví dụ từ 15 phút trước tin đến khi nến 15 phút đầu tiên sau tin đóng lại.",
+     "Quyết định trước lệnh đang mở sẽ giữ, giảm hay đóng. Tin ra lúc nửa đêm thì quyết trước khi ngủ.",
+     "Tin ra xong, so thực tế với dự báo rồi xem các vùng trong plan còn dùng được không."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Xem lịch kinh tế ở đâu tốt nhất cho người giao dịch vàng?",
+    "a": "Trang nào đổi được múi giờ, lọc được USD và hiện đủ kỳ trước, dự báo, thực tế là dùng được. Khi nghi ngờ giờ ra tin, hãy kiểm tra ở nơi phát hành, ví dụ Cục Thống kê Lao động Mỹ (BLS) với Nonfarm và CPI."
+   },
+   {
+    "q": "Tin 3 sao hoặc màu đỏ thì vàng sẽ chạy mạnh phải không?",
+    "a": "Không hẳn, đó chỉ là cách trang web xếp hạng. Tháng 12/2026, nến 15 phút đầu sau Nonfarm rộng khoảng 76 giá, còn sau ISM dịch vụ chỉ khoảng 17 giá, dù có lịch xếp cả hai ở mức cao nhất."
+   },
+   {
+    "q": "Số liệu Mỹ tốt hơn dự báo thì vàng có giảm không?",
+    "a": "Thường là áp lực cho vàng vì USD và lợi suất trái phiếu Mỹ được hỗ trợ, nhưng không phải lần nào cũng vậy. Chi tiết trong báo cáo và phần sửa số kỳ trước có thể làm giá phản ứng khác đi."
+   },
+   {
+    "q": "Dịp Tết Nguyên đán 2027 có tin Mỹ nào cần chú ý?",
+    "a": "Có. Nonfarm tháng 1 theo lịch ra lúc 20:30 thứ Sáu 5/2/2027, đúng tối giao thừa. Nếu còn giữ lệnh XAUUSD, nên quyết định cách xử lý trước khi nghỉ Tết, vì thị trường thế giới vẫn chạy."
+   },
+   {
+    "q": "Mua vàng nhẫn, vàng miếng có cần xem lịch kinh tế không?",
+    "a": "Nên xem để biết hôm nào giá dễ đổi nhanh. Với tỷ giá làm tròn 26.150 đồng một USD, vàng thế giới chạy 20 giá tương đương khoảng 63.000 đồng một chỉ, chưa kể mức chênh riêng của giá trong nước."
+   }
+  ],
+  "related": [
+   "how-to-trade-gold-on-news-days",
+   "how-fomc-affects-gold",
+   "how-retail-sales-affects-gold",
+   "gold-trading-mistakes-beginners"
+  ]
  }
 ]
