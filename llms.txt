@@ -101,6 +101,7 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [What is the best month to buy gold? Seasonality by month](https://nexuscore.trade/en/learn/best-month-to-buy-gold/): There is no month that works every year. Since 2000, January has been gold's strongest month, with an average gain of about 3.0% and 17 rises in 27 years, follo
 - [What is the gold price outlook for this week (28 December 2026⁠–⁠1 January 2027)?](https://nexuscore.trade/en/learn/gold-weekly-outlook/): Gold (XAUUSD) closed the Christmas week at 3637.03 on Thursday 24 December, down 25.55 dollars (0.70%) from the 3662.58 weekly open, after a 122.38-dollar range
 - [How does the ISM PMI affect the gold price, and when is the next report?](https://nexuscore.trade/en/learn/how-ism-affects-gold/): The ISM PMI is a monthly survey of US purchasing managers, and a reading above 50 means the sector is growing. A stronger report than forecast, especially with 
+- [How does the JOLTS job openings report affect gold, and when is the next one?](https://nexuscore.trade/en/learn/how-jolts-affects-gold/): JOLTS is a monthly US government report on job openings, hires, quits and layoffs. More openings than forecast point to a tight labor market, which tends to lif
 
 ## Why gold moved (recent days)
 

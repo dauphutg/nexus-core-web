@@ -3526,5 +3526,97 @@
    "fed-rates-and-gold",
    "how-to-trade-gold-on-news-days"
   ]
+ },
+ {
+  "slug": "how-jolts-affects-gold",
+  "example": "news",
+  "publish": "2027-01-01",
+  "order": 0,
+  "q": "How does the JOLTS job openings report affect gold, and when is the next one?",
+  "title": "JOLTS and Gold: January 2027 Date and What to Watch",
+  "desc": "The next JOLTS report is due Tue 5 Jan 2027, 10:00 New York / 15:00 London. What job openings and quits tell the Fed, and how gold reacted last time.",
+  "answer": "JOLTS is a monthly US government report on job openings, hires, quits and layoffs. More openings than forecast point to a tight labor market, which tends to lift the dollar and Treasury yields and weigh on gold, while a clear miss tends to support it. The next report, covering November 2026, is due on Tuesday, 5 January 2027 at 10:00 New York time (15:00 London).",
+  "sections": [
+   {
+    "h": "When is the next JOLTS report in New York and London time?",
+    "p": [
+     "The Bureau of Labor Statistics (BLS) publishes the November 2026 report on Tuesday, 5 January 2027 at 10:00 New York time, which is 15:00 in London. As of 1 January, the forecast was about 7.74 million openings, the same as the October figure.",
+     "The ISM Manufacturing PMI is due at the same minute, so the first gold move that morning may not belong to JOLTS alone. The December jobs report (NFP) follows on Friday, 8 January at 08:30 New York time (13:30 London)."
+    ]
+   },
+   {
+    "h": "What does JOLTS measure?",
+    "p": [
+     "JOLTS stands for Job Openings and Labor Turnover Survey, and it samples about 21,000 US businesses and government offices. It counts the jobs that were open on the last business day of the month, plus the hires, quits and layoffs during the whole month.",
+     "The data arrives late: the report due on 5 January describes November. NFP, three days later, already covers December. That delay is one reason JOLTS usually gets less attention than the jobs report."
+    ]
+   },
+   {
+    "h": "What did the last JOLTS report show?",
+    "p": [
+     "Job openings rose to 7.739 million in October 2026, above the forecast of about 7.45 million and the highest since May 2024. That was roughly 1.1 openings for every unemployed person. The other lines were calmer:"
+    ],
+    "ul": [
+     "Hires: 5.4 million, a rate of 3.4%.",
+     "Quits: 3.3 million, a rate of 2.1%.",
+     "Layoffs and discharges: 1.6 million, a rate of 1.0%."
+    ]
+   },
+   {
+    "h": "Why do job openings move the gold price?",
+    "p": [
+     "Because they feed into what traders expect from the Federal Reserve, which raised its target range to 4.00–4.25% on 9 December 2026. Many openings and few layoffs suggest employers are still competing for workers, which can keep wages and inflation firm. That supports higher rates, and gold pays no interest, so it often comes under pressure.",
+     "Falling openings with rising layoffs tell the opposite story and tend to help gold. The quits rate adds a useful check: people usually leave a job when they are confident of finding another, so a rising quits rate is a sign of a strong labor market."
+    ]
+   },
+   {
+    "h": "How did gold react to recent JOLTS reports?",
+    "p": [
+     "In the last three reports gold moved against the surprise in the first 15 minutes, but by very different amounts. Prices are spot gold per ounce, rounded:"
+    ],
+    "ul": [
+     "29 September 2026: 7.19 million openings against a forecast of about 7.23 million. Gold rose about $9, then gave it all back within 90 minutes.",
+     "3 November 2026: 7.53 million against about 7.1 million. Gold fell about $9 in 15 minutes and $19 in half an hour, then recovered part of the drop.",
+     "1 December 2026: 7.74 million against about 7.45 million. Gold fell about $30 in 15 minutes, but ISM Manufacturing came out at the same time.",
+     "Three reports are examples, not a rule. Other US data was released at the same minute, so none of these moves can be credited to JOLTS alone."
+    ]
+   },
+   {
+    "h": "What should gold traders watch on JOLTS day?",
+    "ol": [
+     "Note the forecast before 10:00 New York (15:00 London). The gap between forecast and result matters more than the level.",
+     "Check whether the previous month was revised. A revision can cancel out the headline surprise.",
+     "Read quits and layoffs next to openings, to see if they tell the same story.",
+     "On 5 January, look at the ISM headline and its prices index before deciding what moved the market.",
+     "Watch the dollar and the 2-year Treasury yield for the market's own reading.",
+     "Use the free daily gold plan on this site to see the levels on both sides and the price that would cancel each scenario.",
+     "Keep risk small. Spreads can widen around news, and leveraged gold trading can lose money quickly."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What time is the JOLTS report released?",
+    "a": "At 10:00 New York time, which is 15:00 in London for most of the year. It comes out once a month, and the BLS publishes the dates in advance on its website."
+   },
+   {
+    "q": "Is a high JOLTS number bad for gold?",
+    "a": "Often in the short term, because it supports the case for higher interest rates. It is not automatic: if the number was expected, or other news is driving the market, gold can ignore it."
+   },
+   {
+    "q": "Is JOLTS or NFP more important for gold?",
+    "a": "NFP usually matters more. It is a month fresher and includes payrolls, unemployment and wages. JOLTS helps to show how strong the demand for workers is behind those figures."
+   },
+   {
+    "q": "What is the quits rate in JOLTS?",
+    "a": "It is the number of people who left their job voluntarily during the month as a share of total employment. In October 2026 it was 2.1%."
+   }
+  ],
+  "related": [
+   "how-ism-affects-gold",
+   "how-nfp-affects-gold",
+   "fed-rates-and-gold",
+   "how-to-trade-gold-on-news-days"
+  ]
  }
 ]
