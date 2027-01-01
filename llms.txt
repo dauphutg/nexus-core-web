@@ -104,6 +104,7 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 
 ## Why gold moved (recent days)
 
+- [2026-12-31: Gold jumped 1.53% on dip-buying amid rising Middle East tensions](https://nexuscore.trade/en/why-gold-moved/2026-12-31-geopolitics/) (+1.53%)
 - [2026-12-30: Gold slipped 0.61% to a five-week low as the dollar firmed around the Fed minutes](https://nexuscore.trade/en/why-gold-moved/2026-12-30-dollar/) (-0.61%)
 - [2026-12-29: Gold fell 1.36% as the dollar firmed and traders waited for Fed minutes](https://nexuscore.trade/en/why-gold-moved/2026-12-29-dollar/) (-1.36%)
 - [2026-12-28: Gold fell 1.15% as a firm dollar and Fed rate-hike bets weighed](https://nexuscore.trade/en/why-gold-moved/2026-12-28-dollar/) (-1.15%)
@@ -113,7 +114,6 @@ NEXUS CORE AI publishes a free, AI-built trading plan for gold (XAUUSD) three ti
 - [2026-12-21: Gold fell 1.19% as Fed rate-hike bets lifted Treasury yields](https://nexuscore.trade/en/why-gold-moved/2026-12-21-yields/) (-1.19%)
 - [2026-12-18: Gold fell 1.04% as hawkish Fed rate-hike bets and a firmer dollar weighed](https://nexuscore.trade/en/why-gold-moved/2026-12-18-fed/) (-1.04%)
 - [2026-12-16: Gold fell 1.2% to a two-week low as Fed rate-hike bets lifted the dollar and yields](https://nexuscore.trade/en/why-gold-moved/2026-12-16-fed/) (-1.2%)
-- [2026-12-15: Gold rises 1.1% on bargain hunting as US yields and the dollar slip](https://nexuscore.trade/en/why-gold-moved/2026-12-15-yields/) (+1.13%)
 
 ## Pages
 

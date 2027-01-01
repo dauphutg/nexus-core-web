@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-31",
+ "open": 3523.98,
+ "close": 3578.07,
+ "high": 3594.11,
+ "low": 3509.16,
+ "change": 54.09,
+ "change_pct": 1.53,
+ "biggest_hour": {
+  "start_vn": "2026-12-31 09:00",
+  "move": 37.43
+ },
+ "candles": 92,
+ "tag": "geopolitics",
+ "headline": {
+  "en": "Gold jumped 1.53% on dip-buying amid rising Middle East tensions",
+  "ar": "قفز الذهب 1.53% بدعم الشراء عند الانخفاض وتصاعد التوتر في الشرق الأوسط",
+  "vi": "Vàng tăng mạnh 1,53% nhờ lực mua giá thấp khi căng thẳng Trung Đông leo thang",
+  "zh": "中東緊張升溫，逢低買盤進場，黃金大漲1.53%"
+ },
+ "reasons": [
+  {
+   "en": "Gold rose from 3523.98 to 3578.07, with a low of 3509.16 and a high of 3594.11. The dpa-AFX report on the day tied the jump to dip-buying amid rising Middle East tensions.",
+   "ar": "ارتفع الذهب من 3523.98 إلى 3578.07، وكان أدنى سعر 3509.16 وأعلى سعر 3594.11. وربط تقرير dpa-AFX في ذلك اليوم هذه القفزة بعمليات الشراء عند الانخفاض وسط تصاعد التوتر في الشرق الأوسط.",
+   "vi": "Vàng tăng từ 3523,98 lên 3578,07, thấp nhất 3509,16 và cao nhất 3594,11. Bản tin dpa-AFX trong ngày gắn cú tăng này với lực mua giá thấp giữa lúc căng thẳng Trung Đông gia tăng.",
+   "zh": "金價由3523.98升至3578.07，最低3509.16，最高3594.11。dpa-AFX當日報導將這波漲勢歸因於中東緊張升溫之際的逢低買盤。"
+  },
+  {
+   "en": "The largest hourly move was a rise of 37.43 USD from 09:00 Vietnam time. Around the start of that hour Moneycontrol reported oil up over 2% on Middle East tensions, while gold was still subdued on the hawkish Fed outlook. Reuters later reported that the price dip had spurred buying in India and China.",
+   "ar": "كانت أكبر حركة في ساعة واحدة صعودًا بمقدار 37.43 دولارًا بدءًا من 09:00 بتوقيت فيتنام. وقرب بداية تلك الساعة ذكر موقع Moneycontrol أن النفط ارتفع أكثر من 2% بسبب التوتر في الشرق الأوسط، بينما كان الذهب لا يزال ضعيفًا بفعل توقعات تشدد الفيدرالي. وذكرت رويترز لاحقًا أن تراجع السعر حفّز الشراء في الهند والصين.",
+   "vi": "Giờ chạy mạnh nhất là cú tăng 37,43 USD từ 09:00 giờ VN. Quanh đầu giờ đó, Moneycontrol đưa tin dầu tăng hơn 2% vì căng thẳng Trung Đông, còn vàng vẫn trầm do triển vọng Fed cứng rắn. Sau đó Reuters đưa tin giá giảm đã kích thích lực mua ở Ấn Độ và Trung Quốc.",
+   "zh": "波動最大的一小時是越南時間09:00起上漲37.43美元。該小時之初，Moneycontrol報導油價因中東緊張上漲逾2%，黃金則仍受聯準會鷹派前景壓抑。路透社稍後報導，金價回落帶動印度與中國的買盤。"
+  },
+  {
+   "en": "The ForexFactory calendar showed no high or medium impact US release on the day. The rebound came against a weak backdrop: Reuters said fears of Fed rate hikes had gold heading for its worst annual loss since 2013.",
+   "ar": "لم يُظهر تقويم ForexFactory أي بيانات أمريكية عالية أو متوسطة التأثير في ذلك اليوم. وجاء الارتداد في ظل خلفية ضعيفة، إذ ذكرت رويترز أن مخاوف رفع الفائدة من الفيدرالي تدفع الذهب نحو أسوأ خسارة سنوية منذ 2013.",
+   "vi": "Lịch ForexFactory không có tin Mỹ tác động cao hay trung bình trong ngày. Cú hồi diễn ra trên nền yếu: Reuters cho biết lo ngại Fed tăng lãi suất khiến vàng hướng tới năm giảm mạnh nhất kể từ 2013.",
+   "zh": "ForexFactory日曆當日沒有高或中影響力的美國數據。這波反彈出現在偏弱的大環境中：路透社指出，市場擔憂聯準會升息，黃金恐創2013年以來最大年度跌幅。"
+  }
+ ],
+ "sources": [
+  "ForexFactory calendar",
+  "TradingView news (dpa-AFX)",
+  "TradingView news (Reuters)",
+  "TradingView news (Moneycontrol)"
+ ]
+}
